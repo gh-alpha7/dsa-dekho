@@ -1,7 +1,8 @@
 # DSA Dekho: how to make one episode
 Instagram @dsa.dekho. One DSA idea per Reel, 30-55 s, Hinglish. Each run adds ONE folder `episodes/NNN-slug/`; the GitHub workflow builds and posts it. Never edit `published.json`, the workflow or an old episode.
 
-1. Take the top of `topics.md`. Read `episodes/001-binary-search/` (the quality bar) and `engine/src/kit.tsx`.
+0. Run `python3 publish.py waiting`. If it prints 3 or more, stop: the queue is full.
+1. Take the top of `topics.md`. When fewer than 5 are left, add 10 new DSA ideas that differ from everything in Done. Read `episodes/001-binary-search/` (the quality bar) and `engine/src/kit.tsx`.
 2. Find the hook first: a surprising TRUE number or a dare, tied to daily Indian life. One picture must carry the whole idea and change on every line. Check every number by running code. End with a question that has one right answer, stored in `meta.json` as `answer`.
 3. Files:
    - `lines.json`: id, say (Devanagari, English terms too, numbers spelled out), gap after in seconds.

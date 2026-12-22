@@ -1,6 +1,6 @@
-name: Daily reel
+name: Reel every 2 hours
 on:
-  schedule: [{cron: '27 13 * * *'}]   # 18:57 India time
+  schedule: [{cron: '47 */2 * * *'}]   # every 2 hours, UTC
   workflow_dispatch:
     inputs:
       post: {description: 'Post to Instagram (off = only build)', type: boolean, default: false}
@@ -14,27 +14,38 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: pick
-        run: echo "ep=$(python3 publish.py next)" >> "$GITHUB_OUTPUT"
-      - if: steps.pick.outputs.ep == ''
-        run: echo "::error::No new episode is waiting" && exit 1
-      - uses: actions/setup-node@v4
+        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}'}
+        run: |
+          EP=$(python3 publish.py next)
+          if [ "$EVENT" = schedule ] && [ "$HAS_TOKEN" != true ]; then echo "::warning::IG_TOKEN is not set yet"; EP=; fi
+          [ -n "$EP" ] || echo "Nothing to post"
+          echo "ep=$EP" >> "$GITHUB_OUTPUT"
+      - if: steps.pick.outputs.ep != ''
+        uses: actions/setup-node@v4
         with: {node-version: 22}
-      - uses: actions/setup-python@v5
+      - if: steps.pick.outputs.ep != ''
+        uses: actions/setup-python@v5
         with: {python-version: '3.12', cache: pip}
-      - uses: actions/cache@v4
+      - if: steps.pick.outputs.ep != ''
+        uses: actions/cache@v4
         with: {path: models, key: kokoro-v1.0}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt && npm install --prefix engine --no-audit --no-fund
-      - name: Build video
+      - if: steps.pick.outputs.ep != ''
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt && npm install --prefix engine --no-audit --no-fund
+      - if: steps.pick.outputs.ep != ''
+        name: Build video
         env: {EP: '${{ steps.pick.outputs.ep }}'}
         run: CHROME=$(which google-chrome) python3 build.py "episodes/$EP"
-      - uses: actions/upload-artifact@v4
+      - if: steps.pick.outputs.ep != ''
+        uses: actions/upload-artifact@v4
         with: {name: 'reel-${{ steps.pick.outputs.ep }}', path: out, retention-days: 14}
-      - uses: actions/upload-pages-artifact@v3
+      - if: steps.pick.outputs.ep != ''
+        uses: actions/upload-pages-artifact@v3
         with: {path: out}
-      - id: pages
+      - if: steps.pick.outputs.ep != ''
+        id: pages
         uses: actions/deploy-pages@v4
       - name: Post to Instagram
-        if: github.event_name == 'schedule' || inputs.post
+        if: steps.pick.outputs.ep != '' && (github.event_name == 'schedule' || inputs.post)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           EP: ${{ steps.pick.outputs.ep }}

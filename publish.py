@@ -17,6 +17,8 @@ def record(ep,mid):
     done[ep]={'media_id':mid,'at':datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')};json.dump(done,open(LOG,'w'),indent=1)
 if sys.argv[1]=='next':
     print(next((e for e in sorted(os.listdir('episodes')) if e not in done and os.path.exists(f'episodes/{e}/meta.json')),''));sys.exit()
+if sys.argv[1]=='waiting':
+    print(sum(e not in done for e in os.listdir('episodes')));sys.exit()
 ep,url=sys.argv[2:4];meta=json.load(open(f'episodes/{ep}/meta.json'))
 if not TOK:sys.exit('IG_TOKEN is not set')
 me=call(f'{V}/me',fields='user_id,username')
