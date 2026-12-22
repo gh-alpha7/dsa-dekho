@@ -1,6 +1,7 @@
 {
- "every_hours": 2,
+ "every_hours": 1,
  "order": [
-  "dsa"
+  "dsa",
+  "stickman"
  ]
 }

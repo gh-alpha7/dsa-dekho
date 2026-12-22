@@ -30,8 +30,9 @@ T=voice()
 if os.path.exists(ep+'/cues.py'):T=load('cues').cues(T)
 json.dump(T,open(W+'/cues.json','w'))
 shutil.rmtree(EP,ignore_errors=True);os.makedirs(EP)
-for f in os.listdir(ep):
-    if f.endswith(('.ts','.tsx')):shutil.copy(f'{ep}/{f}',EP)
+for d in (f'{R}/channels/{ch}',ep):   # code shared by the channel (moves.ts), then the episode's own
+    for f in os.listdir(d):
+        if f.endswith(('.ts','.tsx')):shutil.copy(f'{d}/{f}',EP)
 shutil.copy(W+'/cues.json',EP)
 if '--stills' in sys.argv:
     shutil.rmtree(R+'/engine/stills',ignore_errors=True)

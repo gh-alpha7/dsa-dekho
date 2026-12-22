@@ -11,4 +11,4 @@ Never edit: any `published.json`, the workflow, `schedule.json`, `config.json`, 
 6. **Video review.** Two new agents with `reviewers/video.md`, one for `video-look`, one for `video-watch`. Record both the same way.
 7. A fail: fix what the reviewer named, then ask that stage's two reviewers again, once. A second fail: throw the episode away, move the topic to the end of `topics.md` with the reason, push only `topics.md`.
    A pass is tied to the files. Any later change voids it, so a changed file means a new review. Never record a pass that no agent gave. If you cannot start agents, push no episode and say so.
-8. `python3 review.py status <channel>/<episode>` must print `missing: nothing`. Move the topic to Done, commit the episode folder and `topics.md`, `git pull --rebase`, push to main.
+8. `python3 review.py status <channel>/<episode>` must print `missing: nothing`. Move the topic to Done, commit the episode folder, `topics.md` and any new shared code in the channel folder (such as `moves.ts`), `git pull --rebase`, push to main.
