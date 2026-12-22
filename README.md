@@ -1,3 +1,8 @@
-# DSA Dekho
-Code-drawn DSA Reels in Hinglish. `python3 build.py episodes/001-binary-search` makes the video; `.github/workflows/reel.yml` builds the next episode every 2 hours and posts it to Instagram.
-Needs Node 22, Python 3, ffmpeg, Chrome. Voice: Kokoro (runs locally). Secret: `IG_TOKEN`.
+# Dekho studio
+Code-drawn short videos for several channels, posted automatically.
+- `channels/<name>/`: guide, topics, episodes and post record of one channel. `formats/`: how a video is made. `platforms/`: where it goes. `reviewers/`: the four checks before posting. `engine/`: shared animation and sound.
+- `schedule.json`: active channels and hours between posts. Now: only `dsa`, every 2 hours.
+- `.github/workflows/reel.yml` builds and posts the next reviewed episode.
+
+New channel: copy a folder in `channels/`, fill `handle` and `ig_user_id` in `config.json`, add the token as the GitHub secret named in `token_secret`, then add the channel to `schedule.json`.
+Needs Node 22, Python 3, ffmpeg, Chrome. Voice: Kokoro (runs locally).

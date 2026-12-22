@@ -3,6 +3,7 @@ on:
   schedule: [{cron: '47 */2 * * *'}]   # backup only: the Claude scheduled task starts this run
   workflow_dispatch:
     inputs:
+      channel: {description: 'Folder in channels/ (empty = whose turn it is)', type: string, default: ''}
       post: {description: 'Post to Instagram (off = only build)', type: boolean, default: false}
       gap: {description: 'Minutes to leave after the last post', type: string, default: '75'}
 concurrency: {group: reel, cancel-in-progress: false}
@@ -16,10 +17,13 @@ jobs:
       - uses: actions/checkout@v4
         with: {ref: main}   # a queued run must see what the run before it posted
       - id: pick
-        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}', GAP_MIN: "${{ inputs.gap || '75' }}"}
+        env: {CH: '${{ inputs.channel }}', GAP_MIN: "${{ inputs.gap || '75' }}"}
         run: |
-          EP=$(python3 publish.py next)
-          if [ "$EVENT" = schedule ] && [ "$HAS_TOKEN" != true ]; then echo "::warning::IG_TOKEN is not set yet"; EP=; fi
+          [ -n "$CH" ] || CH=$(python3 publish.py turn)
+          EP=$(python3 publish.py next "$CH")
+          echo "Channel $CH, episode ${EP:-none}"
+          echo "ch=$CH" >> "$GITHUB_OUTPUT"
+          echo "secret=$(python3 publish.py secret "$CH")" >> "$GITHUB_OUTPUT"
           [ -n "$EP" ] || echo "Nothing to post"
           echo "ep=$EP" >> "$GITHUB_OUTPUT"
       - if: steps.pick.outputs.ep != ''
@@ -35,11 +39,11 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt && npm install --prefix engine --no-audit --no-fund
       - if: steps.pick.outputs.ep != ''
         name: Build video
-        env: {EP: '${{ steps.pick.outputs.ep }}'}
-        run: CHROME=$(which google-chrome) python3 build.py "episodes/$EP"
+        env: {EP: '${{ steps.pick.outputs.ep }}', CH: '${{ steps.pick.outputs.ch }}'}
+        run: CHROME=$(which google-chrome) python3 build.py "$CH/$EP"
       - if: steps.pick.outputs.ep != ''
         uses: actions/upload-artifact@v4
-        with: {name: 'reel-${{ steps.pick.outputs.ep }}', path: out, retention-days: 14}
+        with: {name: 'reel-${{ steps.pick.outputs.ch }}-${{ steps.pick.outputs.ep }}', path: out, retention-days: 14}
       - if: steps.pick.outputs.ep != ''
         uses: actions/upload-pages-artifact@v3
         with: {path: out}
@@ -55,10 +59,11 @@ jobs:
       - name: Post to Instagram
         if: steps.pick.outputs.ep != '' && (github.event_name == 'schedule' || inputs.post)
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN: ${{ secrets[steps.pick.outputs.secret] }}
+          CH: ${{ steps.pick.outputs.ch }}
           EP: ${{ steps.pick.outputs.ep }}
           URL: ${{ steps.pages.outputs.page_url || steps.pages2.outputs.page_url }}
         run: |
-          python3 publish.py post "$EP" "${URL%/}/$EP.mp4"
+          python3 publish.py post "$CH/$EP" "${URL%/}/$CH-$EP.mp4"
           git config user.name dsa-dekho-bot && git config user.email bot@users.noreply.github.com
-          git add published.json && git commit -qm "Posted $EP" && git pull -q --rebase && git push -q
+          git add "channels/$CH/published.json" && git commit -qm "Posted $CH/$EP" && git pull -q --rebase && git push -q

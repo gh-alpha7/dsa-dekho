@@ -1,0 +1,16 @@
+{
+ "handle": "dsa.dekho",
+ "outputs": {
+  "vertical": [
+   "instagram"
+  ]
+ },
+ "voices": [
+  "hm_omega",
+  "hf_alpha",
+  "hm_psi",
+  "hf_beta"
+ ],
+ "token_secret": "IG_TOKEN",
+ "ig_user_id": "17841480773237161"
+}

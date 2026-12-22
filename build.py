@@ -1,20 +1,26 @@
-"""python3 build.py episodes/001-binary-search [--stills]   ->  out/<episode>.mp4"""
+"""python3 build.py dsa/005-stack [--stills]   ->  out/<channel>-<episode>.mp4   (vertical format: Reel, later also Short)"""
 import sys,os,json,shutil,subprocess as sp,importlib.util,urllib.request,time
 R=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,R+'/engine')
-ep=os.path.abspath(sys.argv[1]);name=os.path.basename(ep);W=f'{R}/work/{name}';OUT=R+'/out';EP=R+'/engine/src/ep'
+ch,e=sys.argv[1].strip('/').split('/');cfg=json.load(open(f'{R}/channels/{ch}/config.json'))
+ep=f'{R}/channels/{ch}/episodes/{e}/vertical';name=f'{ch}-{e}';meta=json.load(open(ep+'/meta.json'))
+W=f'{R}/work/{name}';OUT=R+'/out';EP=R+'/engine/src/ep'
 for d in(W,OUT):os.makedirs(d,exist_ok=True)
 def load(f):
     s=importlib.util.spec_from_file_location(f,f'{ep}/{f}.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 def run(*a,**k):sp.run(a,check=True,**k)
 def voice():
     import numpy as np,soundfile as sf
+    if not os.path.exists(ep+'/lines.json'):   # no voice (ASMR): length comes from meta.json
+        sf.write(W+'/voice.wav',np.zeros(int(meta['length']*24000)),24000);return {'end':meta['length']}
+    # the voice rotates with the episode number; meta.json or a single line can override it
+    vs=cfg['voices'];V=meta.get('voice') or vs[(int(e.split('-')[0])-1)%len(vs)];print('voice',V)
     from kokoro_onnx import Kokoro
     M=os.environ.get('KOKORO',R+'/models');os.makedirs(M,exist_ok=True)
     for f in('kokoro-v1.0.onnx','voices-v1.0.bin'):
         if not os.path.exists(f'{M}/{f}'):urllib.request.urlretrieve('https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'+f,f'{M}/{f}')
     k=Kokoro(M+'/kokoro-v1.0.onnx',M+'/voices-v1.0.bin');t=.12;T={};clips=[]
     for l in json.load(open(ep+'/lines.json')):
-        a,sr=k.create(l['say'],voice=l.get('voice','hm_omega'),speed=l.get('speed',1.12),lang='hi')
+        a,sr=k.create(l['say'],voice=l.get('voice',V),speed=l.get('speed',1.12),lang='hi')
         n=np.where(np.abs(a)>.012)[0];a=a[max(0,n[0]-300):n[-1]+1200];a=a/np.abs(a).max()*.85
         clips.append((t,a));T[l['id']]=[round(t,3),round(t+len(a)/sr,3)];t+=len(a)/sr+l['gap']
     T['end']=round(t,3);w=np.zeros(int(t*sr)+sr)
@@ -26,7 +32,7 @@ json.dump(T,open(W+'/cues.json','w'))
 shutil.rmtree(EP,ignore_errors=True);os.makedirs(EP)
 for f in os.listdir(ep):
     if f.endswith(('.ts','.tsx')):shutil.copy(f'{ep}/{f}',EP)
-shutil.copy(W+'/cues.json',EP);meta=json.load(open(ep+'/meta.json'))
+shutil.copy(W+'/cues.json',EP)
 if '--stills' in sys.argv:
     shutil.rmtree(R+'/engine/stills',ignore_errors=True)
     run('node','render.mjs','still',*map(str,meta['check_at']),cwd=R+'/engine');print('look at engine/stills');sys.exit()

@@ -1,0 +1,27 @@
+"""Posts one Reel. Needs IG_TOKEN in the environment. The token is never printed."""
+import sys,os,json,time,urllib.request,urllib.parse,urllib.error
+API=os.environ.get('IG_API','https://graph.facebook.com');V='v25.0';TOK=os.environ.get('IG_TOKEN','')
+WAIT=float(os.environ.get('IG_WAIT','20'))
+def call(path,data=None,**q):
+    q['access_token']=TOK;enc=urllib.parse.urlencode
+    r=urllib.request.Request(f'{API}/{path}',data=enc({**data,'access_token':TOK}).encode()) if data is not None else f'{API}/{path}?{enc(q)}'
+    try:return json.load(urllib.request.urlopen(r,timeout=60))
+    except urllib.error.HTTPError as e:
+        try:m=json.load(e)['error'].get('message','')
+        except Exception:m=''
+        sys.exit(f'Instagram said {e.code} on {path.split("/")[-1]}: {m}'.replace(TOK or '\0','***'))
+def post(cfg,content,meta,url):
+    if not TOK:sys.exit(f"secret {cfg['token_secret']} is not set")
+    uid=cfg['ig_user_id'];me=call(f'{V}/{uid}',fields='username')
+    if not cfg['handle'] or me['username']!=cfg['handle']:sys.exit(f"token belongs to another account, expected {cfg['handle']}")
+    # a rerun after a lost commit must not post twice
+    for x in call(f'{V}/{uid}/media',fields='id,caption',limit=25).get('data',[]):
+        if (x.get('caption') or '').strip()==content['caption'].strip():print('already posted');return x['id']
+    c=call(f'{V}/{uid}/media',{'media_type':'REELS','video_url':url,'caption':content['caption'],'thumb_offset':meta.get('cover_ms',0),'share_to_feed':'true'})['id']
+    for _ in range(30):
+        s=call(f'{V}/{c}',fields='status_code,status')
+        if s['status_code']=='FINISHED':break
+        if s['status_code'] in('ERROR','EXPIRED'):sys.exit(f"Instagram could not process the video: {s.get('status')}")
+        time.sleep(WAIT)
+    else:sys.exit('Instagram took too long to process the video')
+    return call(f'{V}/{uid}/media_publish',{'creation_id':c})['id']
