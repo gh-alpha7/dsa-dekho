@@ -1,0 +1,29 @@
+{
+ "title": "Andhera Hall, Ticket Gayab: Tum Kaunsi Row Mein Ho? | Recursion",
+ "topic": "Recursion",
+ "answer": "512",
+ "caption": "Andhera hall. Ticket gayab. Bina uthe, bina gine batao: tum kaunsi row mein ho? 🍿\n\nAage wale se poochho. Use nahi pata? Wo apne aage wale se poochhega. Pehli row bolegi \"1\", aur wapsi mein har koi bas 1 jodega. Yahi hai Recursion.\n\nAb twist: pehli row 1 bole, par baaki sab 1 jodne ki jagah aage wale ka number double karein. 10vi row wala kya bolega? Number comment karo 👇\n\nUs dost ko bhejo jo movie mein hamesha late aata hai.\n\n#dsa #recursion #codinginterview #leetcode #programminghindi",
+ "facts": [
+  {
+   "claim": "Your row number = the row number of the person in front + 1, and the first row is 1. In a hall where you sit in row 8 the question goes forward 7 times, row 1 says 1, the numbers come back 2, 3, 4, 5, 6, 7 and you get 8.",
+   "checked": "vertical/cues.py runs the recursive function row(n) = 1 if n == 1 else row(n-1) + 1 for n = 8 and logs every question and answer; that log drives the picture. 7 questions, 8 answers, result 8."
+  },
+  {
+   "claim": "Nobody counts the whole line: every person except row 1 asks one question and adds one.",
+   "checked": "Same log: each of rows 2 to 8 asks exactly once and adds 1 exactly once; row 1 asks nobody."
+  },
+  {
+   "claim": "This is recursion: the same question on a problem one row smaller, until a base case that is answered directly.",
+   "checked": "Textbook definition (base case plus a call on a smaller input). The story assumes a full column of seats, one person directly in front of the other, up to row 1."
+  },
+  {
+   "claim": "Without a base case the question never stops; in code that is often a stack overflow.",
+   "checked": "Ran the same function without the row 1 case in Python: RecursionError. 'Often' is said because some languages turn certain (tail) calls into a loop."
+  },
+  {
+   "claim": "Closing question: row 1 says 1 and every other row says double the number in front. Row 10 says 512.",
+   "checked": "f(1)=1, f(n)=2*f(n-1) in Python: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512. Nine doublings, not ten."
+  }
+ ],
+ "on_screen": "One dark cinema hall seen from your seat, kept too dark to count the rows until the numbers come back. Each row's question mark stays lit while it waits, and turns into its number on the way back. Text is in Hinglish."
+}

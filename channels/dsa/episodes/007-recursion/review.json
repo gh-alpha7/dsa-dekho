@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round after small wording edits: row 8 and 512 re-run, base case and stack overflow checked in CMU/DePaul notes, one right answer; nothing to correct",
+  "files": "26da7a23b1435dd6"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Real dare in line 1, new metaphor, honest, sendable; suggestions only: e2 is long so show questions piling up without end, d2/e1 are the soft spot",
+  "files": "26da7a23b1435dd6"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems: numbers, captions, spelling match; cosmetic only (caption bar covers some waiting ? bubbles in close-ups 14.7-26.9 s, small row numbers in the quiz)",
+  "files": "fc9bc8a5c32e8fd5"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, picture changes on every line, clear without sound, -15.1 LUFS, no gaps; slowest part 31.6-34.9 s",
+  "files": "fc9bc8a5c32e8fd5"
+ }
+}
