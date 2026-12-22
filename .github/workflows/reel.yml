@@ -45,13 +45,19 @@ jobs:
         with: {path: out}
       - if: steps.pick.outputs.ep != ''
         id: pages
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.pages.outcome == 'failure'
+        run: sleep 45
+      - if: steps.pages.outcome == 'failure'   # GitHub sometimes can't see the upload yet
+        id: pages2
         uses: actions/deploy-pages@v4
       - name: Post to Instagram
         if: steps.pick.outputs.ep != '' && (github.event_name == 'schedule' || inputs.post)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           EP: ${{ steps.pick.outputs.ep }}
-          URL: ${{ steps.pages.outputs.page_url }}
+          URL: ${{ steps.pages.outputs.page_url || steps.pages2.outputs.page_url }}
         run: |
           python3 publish.py post "$EP" "${URL%/}/$EP.mp4"
           git config user.name dsa-dekho-bot && git config user.email bot@users.noreply.github.com
