@@ -1,0 +1,25 @@
+{
+ "title": "Pehla Form Tumhara, 70 Logon Ka Kaam Ho Gaya | Queue vs Stack",
+ "topic": "Queue vs Stack",
+ "answer": "50",
+ "caption": "Sabse pehla form tumne diya. Shaam tak 70 logon ka kaam ho gaya, tumhara nahi. 😤\n\nRishwat nahi, Stack! Naya form upar rakha, upar se hi uthaya. Neeche se uthate toh wo Queue hoti, aur tumhara kaam 6 minute mein ho jaata.\n\n1 se 99 number ke form isi order mein jama hain, naya koi nahi aayega. Kis number ka form Stack aur Queue dono mein ek hi baari pe niklega? Number comment karo 👇\n\nUs dost ko bhejo jiski file abhi bhi kahin neeche dabi hai.\n\n#dsa #queue #stack #codinginterview #programminghindi",
+ "facts": [
+  {
+   "claim": "Made-up counter, the model behind every number: 10 forms are already in when it opens at 10:00, yours (number 1) was first. Each form takes 6 minutes and in that time exactly one new form arrives. Open until 17:00 without a break.",
+   "checked": "A story, not a statistic. 420 minutes / 6 = 70 forms done."
+  },
+  {
+   "claim": "Newest form on top, taken from the top (stack): 70 other people are done by 17:00 and form 1 is still at the bottom.",
+   "checked": "Simulated in Python: forms 10 to 79 are done, 1 to 9 and 80 are left. The same simulation in vertical/cues.py drives the picture."
+  },
+  {
+   "claim": "Same forms taken from the bottom, oldest first (queue): form 1 is done 6 minutes after opening. Also 70 forms done by 17:00, so only the order changed, and nobody is stuck the whole day.",
+   "checked": "Same simulation: forms 1 to 70 are done, 71 to 80 are left. No form waits more than 66 counter minutes, whatever the exact arrival moment."
+  },
+  {
+   "claim": "Closing question: with forms 1 to 99 put in in that order, form n leaves the queue in turn n and the stack in turn 100-n. Equal only for 50.",
+   "checked": "Compared both orders in Python for all 99: only 50."
+  }
+ ],
+ "on_screen": "The clock, the count of finished forms and the number on every form are visible the whole time. 'Stack' and 'Queue' are explained before the question uses them."
+}

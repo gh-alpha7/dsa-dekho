@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Trimmed script re-checked: 70 done in both orders, stack/queue wording correct, forms in number order is said, answer 50 is the only match",
+  "files": "9fdc37e3bf82be97"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Injustice hook in the first two lines, new metaphor and structure, honest, sendable; suggestions only: g1/g2 slightly fast, first frame must show the 70",
+  "files": "9fdc37e3bf82be97"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems: text in safe area, numbers and captions match script and cues, answer not shown; cosmetic only (strike over chips, clerk cut at the edge in push-ins)",
+  "files": "479220dd14ad1c0b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new event on every line, clear without sound, -14.2 LUFS, no gaps; slowest parts 15-17.3 s and 18.2-20 s",
+  "files": "479220dd14ad1c0b"
+ }
+}
