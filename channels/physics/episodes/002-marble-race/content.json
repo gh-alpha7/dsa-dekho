@@ -1,0 +1,59 @@
+{
+ "title": "Pick A Colour. Only One Wins.",
+ "topic": "Five equal marbles race down one long board: pegs, spinners, ramps, bumpers, funnel",
+ "answer": "Yellow",
+ "caption": "Pick a colour before they drop. No switching! 🎯\n\n5 equal marbles, one long board. A computer simulation decides everything, I only picked a race with a close finish.\n\nI ran 10,000 races. The marble that is last at half time wins only about 2 in 100.\n\nDid your colour win? And who came 3rd? Comment the colour 👇\n\n#physics #marblerace #simulation #satisfying #oddlysatisfying",
+ "on_screen": [
+  "0-2 s: PICK A COLOUR (five marbles already falling, in slow motion)",
+  "2.1 s: 5 MARBLES. 1 WINNER",
+  "from 2 s to the finish: live order of the five colours, numbered 1 to 5, and a progress line to the finish flag",
+  "4.9 s: GREEN TAKES THE LEAD (green gets a crown)",
+  "9 s: THEY ARE CATCHING UP! (the gap behind green shrinks from about 420 to under 100 pixels)",
+  "13-14.4 s: HALF TIME: RED IS LAST",
+  "14.5 s: LAST AT HALF TIME WINS 2 IN 100",
+  "17.5-19.6 s: 4 MARBLES CHASING GREEN",
+  "19.8 s: GREEN HAS LED FOR 15 SECONDS",
+  "22.2 s: IS IT OVER? (green is alone, far ahead)",
+  "24.5-27 s: slow-motion finish, green from the left, red from the right. Red passes green just before the line",
+  "26.3 s: RED WINS! BY 0.05 SECONDS",
+  "27.9 s: GREEN LED FOR 19.9 SECONDS, while the other three come in behind",
+  "30.9 s: WHO CAME 3RD? 1ST red, 2ND green, 3RD ? COMMENT THE COLOUR",
+  "33.6 s to the end: the whole race rewinds into the first frame (loop)",
+  "names painted on the board: SPINNERS, RAMPS, BUMPERS, FUNNEL, LAST PEGS, FINISH. Every peg takes the colour of the last marble that touched it"
+ ],
+ "sound": "No voice. Soft marimba, each marble has its own note and it climbs as they go down the board. A light pulse, a heartbeat in the slow finish.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: five marbles of the same size and weight, constant gravity, bounces off pegs, bars, walls and each other, time step 1/480 s, fixed random seed 29. Only the starting spots (shuffled), a tiny shift and a tiny sideways push are random.",
+   "checked": "vertical/cues.py is the simulation itself; the scene only draws its saved positions."
+  },
+  {
+   "claim": "No colour is favoured.",
+   "checked": "python3 vertical/cues.py 10000 (about 11 min on 2 cores), wins for yellow, red, white, blue, green: 1992, 2033, 1950, 2033, 1992."
+  },
+  {
+   "claim": "The marble in last place at half time wins about 2 in 100 races.",
+   "checked": "Same 10,000 races: the winner was 1st, 2nd, 3rd, 4th, 5th at half time in 5803, 2273, 1176, 546, 202 races, so 2.0 %. Half time = half of the winner's time; place = how far down the board."
+  },
+  {
+   "claim": "Red wins by 0.05 s, was last at half time; green led without a break for 19.9 s until red passed it 0.1 s before the line.",
+   "checked": "run(29): finish times red 23.773, green 23.819 (gap 0.046 s), yellow 26.388, blue 26.608, white 27.392 s. At half time (11.89 s) the order is green, blue, white, yellow, red. Green is in front from 3.73 to 23.67 s. Race time, not slow-motion time. cues.py stops the build if the race comes out differently."
+  },
+  {
+   "claim": "They are catching up (9 to 11.3 s in the video).",
+   "checked": "Distance from green to 2nd place at race time 8, 9, 10 s: 424, 134, 85 pixels; to last place: 970, 456, 175 pixels."
+  },
+  {
+   "claim": "Closing question: yellow came 3rd.",
+   "checked": "Finish times above, yellow is 0.22 s ahead of blue. Its crossing is visible at 29.5 s in the video."
+  },
+  {
+   "claim": "Picked, not faked: this race was chosen for its ending.",
+   "checked": "Chosen among the first 200 seeds; the run itself is untouched. The caption says so."
+  },
+  {
+   "claim": "Simplified or exaggerated: the marbles do not spin and there is no friction or air drag. The round bumpers push a marble away faster than it came if it hits slowly. The spinners turn at constant speed whatever hits them. The first 2 s and the last moments before and after the finish are shown in slow motion.",
+   "checked": "Design choices, all visible as constants in cues.py (KICK, E, warp)."
+  }
+ ]
+}

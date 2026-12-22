@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Re-review: no open problems; new texts checked against the re-run race, 2 in 100, 0.046 s and yellow 3rd confirmed",
+  "files": "ff420f8b1a718ec7"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Re-review: dare inside 2 s, false reading and weak middle fixed; check that the longest text is readable; episode 003 should drop the shared structure",
+  "files": "ff420f8b1a718ec7"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems: captions, numbers and safe area match; cosmetic: order numbers briefly hidden during swaps at 2.0-2.7 s",
+  "files": "afb039ff7086cbb4"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover, sound-off clarity and loop work, -13.7 LUFS, no gaps; calmest part 11.3-13 s, RED WINS label briefly hides yellow and blue",
+  "files": "afb039ff7086cbb4"
+ }
+}
