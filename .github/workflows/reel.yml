@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       post: {description: 'Post to Instagram (off = only build)', type: boolean, default: false}
+      gap: {description: 'Minutes to leave after the last post', type: string, default: '75'}
 concurrency: {group: reel, cancel-in-progress: false}
 permissions: {contents: write, pages: write, id-token: write}
 jobs:
@@ -14,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: pick
-        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}', GAP_MIN: '75'}
+        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}', GAP_MIN: "${{ inputs.gap || '75' }}"}
         run: |
           EP=$(python3 publish.py next)
           if [ "$EVENT" = schedule ] && [ "$HAS_TOKEN" != true ]; then echo "::warning::IG_TOKEN is not set yet"; EP=; fi
