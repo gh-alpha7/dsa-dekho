@@ -1,0 +1,12 @@
+<style>@font-face{font-family:Anton;src:url(/Anton-Regular.ttf)}</style><body>
+<script type="module">
+import project from '/src/project.ts?project';
+import {Renderer,Vector2} from '@motion-canvas/core';
+await document.fonts.load('80px Anton');
+project.logger.onLogged.subscribe(l=>console.log(l.level,l.message,l.stack??''));
+const r=new Renderer(project);
+const base={name:'x',fps:30,size:new Vector2(1080,1920),resolutionScale:1,colorSpace:'srgb',background:null};
+window.go=(a,b)=>r.render({...base,range:[a,b],exporter:{name:'stream',options:{}}});
+window.still=async t=>{await r.renderFrame(base,t);return r.stage.finalBuffer.toDataURL('image/jpeg',.9).slice(23)};
+window.ready=1;
+</script>

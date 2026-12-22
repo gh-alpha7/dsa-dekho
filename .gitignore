@@ -1,0 +1,8 @@
+node_modules
+work
+out
+models
+engine/src/ep
+engine/stills
+engine/src/*.meta
+__pycache__
