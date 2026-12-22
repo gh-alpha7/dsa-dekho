@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Revised script: 5 strips is unique answer, no world claims, twist follows weakness; build must show +1.0 s breaks and a plain cooker lid",
+  "files": "11e11a5856c8fb0c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Revised script: strong line 1, rule makes you wait for each break; station joke needs whistle and dizzy eyes, umbrella break must land on 'late'",
+  "files": "11e11a5856c8fb0c"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, sound-off, ending fine; weakest stretch 28.3-31 s, -15.1 LUFS accepted",
+  "files": "f9c3bc4365ec6f4e"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: TOOT GAYA clear of the cards, captions, numbers, 5 strips, spelling fine",
+  "files": "f9c3bc4365ec6f4e"
+ }
+}

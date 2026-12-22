@@ -119,3 +119,91 @@ export function tag(c:C2,txt:string,x:number,y:number,size:number,fill:string,in
 /** z z z rising from a sleeper */
 export function zzz(c:C2,x:number,y:number,t:number,s=1,ph=0){c.save();c.fillStyle=COL.cream;c.textAlign='center';c.textBaseline='middle';
   for(let i=0;i<3;i++){const k=((t*.45+i/3+ph)%1+1)%1;c.globalAlpha=Math.min(1,k*5)*cl((1-k)*3);c.font=`${(30+44*k)*s}px Anton`;c.fillText('Z',x+(k*62+Math.sin(k*7)*10)*s,y-k*150*s);}c.restore();}
+
+// ---- added with 002: a rig for any costume, and Captain Jugaad's things
+export const Q:Record<string,Pose>={
+  shield:[-10,-4,128,150,60,140,34,-6,-26,-40],
+  brace:[-12,4,78,100,58,96,36,-6,-28,-36],
+  overhead:[-10,-10,150,178,120,168,22,0,-22,-30],
+  slam:[24,8,112,118,96,112,44,-8,-30,-44],
+  ram:[64,20,-30,-20,-40,-30,40,-20,-34,-60],
+  point:[4,0,86,90,-16,-10,12,2,-10,-12],
+  hold:[-8,-14,160,176,-46,40,14,2,-14,-16],
+  throwIt:[26,6,96,84,-60,-20,48,2,-36,-50],
+};
+export type Skin={body:string,edge:string,E?:number,m?:number,rot?:number,air?:number,face?:'grin'|'fierce'|'scared'|'dizzy'|'what'|'laugh'|'shut',ink?:string,
+  behind?:(c:C2,neck:number[])=>void,vest?:(c:C2)=>void,hat?:(c:C2)=>void,held?:(c:C2)=>void,heldA?:number};
+/** Like fighter, but the costume comes in as drawing functions. held is drawn in the front hand: up = -y, heldA degrees tilts it forward. */
+export function figure(c:C2,x:number,g:number,s:number,dir:number,p:Pose,o:Skin){
+  const m=o.m??.4,E=o.E??11,v=(a:number,l:number)=>[Math.sin(a*D)*l,Math.cos(a*D)*l],add=(a:number[],b:number[])=>[a[0]+b[0],a[1]+b[1]];
+  const hip=[0,0],up=(l:number)=>[Math.sin(p[0]*D)*l,-Math.cos(p[0]*D)*l],sh=up(118),nk=up(140),ha=(p[0]+p[1])*D,hd=add(nk,[Math.sin(ha)*44,-Math.cos(ha)*44]);
+  const eF=add(sh,v(p[2],74)),fF=add(eF,v(p[3],74)),eB=add(sh,v(p[4],74)),fB=add(eB,v(p[5],74)),kF=v(p[6],94),tF=add(kF,v(p[7],94)),kB=v(p[8],94),tB=add(kB,v(p[9],94));
+  const r=o.rot??0,rt=(q:number[])=>{const X=q[0]*dir;return [X*Math.cos(r)-(q[1]+60)*Math.sin(r),-60+X*Math.sin(r)+(q[1]+60)*Math.cos(r)];};
+  const low=Math.max(...[tF,tB,kF,kB,hip,fF,fB,eF,eB].map(q=>rt(q)[1]+13),rt(hd)[1]+46),oy=g-low*s-(o.air??0);
+  c.save();c.translate(x,oy);c.scale(s,s);c.translate(0,-60);c.rotate(r);c.translate(0,60);c.scale(dir,1);c.lineCap='round';c.lineJoin='round';
+  if(o.behind)o.behind(c,nk);
+  const limb=(a:number[],b:number[],d:number[],w:number)=>{c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.lineTo(d[0],d[1]);c.lineWidth=w;c.stroke();};
+  const dot=(q:number[],rr:number)=>{c.beginPath();c.arc(q[0],q[1],rr,0,7);c.fill();};
+  const aw=22+8*m,lw=24+6*m,W=14+32*m,w2=14+10*m;
+  const torso=()=>{c.beginPath();c.moveTo(-W,-118);c.lineTo(W,-118);c.lineTo(w2,0);c.lineTo(-w2,0);c.closePath();};
+  for(const pass of[0,1]){const x2=pass?0:E*2;c.strokeStyle=c.fillStyle=pass?o.body:o.edge;
+    limb(sh,eB,fB,aw+x2);dot(fB,16+6*m+x2/2);limb(hip,kB,tB,lw+x2);limb(hip,kF,tF,lw+x2);limb(tB,tB,[tB[0]+20,tB[1]],lw+x2);limb(tF,tF,[tF[0]+20,tF[1]],lw+x2);
+    c.save();c.rotate(p[0]*D);torso();c.lineWidth=14+x2;c.stroke();c.fill();c.restore();limb(sh,sh,nk,18+x2);dot(hd,46+x2/2);}
+  if(o.vest){c.save();c.rotate(p[0]*D);torso();c.clip();o.vest(c);c.restore();}
+  c.save();c.translate(hd[0],hd[1]);c.rotate(ha);
+  const f=o.face??'grin';c.strokeStyle=c.fillStyle=o.ink??o.edge;c.lineWidth=6;
+  for(const ex of[0,29]){
+    if(f==='dizzy'){c.beginPath();c.moveTo(ex-8,-14);c.lineTo(ex+8,2);c.moveTo(ex+8,-14);c.lineTo(ex-8,2);c.stroke();}
+    else if(f==='laugh'||f==='shut'){c.beginPath();if(f==='laugh')c.arc(ex,-2,8,Math.PI,0);else c.arc(ex,-9,8,0,Math.PI);c.stroke();}
+    else{c.beginPath();c.arc(ex,-6,f==='scared'||f==='what'?10:7,0,7);c.fill();}
+    if(f==='fierce'){c.beginPath();c.moveTo(ex-10,-24);c.lineTo(ex+10,-16+(ex<10?0:-6));c.stroke();}}
+  c.beginPath();
+  if(f==='grin'){c.arc(15,10,15,.1,Math.PI-.1);c.stroke();}
+  else if(f==='laugh'){c.arc(15,12,16,0,Math.PI);c.closePath();c.fill();}
+  else if(f==='what'||f==='dizzy'){c.arc(16,24,8,0,7);c.fill();}
+  else if(f==='scared'){c.moveTo(0,25);c.lineTo(8,18);c.lineTo(16,25);c.lineTo(24,18);c.lineTo(32,25);c.stroke();}
+  else{c.moveTo(4,22);c.lineTo(28,20);c.stroke();}
+  if(o.hat)o.hat(c);c.restore();
+  if(o.held){c.save();c.translate(fF[0],fF[1]);c.rotate((o.heldA??0)*D);o.held(c);c.restore();}
+  for(const pass of[0,1]){const x2=pass?0:E*2;c.strokeStyle=c.fillStyle=pass?o.body:o.edge;limb(sh,eF,fF,aw+x2);dot(fF,17+7*m+x2/2);}
+  c.restore();
+  const w=(q:number[])=>{const a=rt(q);return [x+a[0]*s,oy+a[1]*s];};return {head:w(hd),fist:w(fF),foot:w(tF)};
+}
+export const STEEL='#C9D2F0';
+const ol=(c:C2,fill:string,w=9)=>{c.lineWidth=w;c.strokeStyle=COL.ink;c.lineJoin='round';c.stroke();c.fillStyle=fill;c.fill();};
+/** Captain Jugaad: upside-down kadhai as helmet, taped glasses, coral vest, checked gamcha */
+export const jugaad=(t:number,o:Partial<Skin>={}):Skin=>({body:COL.cream,edge:COL.ink,m:.3,
+  behind:(c,n)=>{const w=(k:number)=>Math.sin(t*9+k*1.6)*(5+k*5);c.beginPath();c.moveTo(n[0],n[1]-6);c.quadraticCurveTo(n[0]-60,n[1]-20+w(1),n[0]-122,n[1]+16+w(2));c.lineTo(n[0]-112,n[1]+54+w(2));c.quadraticCurveTo(n[0]-50,n[1]+26+w(1),n[0],n[1]+24);c.closePath();ol(c,COL.coral,16);
+    c.strokeStyle=COL.cream;c.lineWidth=5;for(const k of[.45,.65,.85]){c.beginPath();c.moveTo(n[0]-122*k,n[1]-6+20*k+w(k*2));c.lineTo(n[0]-116*k,n[1]+26+22*k+w(k*2));c.stroke();}},
+  vest:c=>{c.fillStyle=COL.coral;c.fillRect(-60,-130,120,122);c.fillStyle=COL.cream;c.fillRect(2,-130,9,122);c.fillStyle=COL.ink;c.fillRect(-60,-16,120,18);c.fillStyle=COL.yellow;c.fillRect(-20,-62,18,24);},
+  hat:c=>{c.lineWidth=6;c.strokeStyle=COL.ink;for(const e of[0,30]){c.beginPath();c.arc(e,-6,15,0,7);c.stroke();}
+    c.beginPath();c.arc(0,-20,54,Math.PI,0);c.closePath();ol(c,STEEL,9);for(const s of[-1,1]){c.beginPath();c.arc(s*60,-24,11,0,7);c.lineWidth=8;c.stroke();}
+    c.save();c.translate(-8,-46);c.rotate(-.35);c.fillStyle=COL.yellow;c.fillRect(-24,-7,48,14);c.rotate(1.3);c.fillRect(-20,-7,40,14);c.restore();},...o});
+/** the hammer goon: monkey cap, striped vest */
+export const hammerGoon=(o:Partial<Skin>={}):Skin=>({body:COL.ink,edge:COL.cream,ink:COL.cream,E:8,m:.75,
+  vest:c=>{c.fillStyle=COL.cream;for(let i=0;i<4;i++)c.fillRect(-60,-108+i*28,120,12);},
+  hat:c=>{c.beginPath();c.arc(0,-14,51,Math.PI*1.02,-.02);c.closePath();c.lineWidth=7;c.strokeStyle=COL.cream;c.stroke();c.fillStyle=COL.coral;c.fill();c.fillStyle=COL.cream;c.fillRect(-54,-28,108,13);c.beginPath();c.arc(-4,-70,15,0,7);c.fill();},...o});
+/** long wooden mallet, handle end at 0,0 */
+export function mallet(c:C2){c.beginPath();c.rect(-10,-190,20,214);ol(c,COL.yellow,10);c.beginPath();c.roundRect(-112,-292,224,126,20);ol(c,COL.coral,12);c.fillStyle=COL.ink;c.fillRect(-84,-292,14,126);c.fillRect(70,-292,14,126);c.fillStyle=COL.cream;c.font='66px Anton';c.textAlign='center';c.textBaseline='middle';}
+/** umbrella, hand at 0,0. bad 0..1 = turned inside out */
+export function umbrella(c:C2,bad=0,squash=0){
+  c.strokeStyle=COL.ink;c.lineCap='round';c.lineWidth=12;c.beginPath();c.moveTo(0,-150);c.lineTo(0,26);c.arc(-14,26,14,0,Math.PI);c.stroke();
+  const R=165,top=-172+squash*40,h=lerp(108-squash*50,-96,bad),n=6;
+  for(let i=0;i<n;i++){const x0=-R+i*2*R/n,x1=x0+2*R/n,e=(x:number)=>top+h*(1-(1-Math.abs(x)/R)*.12)+(bad>.5?((i*37)%23)-10:0);
+    c.beginPath();c.moveTo(0,top);c.quadraticCurveTo(x0*.8,top+h*.12,x0,e(x0));if(bad<.5)c.quadraticCurveTo((x0+x1)/2,e(x0)-26,x1,e(x1));else c.lineTo((x0+x1)/2,top+h*.4),c.lineTo(x1,e(x1));
+    c.quadraticCurveTo(x1*.8,top+h*.12,0,top);c.closePath();ol(c,i%2?COL.cream:COL.coral,8);}
+  c.beginPath();c.moveTo(0,top);c.lineTo(0,top-24);c.lineWidth=10;c.stroke();
+}
+/** cooker lid held towards the enemy. half: 0 whole, -1/1 only the upper or lower half */
+export function lid(c:C2,half=0){c.save();if(half){c.beginPath();c.moveTo(-160,0);for(let i=0;i<=8;i++)c.lineTo(-160+i*40,(i%2?16:-16));c.lineTo(160,half*220);c.lineTo(-160,half*220);c.closePath();c.clip();}
+  c.beginPath();c.ellipse(0,0,86,122,0,0,7);ol(c,STEEL,11);c.beginPath();c.ellipse(4,0,62,92,0,0,7);c.lineWidth=5;c.strokeStyle=COL.ink;c.stroke();
+  c.beginPath();c.roundRect(-20,-16,120,32,12);ol(c,COL.ink,4);c.beginPath();c.rect(-6,-76,24,34);ol(c,COL.yellow,7);c.beginPath();c.arc(6,-80,15,0,7);ol(c,COL.coral,7);c.restore();}
+/** chappal seen from above, toe up. bad = strap snapped */
+export function chappal(c:C2,bad=0){c.beginPath();c.moveTo(0,-84);c.bezierCurveTo(52,-84,50,-30,34,8);c.bezierCurveTo(30,40,40,78,0,80);c.bezierCurveTo(-40,78,-30,40,-34,8);c.bezierCurveTo(-50,-30,-52,-84,0,-84);c.closePath();ol(c,COL.coral,10);
+  c.beginPath();c.ellipse(0,42,19,24,0,0,7);c.fillStyle=COL.cream;c.fill();
+  c.strokeStyle=COL.ink;c.lineWidth=17;c.lineCap='round';for(const s of[-1,1]){c.beginPath();if(bad){c.moveTo(s*36,4);c.quadraticCurveTo(s*(50+20*bad),-40*bad,s*(66+26*bad),-60*bad);}else{c.moveTo(0,-46);c.quadraticCurveTo(s*24,-34,s*36,4);}c.stroke();}
+}
+/** one full second, drawn as a filling clock. u = seconds since the hit */
+export function oneSec(c:C2,x:number,y:number,u:number,size=74){if(u<0||u>1.05)return;const k=Math.min(1,u/.12);c.save();c.translate(x,y);c.scale(k,k);
+  c.beginPath();c.arc(0,0,size,0,7);ol(c,COL.cream,12);c.beginPath();c.moveTo(0,0);c.arc(0,0,size-8,-Math.PI/2,-Math.PI/2+Math.PI*2*Math.min(1,u));c.closePath();c.fillStyle=COL.coral;c.fill();
+  c.fillStyle=COL.ink;c.font=`${size*.62}px Anton`;c.textAlign='center';c.textBaseline='middle';c.fillText(Math.min(1,u).toFixed(1),0,4);c.restore();}

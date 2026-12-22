@@ -1,0 +1,10 @@
+{
+ "title": "Hathode Ke Saamne Chhata?! | Captain Jugaad",
+ "topic": "Captain Jugaad fights with an umbrella, a pressure cooker lid and a chappal",
+ "answer": "5",
+ "caption": "Hathode ke saamne chhata?! ☂️🔨\n\nCaptain Jugaad ka har jugaad tootta hai, bas ek second late. Mummy ki chappal bhi. 😂\n\nLaal khambe par tape ki kitni neeli pattiyan lagi thi? Dobara dekho aur comment karo 👇\n\nUs dost ko bhejo jo sab kuch tape se theek karta hai.\n\n#stickman #animation #jugaad #comedy #hindicomedy",
+ "facts": [
+  {"claim": "The red pillar carries exactly 5 blue tape strips, countable from the start until the house falls", "check": "Drawn by one constant in scene.tsx (TAPES, length 5); no other blue tape touches the pillar"},
+  {"claim": "Every object breaks exactly one second after its hit", "check": "cues.py sets each break time to hit time + 1.0 s; umbrella, lid, chappal, pillar"}
+ ]
+}
