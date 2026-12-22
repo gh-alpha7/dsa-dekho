@@ -14,6 +14,7 @@ jobs:
     environment: {name: github-pages}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # a queued run must see what the run before it posted
       - id: pick
         env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}', GAP_MIN: "${{ inputs.gap || '75' }}"}
         run: |
