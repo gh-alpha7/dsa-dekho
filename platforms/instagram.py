@@ -12,10 +12,13 @@ def call(path,data=None,**q):
         try:m=json.load(e)['error'].get('message','')
         except Exception:m=''
         sys.exit(f'Instagram said {e.code} on {path.split("/")[-1]}: {m}'.replace(TOK or '\0','***'))
-def post(cfg,content,meta,url):
+def check(cfg):
     if not TOK:sys.exit(f"secret {cfg['token_secret']} is not set")
     uid=cfg['ig_user_id'];me=call(f'{V}/{uid}',fields='username')
-    if not cfg['handle'] or me['username']!=cfg['handle']:sys.exit(f"token belongs to another account, expected {cfg['handle']}")
+    if not cfg['handle'] or me['username']!=cfg['handle']:sys.exit(f"token belongs to {me['username']}, expected {cfg['handle']}")
+    return uid
+def post(cfg,content,meta,url):
+    uid=check(cfg)
     # a rerun after a lost commit must not post twice
     for x in call(f'{V}/{uid}/media',fields='id,caption',limit=25).get('data',[]):
         if (x.get('caption') or '').strip()==content['caption'].strip():print('already posted');return x['id']

@@ -2,6 +2,7 @@
 python3 publish.py next <channel>            -> next reviewed episode to post (empty if none)
 python3 publish.py waiting <channel>         -> how many reviewed episodes are waiting
 python3 publish.py secret <channel>          -> name of the GitHub secret with its token
+python3 publish.py check <channel>           -> does the token belong to this account? posts nothing
 python3 publish.py post <channel>/<episode> <video_url>"""
 import sys,os,json,datetime,importlib
 from review import missing
@@ -9,12 +10,15 @@ now=lambda:datetime.datetime.now(datetime.timezone.utc)
 cmd,*a=sys.argv[1:] or ['help']
 if cmd=='turn':
     s=json.load(open('schedule.json'));o=s['order'];print(o[int(now().timestamp()//3600//s['every_hours'])%len(o)]);sys.exit()
-if cmd not in('next','waiting','secret','post'):sys.exit(__doc__)
+if cmd not in('next','waiting','secret','check','post'):sys.exit(__doc__)
 ch,_,ep=a[0].partition('/');D=f'channels/{ch}';LOG=D+'/published.json'
 cfg=json.load(open(D+'/config.json'));done=json.load(open(LOG));to=cfg['outputs']['vertical']
 eps=sorted(os.listdir(D+'/episodes')) if os.path.isdir(D+'/episodes') else []
 queue=[e for e in eps if any(p not in done.get(e,{}) for p in to) and not missing(f'{D}/episodes/{e}')]
 if cmd=='secret':print(cfg['token_secret'])
+elif cmd=='check':
+    from platforms import instagram as ig
+    ig.check(cfg);q=ig.call(f"{ig.V}/{cfg['ig_user_id']}/content_publishing_limit",fields='quota_usage,config');print('OK',cfg['handle'],'can publish, limit:',q.get('data'))
 elif cmd=='waiting':print(len(queue))
 elif cmd=='next':
     # two triggers can start the workflow; keep posts of one channel at least GAP_MIN minutes apart

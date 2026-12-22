@@ -1,0 +1,18 @@
+name: Check tokens
+on: {workflow_dispatch: {}}   # reads account names only, posts nothing
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {ch: dsa, secret: IG_TOKEN}
+          - {ch: physics, secret: IG_TOKEN_PHYSICS}
+          - {ch: stickman, secret: IG_TOKEN_STICKMAN}
+    name: ${{ matrix.ch }}
+    steps:
+      - uses: actions/checkout@v4
+      - env: {IG_TOKEN: '${{ secrets[matrix.secret] }}'}
+        run: python3 publish.py check ${{ matrix.ch }} 2>&1 | tee r.txt; R=${PIPESTATUS[0]}; echo "::notice::$(tr '\n' ' ' < r.txt)"; exit $R
