@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: taunt gone, nine beaten in caption, count and 15 s hold, answer 10 is unique",
+  "files": "acca5c633e87cb9e"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: open question with deadline, count to ten pulls, villain giving in to Monday is the laugh",
+  "files": "acca5c633e87cb9e"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: final card clear, numbers, captions, spelling and safe area fine",
+  "files": "e6c907eb302f3eb5"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, pace, sound-off, ending and loudness fine",
+  "files": "e6c907eb302f3eb5"
+ }
+}
