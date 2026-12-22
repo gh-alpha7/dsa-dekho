@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Two Pointers: pair with a given sum, two people walking towards each other
 - Hash Map: finding one coat among 10,000 with a token number
 - Sliding Window: best 7 days in a year without recounting
 - Stack: undo, and matching brackets
@@ -16,3 +15,4 @@
 - Big O: 1 second against 31 years, same problem
 ## Done
 - 001 Binary Search
+- 002 Two Pointers
