@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Sliding Window: best 7 days in a year without recounting
 - Stack: undo, and matching brackets
 - Queue vs Stack: ticket line against a pile of plates
 - Recursion: asking the person in front which row this is
@@ -16,3 +15,4 @@
 - 001 Binary Search
 - 002 Two Pointers
 - 003 Hash Map
+- 004 Sliding Window
