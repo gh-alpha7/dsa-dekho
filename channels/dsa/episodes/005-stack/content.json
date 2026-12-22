@@ -1,0 +1,14 @@
+{
+ "title": "10 Bracket, 1 Galat: 3 Second Mein Dhoondho | Stack",
+ "topic": "Stack",
+ "answer": "4",
+ "caption": "{ ( [ ] ) [ ( ) ) }\nEk bracket galat band hua hai. 3 second mein mila? 👀\n\nYe hai Stack: bracket khula toh chudi pehno, band hua toh sabse upar wali utaaro. Rang alag? Galti wahin hai.\n\nAb ye line dekho: ( [ ] { ( [ ] ) } )\nHaath pe ek saath zyada se zyada kitni chudiyan hongi? Number comment karo 👇\n\nUs dost ko bhejo jiska code ek bracket pe atka rehta hai.\n\n#dsa #stack #codinginterview #leetcode #programminghindi",
+ "facts": [
+  {"claim": "{([])[())} has 10 brackets and exactly one is closed wrongly: the 9th, a ) where the open bracket on top is [. It should be ].", "checked": "Ran a stack matcher in Python: stops at index 8 with ) while the top is [. Trying every other single closing bracket: only changing index 8 to ] makes the line valid."},
+  {"claim": "After the fix the stack ends empty, which means every bracket is matched.", "checked": "Same matcher: {([])[()]} ends with an empty stack. Valid = no mismatch on the way and nothing left at the end."},
+  {"claim": "Bangles on an arm behave like a stack: the last one put on comes off first (LIFO).", "checked": "They go on and come off only over the hand."},
+  {"claim": "Undo (Ctrl+Z) takes back the most recent change first.", "checked": "Standard linear undo in text editors, the textbook use of a stack."},
+  {"claim": "Closing question: ([]{([])}) needs at most 4 bangles at once.", "checked": "Same matcher with a maximum counter: valid line, 5 opening brackets, maximum depth 4."}
+ ],
+ "colours": "round ( ) = blue, square [ ] = red, curly { } = black. The line of the question is on screen the whole time it is asked."
+}

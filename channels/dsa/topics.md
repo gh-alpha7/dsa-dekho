@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Stack: undo, and matching brackets
 - Queue vs Stack: ticket line against a pile of plates
 - Recursion: asking the person in front which row this is
 - Memoization: Fibonacci, 1 lakh calls becoming 50
@@ -16,3 +15,4 @@
 - 002 Two Pointers
 - 003 Hash Map
 - 004 Sliding Window
+- 005 Stack

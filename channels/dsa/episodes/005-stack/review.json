@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Matcher re-run, 9th bracket is the only wrong closer, answer 4 confirmed, LIFO and undo checked in 4 lecture notes/textbook; no blocking problems",
+  "files": "9ba90e0cde2011eb"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Real dare in 2-3 s, new metaphor, honest, sendable; suggestions only: a3 could speak to finders too, Ctrl+Z line could be shorter",
+  "files": "9ba90e0cde2011eb"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems: text in safe area, numbers, captions and bracket logic match; only cosmetic notes (brief overlaps while things move)",
+  "files": "61f4fdd87237b968"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover and dare work, clear without sound, no still stretch over 1.2 s, -14.6 LUFS; slowest parts 17-19 s and 22-24 s",
+  "files": "61f4fdd87237b968"
+ }
+}
