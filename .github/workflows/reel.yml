@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: pick
-        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}', GAP_MIN: '100'}
+        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}', GAP_MIN: '75'}
         run: |
           EP=$(python3 publish.py next)
           if [ "$EVENT" = schedule ] && [ "$HAS_TOKEN" != true ]; then echo "::warning::IG_TOKEN is not set yet"; EP=; fi
