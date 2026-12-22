@@ -1,0 +1,40 @@
+{
+ "title": "Can It Get Out In 30 Seconds?",
+ "topic": "One ball, gravity, 8 spinning rings with one gap each",
+ "answer": "3",
+ "caption": "96 out of 100 tries fail. Does this one make it? ⏳\n\n1 ball, 8 spinning rings, 1 gap in each. A computer simulation: gravity pulls, the ball bounces, nothing pushes it towards the gap.\n\nI ran 10,000 random starts. Only 366 got out in 30 seconds. I picked this run for its tense finish.\n\nWhich ring held the ball the longest? Count from the smallest ring = 1. Comment the number 👇\n\n#physics #satisfying #simulation #asmr #oddlysatisfying",
+ "on_screen": [
+  "0-2.6 s: CAN IT GET OUT? (with a 30.0 s countdown, ball already bouncing)",
+  "2.6-5.4 s: 96 OF 100 TRIES FAIL",
+  "10-12 s: 20 SECONDS LEFT",
+  "15 s: HALF TIME. 5 RINGS LEFT",
+  "25.4 s: LAST RING!",
+  "27.8 s: SO CLOSE! (ball hits the wall just beside the last gap)",
+  "29.8 s: it gets out, slow motion, 0.2 SECONDS LEFT",
+  "31.5 s to the end: WHICH RING HELD LONGEST? 1 = SMALLEST. Then the rings pop back and it loops into the first frame",
+  "all the time: a row of 8 numbered dots, the current ring lit, broken ones crossed out"
+ ],
+ "sound": "No voice. One soft kalimba note per bounce in a pentatonic scale, a chord when a ring breaks, soft ticks in the last 5 seconds.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: constant downward gravity, a ball that bounces off the ring walls and the round ends of the gap, time step 1/960 s, fixed random seed 9335.",
+   "checked": "vertical/cues.py is the simulation itself; the scene only draws its saved positions."
+  },
+  {
+   "claim": "96 of 100 tries fail / 366 of 10,000 random starts get out in 30 s.",
+   "checked": "python3 vertical/cues.py 10000 (about 90 s): 366 of 10000 escape = 3.7 %, so 96.3 % fail. Only the random start (ball direction, ring spin speed and gap position) changes."
+  },
+  {
+   "claim": "This run gets out after 29.77 s, 0.2 s before the limit; one of the closest finishes.",
+   "checked": "run(9335): ring break times 3.27, 5.40, 13.02, 16.66, 17.80, 21.16, 25.39, 29.77 s. Of the 366 escapes only 14 are this late or later. The seed was picked for its tense ending; the run itself is untouched."
+  },
+  {
+   "claim": "Closing question: ring 3 held the ball the longest, 7.6 s.",
+   "checked": "Time held by ring 1 to 8: 3.27, 2.13, 7.62, 3.64, 1.14, 3.36, 4.22, 4.39 s."
+  },
+  {
+   "claim": "Exaggerated: hits on the ring wall lose no energy (a real ball loses some at each bounce). The gap ends move with the spinning ring, so a hit on one can speed the ball up or slow it down: in this run 6 such hits leave it about 2.3 times faster, measured at the height of the centre. The rings keep spinning at constant speed whatever hits them. There is no air drag and no friction, a ring vanishes as soon as the ball is through, and the flight after the escape is shown in slow motion with the clock stopped.",
+   "checked": "Energy v^2/2 - G*y logged at every hit: unchanged at the 97 wall hits, changed at the 6 hits on gap ends (at 4.35, 11.63, 11.68, 11.74, 13.04 and 17.79 s), about 5 times the starting energy at the end. An elastic hit on a moving wall does this in reality too. The rest are design choices."
+  }
+ ]
+}

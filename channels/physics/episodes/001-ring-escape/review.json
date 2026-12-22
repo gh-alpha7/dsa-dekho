@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Re-review: energy change at gap ends now disclosed; 366/10,000, break times, ring 3 = 7.62 s all re-run and confirmed",
+  "files": "af4373c737c8cfc4"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Re-review: open question at 0 s, builds well, honest, sendable; suggestions: 5-10 s needs something to react to, stake could come earlier",
+  "files": "af4373c737c8cfc4"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems: text in safe area, numbers and texts match; cosmetic notes: brief overlap in the loop at 34.1 s, 20 SECONDS LEFT stays 2 s",
+  "files": "61eb7f880761b93b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover and loop work, clear without sound, -14.7 LUFS, no gaps; slowest part 5.4-10 s, two closer misses not labelled",
+  "files": "61eb7f880761b93b"
+ }
+}
