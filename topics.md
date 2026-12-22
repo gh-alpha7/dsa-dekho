@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Hash Map: finding one coat among 10,000 with a token number
 - Sliding Window: best 7 days in a year without recounting
 - Stack: undo, and matching brackets
 - Queue vs Stack: ticket line against a pile of plates
@@ -16,3 +15,4 @@
 ## Done
 - 001 Binary Search
 - 002 Two Pointers
+- 003 Hash Map
