@@ -2,7 +2,7 @@
 python3 publish.py post <episode> <video_url>  -> posts it as a Reel and records it in published.json
 Needs IG_TOKEN (a GitHub secret). The token is never printed."""
 import sys,os,json,time,urllib.request,urllib.parse,urllib.error,datetime
-API=os.environ.get('IG_API','https://graph.instagram.com');V='v25.0';TOK=os.environ.get('IG_TOKEN','')
+API=os.environ.get('IG_API','https://graph.facebook.com');V='v25.0';TOK=os.environ.get('IG_TOKEN','')
 WAIT=float(os.environ.get('IG_WAIT','20'));LOG='published.json'
 done=json.load(open(LOG)) if os.path.exists(LOG) else {}
 def call(path,data=None,**q):
@@ -21,10 +21,10 @@ if sys.argv[1]=='waiting':
     print(sum(e not in done for e in os.listdir('episodes')));sys.exit()
 ep,url=sys.argv[2:4];meta=json.load(open(f'episodes/{ep}/meta.json'))
 if not TOK:sys.exit('IG_TOKEN is not set')
-me=call(f'{V}/me',fields='user_id,username')
+uid=os.environ.get('IG_USER_ID','17841480773237161')
+me=call(f'{V}/{uid}',fields='username')
 want=os.environ.get('IG_USERNAME','dsa.dekho')
 if me['username']!=want:sys.exit(f'token belongs to another account, expected {want}')
-uid=me['user_id']
 # a rerun after a lost commit must not post twice
 for x in call(f'{V}/{uid}/media',fields='id,caption',limit=25).get('data',[]):
     if (x.get('caption') or '').strip()==meta['caption'].strip():record(ep,x['id']);print('already posted');sys.exit()
