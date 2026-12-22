@@ -1,6 +1,8 @@
 """Posts one Reel. Needs IG_TOKEN in the environment. The token is never printed."""
 import sys,os,json,time,urllib.request,urllib.parse,urllib.error
-API=os.environ.get('IG_API','https://graph.facebook.com');V='v25.0';TOK=os.environ.get('IG_TOKEN','')
+V='v25.0';TOK=os.environ.get('IG_TOKEN','').strip()
+# a token from Instagram login starts with IG and needs no Facebook Page; one from Facebook login starts with EA
+API=os.environ.get('IG_API') or ('https://graph.instagram.com' if TOK.startswith('IG') else 'https://graph.facebook.com')
 WAIT=float(os.environ.get('IG_WAIT','20'))
 def call(path,data=None,**q):
     q['access_token']=TOK;enc=urllib.parse.urlencode
