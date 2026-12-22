@@ -1,0 +1,22 @@
+{
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: strong line 1, new f2 is a real punchline; show who waits at the ground floor, fill the pause after Ji aunty",
+  "files": "7b4b5dfd107ad009"
+ },
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: 38.0 s, answer 3 unique, story rules limited to this lift; video must show 3 clearly, routers lit with batteries",
+  "files": "7b4b5dfd107ad009"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Captions, numbers, 3 on display and wall fine; minor: hit words slip behind signal box 2-3 frames, SEEDHI sign at the edge",
+  "files": "cc09af3560aa981d"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover, every line changes, sound-off, ending fine; -14.8 LUFS, no gaps; minor: true peak +1.2 dBFS",
+  "files": "cc09af3560aa981d"
+ }
+}

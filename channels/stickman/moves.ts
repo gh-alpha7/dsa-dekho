@@ -207,3 +207,74 @@ export function chappal(c:C2,bad=0){c.beginPath();c.moveTo(0,-84);c.bezierCurveT
 export function oneSec(c:C2,x:number,y:number,u:number,size=74){if(u<0||u>1.05)return;const k=Math.min(1,u/.12);c.save();c.translate(x,y);c.scale(k,k);
   c.beginPath();c.arc(0,0,size,0,7);ol(c,COL.cream,12);c.beginPath();c.moveTo(0,0);c.arc(0,0,size-8,-Math.PI/2,-Math.PI/2+Math.PI*2*Math.min(1,u));c.closePath();c.fillStyle=COL.coral;c.fill();
   c.fillStyle=COL.ink;c.font=`${size*.62}px Anton`;c.textAlign='center';c.textBaseline='middle';c.fillText(Math.min(1,u).toFixed(1),0,4);c.restore();}
+
+// ---- added with 003: Network Nari, a thief, aunty, neighbours, routers, teleport
+export const N:Record<string,Pose>={
+  carry:[-4,-2,158,176,146,172,14,2,-12,-14],
+  wave:[-4,-6,122,160,-30,-14,12,4,-12,-12],
+  zap:[-6,-10,120,60,-120,-60,34,-10,-34,10],
+  reach:[-6,-24,138,158,-20,-10,10,4,-10,-10],
+  look:[-3,-24,8,8,-8,-6,8,3,-8,-8],
+  bow:[16,10,60,150,40,150,8,2,-8,-10],
+  show:[22,10,64,58,20,50,20,2,-16,-22],
+  press:[-4,-6,96,104,-30,-20,14,4,-12,-14],
+};
+/** eyes on a coloured mask band, or plain eyes. Used when the hat covers the eyes that figure() drew */
+const eyesOn=(c:C2,face:string|undefined,col:string)=>{c.strokeStyle=c.fillStyle=col;c.lineWidth=6;c.lineCap='round';for(const ex of[0,29]){c.beginPath();
+  if(face==='dizzy'){c.moveTo(ex-8,-14);c.lineTo(ex+8,2);c.moveTo(ex+8,-14);c.lineTo(ex-8,2);c.stroke();}
+  else if(face==='laugh'){c.arc(ex,-2,8,Math.PI,0);c.stroke();}else if(face==='shut'){c.arc(ex,-9,8,0,Math.PI);c.stroke();}
+  else{c.arc(ex,-6,face==='scared'||face==='what'?11:7,0,7);c.fill();}}};
+/** five signal bars, x centre, y base line, lit 0..5 */
+export function bars(c:C2,x:number,y:number,s:number,lit:number,on=COL.yellow,off='rgba(255,243,220,.28)',edge=0){
+  for(let i=0;i<5;i++){const h=(i+1)*.2*s,w=s*.17,x0=x+(i-2)*s*.23-w/2,k=cl(lit-i);if(edge){c.fillStyle=COL.ink;c.fillRect(x0-edge,y-h-edge,w+2*edge,h+2*edge);}
+    c.fillStyle=off;c.fillRect(x0,y-h,w,h);c.fillStyle=on;c.fillRect(x0,y-h*k,w,h*k);}}
+/** Network Nari: hair bun with an aerial, yellow top whose bars show her signal (0..5) */
+export const nari=(t:number,sig:number,o:Partial<Skin>={}):Skin=>({body:COL.cream,edge:COL.ink,m:.22,
+  behind:(c,n)=>{const w=(k:number)=>Math.sin(t*8+k*1.5)*(5+k*5);for(const d of[0,1]){c.beginPath();c.moveTo(n[0],n[1]-4);c.quadraticCurveTo(n[0]-70,n[1]+6+w(1),n[0]-128-d*20,n[1]+44+d*46+w(2));c.lineTo(n[0]-104-d*20,n[1]+76+d*46+w(2));c.quadraticCurveTo(n[0]-50,n[1]+40+w(1),n[0],n[1]+24);c.closePath();ol(c,COL.coral,14);}},
+  vest:c=>{c.fillStyle=COL.yellow;c.fillRect(-60,-130,120,122);c.fillStyle=COL.ink;c.fillRect(-60,-14,120,16);bars(c,2,-34,46,sig,COL.ink,'rgba(11,15,46,.22)');},
+  hat:c=>{c.fillStyle=COL.ink;c.beginPath();c.arc(0,0,51,Math.PI*.72,Math.PI*1.86);c.quadraticCurveTo(10,-30,-22,-20);c.quadraticCurveTo(-34,8,-30,40);c.closePath();c.fill();
+    c.beginPath();c.arc(-22,-58,24,0,7);c.fill();c.lineCap='round';c.lineWidth=9;c.strokeStyle=COL.ink;c.beginPath();c.moveTo(-22,-70);c.lineTo(-22+(sig<1?14:0),-112);c.stroke();
+    c.beginPath();c.arc(-22+(sig<1?14:0),-114,12,0,7);ol(c,sig<1?STEEL:COL.coral,7);
+    if(sig>=1){c.lineWidth=6;for(let i=0;i<2;i++){const k=(t*1.6+i/2)%1;c.globalAlpha=1-k;c.strokeStyle=COL.yellow;for(const a of[0,Math.PI]){c.beginPath();c.arc(-22,-114,20+k*34,a-.7,a+.7);c.stroke();}}c.globalAlpha=1;}
+    c.fillStyle=COL.coral;c.save();c.rotate(-.12);c.fillRect(-46,-34,84,10);c.restore();},...o});
+/** a generic thief: cap, eye band, striped shirt */
+export const chor=(o:Partial<Skin>={}):Skin=>({body:COL.ink,edge:COL.cream,ink:COL.cream,E:8,m:.35,
+  vest:c=>{for(let i=0;i<6;i++){c.fillStyle=i%2?COL.ink:COL.coral;c.fillRect(-60,-128+i*22,120,22);}},
+  hat:c=>{c.fillStyle=COL.yellow;c.fillRect(-46,-22,93,32);eyesOn(c,o.face,COL.ink);c.beginPath();c.arc(-2,-20,50,Math.PI,0);c.closePath();c.lineWidth=7;c.strokeStyle=COL.cream;c.stroke();c.fillStyle=COL.blue;c.fill();c.fillRect(30,-31,44,13);c.strokeRect(30,-31,44,13);},...o});
+/** a neighbour with a coloured shirt; held phone shows a crossed wifi sign */
+export const neighbour=(shirt:string,cap:string|null,o:Partial<Skin>={}):Skin=>({body:COL.cream,edge:COL.ink,m:.3,
+  vest:c=>{c.fillStyle=shirt;c.fillRect(-60,-130,120,132);},hat:c=>{c.fillStyle=cap??COL.ink;c.beginPath();c.arc(0,-6,50,Math.PI*1.02,Math.PI*1.9);c.quadraticCurveTo(0,-38,-49,-8);c.closePath();c.fill();},held:c=>{c.translate(6,-42);deadPhone(c);},...o});
+export function deadPhone(c:C2){c.beginPath();c.roundRect(-30,-48,60,96,9);ol(c,COL.ink,12);c.beginPath();c.roundRect(-23,-40,46,80,5);c.fillStyle=COL.cream;c.fill();c.strokeStyle=COL.ink;c.lineWidth=6;c.lineCap='round';
+  for(const r of[10,21]){c.beginPath();c.arc(0,12,r,-Math.PI*.78,-Math.PI*.22);c.stroke();}c.strokeStyle=COL.coral;c.lineWidth=8;c.beginPath();c.moveTo(-15,-20);c.lineTo(15,20);c.stroke();}
+/** aunty in a sari, drawn whole. arm: angle of the front arm, 0 down, 90 forward */
+export function aunty(c:C2,x:number,g:number,s:number,dir:number,o:{t:number,arm?:number,head?:number,talk?:boolean,walk?:number,face?:'calm'|'what',col?:string,phone?:boolean}){
+  const D2=Math.PI/180,b=o.walk?Math.abs(Math.sin(o.walk))*9:0;c.save();c.translate(x,g-b);c.scale(s*dir,s);c.lineJoin=c.lineCap='round';const col=o.col??COL.blue;
+  c.fillStyle=COL.ink;const st=o.walk?Math.sin(o.walk)*16:0;for(const q of[-22+st,24-st]){c.beginPath();c.ellipse(q,b-8,26,10,0,0,7);c.fill();}
+  c.beginPath();c.moveTo(-46,-190);c.lineTo(44,-190);c.quadraticCurveTo(70,-90,72,-12);c.lineTo(-72,-12);c.quadraticCurveTo(-68,-100,-46,-190);c.closePath();ol(c,col,12);
+  c.fillStyle=COL.yellow;c.fillRect(-70,-34,140,14);
+  c.beginPath();c.moveTo(-44,-292);c.lineTo(40,-292);c.lineTo(46,-186);c.lineTo(-48,-186);c.closePath();ol(c,COL.coral,12);
+  c.beginPath();c.moveTo(-46,-296);c.lineTo(-14,-296);c.lineTo(48,-196);c.lineTo(-48,-180);c.closePath();ol(c,col,8);c.strokeStyle=COL.yellow;c.lineWidth=8;c.beginPath();c.moveTo(-10,-292);c.lineTo(46,-200);c.stroke();
+  // shopping bag on the back arm
+  c.strokeStyle=COL.ink;c.lineWidth=36;c.beginPath();c.moveTo(-42,-270);c.lineTo(-62,-196);c.stroke();c.strokeStyle=COL.cream;c.lineWidth=22;c.stroke();
+  c.save();c.translate(-66,-186);c.rotate(Math.sin(o.t*3)*.05);c.strokeStyle=COL.ink;c.lineWidth=7;c.beginPath();c.arc(0,20,24,Math.PI,0);c.stroke();c.beginPath();c.moveTo(-6,20);c.lineTo(8,-34);c.lineTo(22,-30);c.lineTo(20,20);c.closePath();ol(c,COL.cream,7);c.beginPath();c.roundRect(-38,18,76,88,8);ol(c,COL.yellow,9);c.restore();
+  // head
+  c.save();c.translate(4,-342);c.rotate((o.head??0)*D2);c.beginPath();c.arc(-38,-14,25,0,7);ol(c,COL.ink,2);c.beginPath();c.arc(0,0,46,0,7);ol(c,COL.cream,12);
+  c.fillStyle=COL.ink;c.beginPath();c.arc(0,0,48,Math.PI*.86,Math.PI*1.84);c.quadraticCurveTo(-6,-26,-47,18);c.closePath();c.fill();
+  c.lineWidth=5;c.strokeStyle=COL.ink;for(const e of[2,33]){c.beginPath();c.arc(e,-4,14,0,7);c.stroke();c.beginPath();c.arc(e+2,-4,o.face==='what'?7:5,0,7);c.fill();}
+  c.beginPath();if(o.talk&&Math.sin(o.t*24)>-.2){c.ellipse(18,23,9,6+3*Math.sin(o.t*24),0,0,7);c.fill();}else{c.arc(17,14,10,.4,Math.PI-.4);c.stroke();}c.restore();
+  const a=(o.arm??20)*D2,fx=38+Math.sin(a)*112,fy=-272+Math.cos(a)*112;for(const [w,k] of [[36,COL.ink],[22,COL.cream]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(34,-272);c.lineTo(fx,fy);c.stroke();}
+  if(o.phone){c.translate(fx+6,fy-36);deadPhone(c);}
+  c.restore();}
+/** router on its own battery pack, lights on. base at 0,0 */
+export function router(c:C2,t:number,i=0){c.lineCap='round';for(const s of[-1,1]){c.strokeStyle=COL.ink;c.lineWidth=13;c.beginPath();c.moveTo(s*36,-58);c.lineTo(s*50,-124);c.stroke();}
+  c.beginPath();c.roundRect(-46,-24,92,24,5);ol(c,COL.coral,8);c.fillStyle=COL.cream;c.fillRect(-32,-15,14,5);c.fillRect(18,-15,14,5);c.fillRect(22.5,-19.5,5,14);
+  c.beginPath();c.roundRect(-62,-70,124,46,10);ol(c,COL.cream,9);for(let k=0;k<4;k++){c.fillStyle=Math.sin(t*14+k*2+i*1.7)>-.5?COL.yellow:COL.coral;c.beginPath();c.arc(-36+k*24,-47,8,0,7);c.lineWidth=4;c.strokeStyle=COL.ink;c.fill();c.stroke();}}
+/** steel trunk, bottom centre at 0,0. open 0..1 */
+export function trunk(c:C2,open=0,inside?:(c:C2)=>void){const W=92,H=96;c.lineJoin='round';
+  c.save();c.translate(-W,-H);c.rotate(-open*1.9);c.beginPath();c.roundRect(0,-34,W*2,36,8);ol(c,STEEL,10);c.fillStyle=COL.coral;c.fillRect(20,-30,14,28);c.fillRect(W*2-34,-30,14,28);c.restore();
+  if(inside&&open>0)inside(c);
+  c.beginPath();c.rect(-W,-H,W*2,H);ol(c,STEEL,10);c.fillStyle=COL.coral;c.fillRect(-W+20,-H+4,14,H-8);c.fillRect(W-34,-H+4,14,H-8);c.beginPath();c.rect(-15,-H-6,30,34);ol(c,COL.yellow,7);}
+/** teleport flash at x, ground g. u = seconds from the jump; col of the beam */
+export function zapFx(c:C2,x:number,g:number,u:number,s=1){if(u<-.1||u>.42)return;const k=cl((u+.1)/.52),w=(1-k)*150*s;c.save();c.globalAlpha=1-k*k;c.fillStyle=COL.yellow;c.fillRect(x-w/2,g-470*s,w,470*s);c.fillStyle='#FFFFFF';c.fillRect(x-w/5,g-470*s,w*.4,470*s);
+  c.lineCap='round';for(const [lw,cc] of [[22,COL.ink],[12,COL.yellow]] as [number,string][]){c.strokeStyle=cc;c.lineWidth=lw*s;for(const a of[0,Math.PI])for(const r of[.6,1]){c.beginPath();c.arc(x,g-230*s,(90+k*230)*r*s,a-.65,a+.65);c.stroke();}}
+  c.fillStyle=COL.cream;for(let i=0;i<14;i++){const a=i*2.4,r=(60+k*250)*s,z=(1-k)*24*s;c.fillRect(x+Math.cos(a)*r-z/2,g-230*s+Math.sin(a)*r-z/2,z,z);}c.restore();}

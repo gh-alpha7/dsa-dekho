@@ -1,0 +1,10 @@
+{
+ "title": "Isko Harana Hai? Lift Mein Bulao! | Network Nari",
+ "topic": "Network Nari teleports into a lift and loses signal",
+ "answer": "3",
+ "caption": "Isko harana hai? Lift mein bula lo! 📶🛗\n\nNetwork Nari kahin bhi teleport kar sakti hai, bas signal full hona chahiye. Aur is lift mein... zero. 😂\n\nAunty kaunse floor se lift mein chadhi thi? Dobara dekho aur number comment karo 👇\n\nUs dost ko bhejo jo lift mein phone upar karke network dhoondta hai.\n\n#stickman #animation #lift #comedy #hindicomedy",
+ "facts": [
+  {"claim": "Aunty gets into the lift at floor 3, and only there", "check": "One constant in cues.py and scene.tsx: the lift goes 4, 3 (doors open, aunty enters), 2, 1, 0. The number 3 is on the lift display and painted on the corridor wall while she enters"},
+  {"claim": "The signal is cut inside a closed metal box (this lift, and the thief's steel trunk) and comes back when the trunk with switched-on routers is opened", "check": "Each router has a lit light and a battery pack on screen. Story rule of a comedy cartoon, not a lesson. The line says 'is lift mein' (this lift), not that every lift has no network"}
+ ]
+}
