@@ -16,6 +16,9 @@ def call(path,data=None,**q):
 def record(ep,mid):
     done[ep]={'media_id':mid,'at':datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')};json.dump(done,open(LOG,'w'),indent=1)
 if sys.argv[1]=='next':
+    # two triggers can start this workflow; keep posts at least GAP_MIN minutes apart
+    last=max((datetime.datetime.fromisoformat(d['at']) for d in done.values()),default=None)
+    if last and (datetime.datetime.now(datetime.timezone.utc)-last).total_seconds()<60*float(os.environ.get('GAP_MIN','0')):print('');sys.exit()
     print(next((e for e in sorted(os.listdir('episodes')) if e not in done and os.path.exists(f'episodes/{e}/meta.json')),''));sys.exit()
 if sys.argv[1]=='waiting':
     print(sum(e not in done for e in os.listdir('episodes')));sys.exit()

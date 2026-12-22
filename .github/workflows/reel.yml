@@ -1,6 +1,6 @@
 name: Reel every 2 hours
 on:
-  schedule: [{cron: '47 */2 * * *'}]   # every 2 hours, UTC
+  schedule: [{cron: '47 */2 * * *'}]   # backup only: the Claude scheduled task starts this run
   workflow_dispatch:
     inputs:
       post: {description: 'Post to Instagram (off = only build)', type: boolean, default: false}
@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: pick
-        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}'}
+        env: {HAS_TOKEN: "${{ secrets.IG_TOKEN != '' }}", EVENT: '${{ github.event_name }}', GAP_MIN: '100'}
         run: |
           EP=$(python3 publish.py next)
           if [ "$EVENT" = schedule ] && [ "$HAS_TOKEN" != true ]; then echo "::warning::IG_TOKEN is not set yet"; EP=; fi
