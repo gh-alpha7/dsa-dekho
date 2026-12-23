@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Two balls, one differs by a hair: chaos
 - Newton's cradle with 1, 2, 3 balls, each a note
 - Balls rolling down a straight, curved and cycloid track: which wins?
 - Tennis ball on a basketball, then 3, 4, 5 balls stacked: how high does the top one fly?
@@ -18,3 +17,4 @@
 - Marble race down a long board: five colours, last at half time wins by 0.05 s (002-marble-race)
 - Pendulum wave with an impostor: 14 of 15 line up again, one rod is 3.5 cm too long, find it (003-fake-pendulum)
 - Dominoes that each knock over one 1.5x taller: 27 from 1 cm to taller than the Eiffel Tower, how many more to Everest (004-domino-giants)
+- Two balls in a round ring, started one hair, one virus, one atom apart: fully apart after 6, 9 and 14 bounces (005-one-hair-apart)

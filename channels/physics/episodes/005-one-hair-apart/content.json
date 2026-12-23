@@ -1,0 +1,53 @@
+{
+ "title": "This Is 2 Balls. Keep Looking.",
+ "topic": "Two balls start one hair apart, then one virus, then one atom apart: after how many bounces are they fully apart?",
+ "answer": "Orange",
+ "caption": "This is 2 balls, one hair apart. How many bounces until they are fully apart? 👀\n\nThen the same drop again, 1,000 times closer. And 1,000 times closer again, one atom apart. You would think they stay together almost forever...\n\nTiny gaps growing like this are called chaos. It is one reason why nobody can tell you the weather a month from now.\n\nA computer simulation: gravity, a round ring, no energy lost. Fully apart = the balls no longer overlap at all. I picked this start for its clear result. Other starts give other numbers, and some pairs stay together much longer.\n\nLook at the LAST freeze frame, the atom round: which ball is on the left, yellow or orange? Comment it 👇\n\n#physics #chaostheory #simulation #satisfying #oddlysatisfying",
+ "on_screen": [
+  "0-1.5 s: THIS IS 2 BALLS (one yellow ball falling inside a big ring; a round magnifying glass shows the edges of a yellow and an orange ball with a single hair between them)",
+  "1.6-3.0 s: ONE HAIR APART. Under the ring, the whole time, a live gap meter: a line with the marks ATOM, VIRUS, HAIR, BALL and a pointer that creeps to the right as the real gap grows. In the middle of the ring a big bounce counter",
+  "3.1 s until the split: WHEN ARE THEY FULLY APART?",
+  "3.5-5.1 s: slow motion, an orange ball slides out from behind the yellow one, short freeze: BOUNCE 6. FULLY APART",
+  "5.3-6.7 s: SAME DROP. TWO PATHS (two coloured trails fly apart over the whole ring)",
+  "6.7-7.3 s: everything runs backwards into one ball: AGAIN. 1,000X CLOSER",
+  "7.4 s: ONE VIRUS APART (magnifying glass with a virus in the gap), the 6 known bounces run in fast forward, then real speed. The pointer of the gap meter starts far left",
+  "about 9.5-11.3 s: 1,000 TIMES LONGER?",
+  "12.5 s: slow motion, split, freeze: BOUNCE 9. ONLY 3 MORE",
+  "14.4 s: rewind straight into NOW: ONE ATOM APART (magnifying glass with an atom), fast forward through the 9 known bounces in 1.6 s",
+  "about 17-19.5 s: A MILLION TIMES CLOSER, then WATCH THE POINTER (one ball on the screen, but the pointer is already climbing past VIRUS and HAIR)",
+  "21 s: slow motion, split, the longest freeze: BOUNCE 14. FULLY APART",
+  "23-25 s: three bars, HAIR 6, VIRUS 9, ATOM 14 bounces, headed IN THIS DROP. Below: A MILLION TIMES CLOSER, 8 MORE BOUNCES",
+  "25-28 s: LAST FREEZE: WHICH BALL WAS ON THE LEFT? Then everything runs back into one ball and loops into the first frame"
+ ],
+ "sound": "No voice. One soft marimba note per bounce in a pentatonic scale. While the balls are together both play the same note as one; after the split two different notes, the melody falls apart. A low chord at each split, a tape-rewind whoosh between the rounds.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: two equal balls (17 cm wide) in a ring 2 m wide, gravity 9.81 m/s2, both let go at the same moment at the same height, the second one shifted sideways by the gap. They ignore each other. Bounces lose no energy, no spin, no air. Time step 1/960 s, inside a step the hit is solved exactly. No random numbers: the start point (0.482 m left, 0.465 m above the centre) is fixed.",
+   "checked": "vertical/cues.py is the simulation itself; the scene only draws its saved positions."
+  },
+  {
+   "claim": "Fully apart after bounce 6 (hair), 9 (virus) and 14 (atom). Fully apart = the first moment the two balls no longer overlap at all; a small edge of the orange ball can be seen a little earlier.",
+   "checked": "python3 vertical/cues.py: 3.98 s, 7.22 s and 10.60 s after the drop. Same bounce counts with half and with double the time step, and with 60-digit arithmetic, so it is not a rounding error."
+  },
+  {
+   "claim": "Gaps: hair 0.1 mm, virus 0.0001 mm (100 nm), atom 0.0000001 mm (0.1 nm). Each is 1,000 times smaller, atom to hair a million times.",
+   "checked": "Hair 80,000-100,000 nm: nano.gov/about-nanotechnology/just-how-small-is-nano. Virus 30-150 nm, atom about 0.1-0.3 nm: education.mrsec.wisc.edu/what-is-the-nanoscale-size-and-scale."
+  },
+  {
+   "claim": "1,000x closer gives 3 and then 5 more bounces, a million times closer 8 more. Said about this drop only (IN THIS DROP on screen).",
+   "checked": "6, 9, 14 in this run. python3 vertical/cues.py scan, 400 random starts, 20 s each: in 261 all three pairs come apart, on average after 11, 21 and 31 bounces; in the other 139 at least one pair was still together after 20 s. The caption says that other starts differ and some stay together much longer."
+  },
+  {
+   "claim": "Closing question: in the last freeze frame, the atom round, the orange ball is on the left.",
+   "checked": "At 10.60 s the orange ball is 16.5 cm to the left of the yellow one and 4 cm higher. In the 0.7 s before, it already sticks out on the left only."
+  },
+  {
+   "claim": "Chaos is one reason why nobody can forecast the weather a month ahead.",
+   "checked": "Limit of day-to-day weather forecasts about two weeks, Penn State 2019, going back to Lorenz: psu.edu/news/research/story/predictability-limit-scientists-find-bounds-weather-forecasting. The caption says 'one reason' and 'a month'."
+  },
+  {
+   "claim": "Simplified or exaggerated: real balls lose energy, spin, and could never be placed an atom apart. The two balls pass through each other. The magnifying glass is a drawing. Known bounces run in fast forward, the splits in slow motion, and the rewinds are the simulation played backwards.",
+   "checked": "Design choices, visible in cues.py. The bounce counter always shows the bounces of the simulation."
+  }
+ ]
+}

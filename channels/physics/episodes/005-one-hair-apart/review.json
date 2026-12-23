@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: 6, 9, 14 bounces confirmed with own 50-digit simulation, question tied to the last freeze, scan runs, sources open; freeze at or just after 10.60 s",
+  "files": "fba03dd024d06254"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: strong open, three rising rounds, honest; advice: opening question and '1,000 times longer?' earlier, more time for the million line",
+  "files": "fba03dd024d06254"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems: numbers 6, 9, 14, last freeze orange left, safe area fine; minor: bar names show a few frames before the bars, question comes at 2.2 s not 3.1 s",
+  "files": "fbc506af69df9aa4"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover, sound-off, three splits and ending fine, -14.4 LUFS, no gaps; minor: headline unchanged for 4 s at 8.4-12.4 s",
+  "files": "fbc506af69df9aa4"
+ }
+}
