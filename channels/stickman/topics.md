@@ -5,12 +5,19 @@
 - [story] The villain asks for a five minute tea break
 - [silent] Arrow against gun: one archer, one gunman; each shot meets the other in mid-air, the pile between them grows into a wall, and they have to climb it to go on
 - [story] Network Nari and a thief race to the last samosa; the thief just switches on aeroplane mode
+- [silent] Liliput Gang ties up a sleeping giant stickman with thread; he sneezes
 - [loop] Slow-motion bullet dodge: he bends back under the bullet, it bounces off a pan, a bell and a lamp, and comes back at the same height
+- [silent] Ek Dandi against five fighters: they swing, he turns sideways and is gone; they hit each other
 - [story] Uncle Gyaani freezes a whole wedding queue; a small kid asks him "phir kya hua?" until he freezes himself
+- [loop] A giant looks down at a tiny stickman through a lens; pull back, and a bigger giant is looking at him through a lens; pull back to the first picture
 - [silent] Spaceship boarding fight; somebody leans on the gravity switch: floor, ceiling, floor
+- [story] Liliput Gang challenges Somwaar Singh; his chai is the size of their swimming pool
 - [story] Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line
+- [loop] Ek Dandi falls over like a domino, rolls round the edge of the screen and stands up where he began
 - [loop] Two stickmen chase each other through a round space station; the one in front is also the one behind
+- [silent] Ek Dandi wins every fight, then a grandfather takes him along as a walking stick
 - [story] Captain Jugaad repairs the villain's robot by mistake, one second before it hits him
+- [silent] Liliput space fight inside a glass of cold drink: the bubbles are the planets
 - [silent] Archer against a hundred arrows: he steps aside once, and they draw his own outline on the wall
 - [story] Two stickmen fight over the window seat; the bus was never going to move
 - [silent] Quick-draw duel: long stares, tiny gestures, then both guns pop out a flag, and the flags start fighting
