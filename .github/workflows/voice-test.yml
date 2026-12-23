@@ -1,0 +1,13 @@
+name: Voice test
+on: {workflow_dispatch: {}}   # makes one Dadi and Mithi sample, posts nothing
+permissions: {contents: read}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}'}
+        run: |
+          python3 engine/gemini_voice.py test sample.wav > r.txt 2>&1; R=$?; echo "::notice::$(tr '\n' ' ' < r.txt)"; exit $R
+      - uses: actions/upload-artifact@v4
+        with: {name: voice-sample, path: sample.wav, retention-days: 7}
