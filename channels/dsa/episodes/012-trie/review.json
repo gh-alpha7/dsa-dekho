@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "No factual errors: own code confirms the cuts, 3 steps to PRI, 7 letters; both cited slide decks opened and agree. Keep the RAM RAVI RAVINA tags readable for the whole quiz.",
+  "files": "ffa47cfcc41e3a94"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Instant danger in line 1, no repeat of 002-011, answer clear. Optional: a3 is the weakest line; keep the three spellings large from the first word of g1 to the end.",
+  "files": "ffa47cfcc41e3a94"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Round 2: no blocking problems; both overlaps fixed, captions, numbers and spelling match. Notes: KADAM 3 chip touches the crown dots.",
+  "files": "3ba7bee483447ed0"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Round 2: cover works, change on every line, clear with sound off, -14.6 LUFS. Note: only R-A is lit in the quiz, V-I is the trap.",
+  "files": "3ba7bee483447ed0"
+ }
+}
