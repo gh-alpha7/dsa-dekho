@@ -1,0 +1,37 @@
+{
+ "title": "Poore Shehar Ko Utha Do, Ghar Ka Rasta Khud Dikhega | Dijkstra",
+ "topic": "Dijkstra",
+ "answer": "8",
+ "caption": "Poore shehar ko station se pakad ke utha do... ghar ka sabse tez rasta khud TAN ke dikh jaata hai! 🤯\n\nHar chowk ek moti, har sadak ek dhaaga, jitne minute utna lamba. Jo moti sabse paas, wo sabse pehle uthta hai. Bas yahi hai Dijkstra: jo sabse paas, wo pehle pakka, phir wahan se aage ke time dekho. (Sadkon ke time minus mein nahi hone chahiye.)\n\nAb tum: A-B 4 min, A-C 1, C-B 2, B-D 5, C-D 8. A se uthaya, toh D kitne minute pe uthega? Number comment karo 👇\n\nUs mamaji ko bhejo jo map pe bharosa nahi karte 😄\n\n#dsa #dijkstra #graphs #codinginterview #leetcode",
+ "look": "Frame 0: a giant hand holds a whole little city by its station: buildings hang on threads like charms on a necklace, swinging, under the slab SHEHAR KO UTHA DO. In a2 the four tight threads down to GHAR flash yellow. b1: the city as a map seen from above, on cream paper: seven places are beads (STATION, CHAI, BANK, SCHOOL, PARK, MALL, GHAR), roads are wavy threads with their minutes written on: STATION-CHAI 2, CHAI-BANK 3, BANK-SCHOOL 2, SCHOOL-GHAR 4, STATION-MALL 9, MALL-GHAR 8, CHAI-PARK 6, PARK-GHAR 7, BANK-MALL 6. b2: Mamaji's face with moustache and sunglasses, his scooter drives STATION, MALL, GHAR while a clock counts to 17. b3: the map falls flat on a table, seen from the side, all beads lie on it, the hand takes STATION. c1-c3: the hand rises steadily, a counter shows its height in minutes; each bead leaves the table exactly when the counter reaches its shortest time (2, 5, 7, 8, 9, 11), its tight thread lights up. At 11 GHAR lifts off, next to it MAMAJI 17. d1: the slack thread MALL-GHAR swings loose and is pointed out, the tight chain STATION-CHAI-BANK-SCHOOL-GHAR glows and the scooter slides down it. d2: two cards, 1 mod = 17 min, 3 mod = 11 min. e1: the word DIJKSTRA; a list of beads is ticked off nearest first. Quiz: a new map with A, B, C, D and all five minutes on screen (A-B 4, A-C 1, C-B 2, B-D 5, C-D 8), a hand holding A.",
+ "facts": [
+  {
+   "claim": "Lift a net of threads by the start knot: the quickest route to home becomes visible as a tight chain.",
+   "checked": "Known physical model of shortest paths: Freiburg University lecture 13 handout (https://ac.informatik.uni-freiburg.de/teaching/ws19_20/ad/slides/AlgoDatWS1819_Lecture_13_handout.pdf: 'Place pearls on crossings and clamp strings between them', 'Take the net and pull it slowly upwards until fully lifted', 'The distance to M is exactly the shortest path'); MIT 6.006 lecture transcript (https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/c6a4a6dc59c59f69638a0c34f4604497_2E7MmKv0Y24.srt: a live demo with balls and strings; the tight strings are the shortest paths). It assumes thin threads and small beads. vertical/cues.py lift() simulates only the strings (no algorithm) and gives the same order and times as Dijkstra."
+  },
+  {
+   "claim": "Mamaji's route STATION-MALL-GHAR has one turn (one chowk between) and takes 17 minutes.",
+   "checked": "9 + 8 = 17; vertical/cues.py lists all 6 routes from station to home: 11, 15, 17, 19, 21, 31 minutes."
+  },
+  {
+   "claim": "The beads rise in this order: chai 2, bank 5, school 7, park 8, mall 9, home 11 minutes.",
+   "checked": "vertical/cues.py: dijkstra() and lift() agree on every number."
+  },
+  {
+   "claim": "Home rises at 11, 6 minutes less than Mamaji's 17, although the route has three turns (chai, bank, school) instead of one.",
+   "checked": "2+3+2+4 = 11, 17-11 = 6; the only route with 11 minutes."
+  },
+  {
+   "claim": "The thread between mall and home is slack, the tight chain is the quickest route.",
+   "checked": "Mall hangs 9 and home 11 below the station: 2 apart, but the thread is 8 long. On the chain every difference equals the thread length."
+  },
+  {
+   "claim": "Dijkstra: the nearest one is fixed first, then look at the times onward from there.",
+   "checked": "Cornell CS2112 (https://courses.cs.cornell.edu/cs2112/2020fa/lectures/ssp/index.html: nodes 'are finished in distance order'), the Freiburg handout, slide 17 ('Each iteration take the active node u with the smallest td(u)'). Needs weights that are not negative: minutes never are, and the caption says so."
+  },
+  {
+   "claim": "Quiz: A-B 4, A-C 1, C-B 2, B-D 5, C-D 8. D rises at 8 minutes.",
+   "checked": "vertical/cues.py: routes A-C-B-D 8, A-B-D 9, A-C-D 9, A-B-C-D 14. The map with all five numbers is on screen during the question and in the caption."
+  }
+ ]
+}

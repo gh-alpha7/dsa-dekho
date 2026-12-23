@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "All times, routes, tight/slack threads and quiz answer 8 re-computed by brute force; lifting model and Dijkstra wording confirmed in Freiburg, MIT, Cornell material; no problems",
+  "files": "902587bc6b078c0e"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Strange visual dare in line 1, Mamaji contest pulls through, new metaphor; optional: c2 is the weakest line, e1 slightly textbook-like",
+  "files": "902587bc6b078c0e"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: scooter clear of slab, STATION, 17 MIN and GHAR 11; counter holds 2; numbers, captions, safe area correct; minor: scooter crosses MALL label for a moment at 14.7 s",
+  "files": "61b1e72d8dbd36e6"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover works, every line a new event, clear without sound, -14.6 LUFS, no gaps; minor: 1 mod / 3 mod race never finishes, slowest part 21-23.5 s",
+  "files": "61b1e72d8dbd36e6"
+ }
+}
