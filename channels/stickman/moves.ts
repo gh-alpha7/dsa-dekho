@@ -317,3 +317,41 @@ export function shards(c:C2,x:number,g:number,w:number,h:number,u:number){if(u<0
 export function advice(c:C2,x0:number,y0:number,x1:number,t:number,a=1){const d=Math.sign(x1-x0);c.save();c.lineCap='round';for(let i=0;i<4;i++){const k=((t*1.5+i/4)%1+1)%1,x=lerp(x0,x1,k),r=40+k*130;c.globalAlpha=a*Math.min(1,k*6)*cl((1-k)*3);for(const [w,cc] of [[24,COL.ink],[13,'#FFFFFF']] as [number,string][]){c.strokeStyle=cc;c.lineWidth=w;c.beginPath();const m=d<0?Math.PI:0;c.arc(x-d*r*.6,y0,r,m-.6,m+.6);c.stroke();}}c.restore();}
 /** snowflake */
 export function flake(c:C2,x:number,y:number,r:number,rot:number,col='#FFFFFF'){c.save();c.translate(x,y);c.rotate(rot);c.strokeStyle=col;c.lineWidth=r*.2;c.lineCap='round';for(let i=0;i<6;i++){c.rotate(Math.PI/3);c.beginPath();c.moveTo(0,0);c.lineTo(0,-r);c.moveTo(-r*.28,-r*.9);c.lineTo(0,-r*.6);c.lineTo(r*.28,-r*.9);c.stroke();}c.restore();}
+
+// ---- added with 005: joints, arm IK, bow and quiver, the archer
+/** hand, foot and head positions of `figure`, relative to the hip, facing right */
+export const joints=(p:Pose)=>{const v=(a:number,l:number)=>[Math.sin(a*D)*l,Math.cos(a*D)*l],add=(a:number[],b:number[])=>[a[0]+b[0],a[1]+b[1]],up=(l:number)=>[Math.sin(p[0]*D)*l,-Math.cos(p[0]*D)*l];
+  const sh=up(118),nk=up(140),ha=(p[0]+p[1])*D,hd=add(nk,[Math.sin(ha)*44,-Math.cos(ha)*44]),eF=add(sh,v(p[2],74)),fF=add(eF,v(p[3],74)),eB=add(sh,v(p[4],74)),fB=add(eB,v(p[5],74)),kF=v(p[6],94),tF=add(kF,v(p[7],94)),kB=v(p[8],94),tB=add(kB,v(p[9],94));
+  const low=Math.max(...[tF,tB,kF,kB,[0,0],fF,fB,eF,eB].map(q=>q[1]+13),hd[1]+46);return {sh,nk,hd,ha,fF,fB,tF,tB,low};};
+/** two-bone IK: arm angles [upper, fore] that bring the hand to x,y measured from the shoulder. bend = 1 or -1 */
+export const armTo=(x:number,y:number,bend=1)=>{const d=Math.min(147,Math.max(12,Math.hypot(x,y))),a=Math.atan2(x,y),b=Math.acos(d/148);return [(a-b*bend)/D,(a+b*bend)/D];};
+/** bow with the grip at 0,0, shooting right. pull = how far the string is drawn back from rest, in units */
+export function bow(c:C2,pull:number,nock?:number[],col=COL.coral){const b=pull*.16,h=132-pull*.12;c.save();c.lineCap='round';c.lineJoin='round';
+  const s=nock??[-34-b,0];for(const [w,k] of [[11,COL.ink],[5,COL.cream]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-34-b,-h);c.lineTo(s[0],s[1]);c.lineTo(-34-b,h);c.stroke();}
+  for(const [w,k] of [[34,COL.cream],[25,COL.ink],[14,col]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-34-b,-h);c.quadraticCurveTo(18,-h*.62,0,0);c.quadraticCurveTo(18,h*.62,-34-b,h);c.stroke();}
+  c.restore();}
+export const A5:Record<string,Pose>={
+  aim:[-5,-7,-84,76,87,84,30,6,-30,-16],
+  loose:[-9,-4,-104,-64,92,92,28,6,-28,-16],
+  watch:[2,14,34,146,-16,-4,9,2,-11,-8],
+  limbo:[-88,-6,-196,-168,-262,-228,56,-24,26,-40],
+  crouch:[26,10,60,120,-30,10,60,-30,20,-52],
+  reach:[2,-4,158,214,-20,4,12,2,-14,-10],
+  admire:[-8,-10,70,96,-24,0,14,2,-14,-10],
+};
+/** where the quiver sits: x on the back, mouth, bottom, all along the torso */
+export const QV={x:-62,top:-168,bot:-22};
+/** archer: ink stickman, red headband with a long tail, quiver. cheek 0..1 = how full the mouth is, chew = phase in radians */
+export const archer=(t:number,lean:number,cheek:number,chew:number,o:Partial<Skin>={}):Skin=>({body:COL.ink,edge:COL.cream,E:9,m:.12,ink:COL.cream,
+  behind:c=>{c.save();c.rotate(lean*D);const x=QV.x,y=QV.top,b=QV.bot;c.lineCap='round';c.strokeStyle=COL.cream;c.lineWidth=8;c.lineJoin='round';
+    const body=()=>{c.beginPath();c.moveTo(x-31,y);c.lineTo(x+31,y);c.lineTo(x+20,b-8);c.quadraticCurveTo(x,b+8,x-20,b-8);c.closePath();};body();c.lineWidth=27;c.strokeStyle=COL.cream;c.stroke();c.lineWidth=11;c.strokeStyle=COL.ink;c.stroke();c.fillStyle='#A9541F';c.fill();
+    c.save();body();c.clip();c.fillStyle=COL.yellow;c.fillRect(x-40,y+22,80,13);c.fillRect(x-40,b-36,80,13);c.fillStyle='rgba(0,0,0,.18)';c.fillRect(x-40,y,22,160);c.restore();
+    c.beginPath();c.ellipse(x,y,33,13,0,0,7);c.fillStyle='#5A2408';c.fill();c.lineWidth=7;c.strokeStyle=COL.yellow;c.stroke();c.restore();},
+  hat:c=>{const w=Math.sin(t*Math.PI*3)*9;
+    if(cheek>0){const s=Math.sin(chew),q=cheek*(1+.13*s),h=cheek*(1-.13*s); // the cheek pushes the outline of the face out
+      const e=()=>{c.beginPath();c.ellipse(26,24+3*s,45*q,33*h,.15,0,7);};e();c.lineWidth=18;c.strokeStyle=COL.cream;c.stroke();c.fillStyle=COL.ink;c.beginPath();c.arc(0,0,46,0,7);c.fill();e();c.fill();
+      c.fillStyle=COL.cream;for(const ex of[2,30]){c.beginPath();c.arc(ex,-7,8,0,7);c.fill();}
+      c.strokeStyle=COL.cream;c.lineWidth=6;c.lineCap='round';c.beginPath();c.moveTo(38+12*q,21+4*s);c.quadraticCurveTo(44+12*q,15-5*s,52+12*q,21+4*s);c.stroke();
+      c.beginPath();c.arc(20,26+3*s,19*q,.5,2.3);c.stroke();}
+    c.fillStyle=COL.coral;c.beginPath();c.moveTo(-40,-26);c.quadraticCurveTo(-80,-50+w,-128,-26-w);c.lineTo(-116,-4-w);c.quadraticCurveTo(-78,-24+w,-42,-12);c.closePath();c.fill();
+    c.save();c.beginPath();c.arc(0,0,48,0,7);c.clip();c.fillRect(-50,-36,100,19);c.restore();},...o});

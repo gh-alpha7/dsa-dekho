@@ -1,0 +1,32 @@
+{
+ "title": "Ek Teer, Poora Lunch | Endless Loop",
+ "topic": "Archer shoots an arrow round a tiny planet; it comes back from behind as a kebab, he eats it clean and shoots the same arrow again",
+ "answer": "Tamatar",
+ "caption": "Ek teer chalao, poora lunch ghar pe! 🏹🍢\n\nAur ye video khatam hi nahi hoti. Dhyan se dekho, loop kahan judta hai. 😂\n\nTeer par sabse pehle kaunsi cheez phansi? Comment karo 👇\n\nUs dost ko bhejo jo khane ke liye kuch bhi kar sakta hai.\n\n#stickman #animation #loop #comedy #paneertikka",
+ "beats": [
+  "Silent, 12 s, perfect loop, music at 120 beats a minute: hits land on a beat, a half-beat or a quarter-beat of it. Bright yellow sky, a tiny round blue planet whose curve is always visible. The only words on screen, a statement: MUFT KA KHANA (free food)",
+  "0.0 Cover: a stickman archer with a red headband at full draw, bow bent, arrow pointing right, quiver on his back EMPTY, and his cheeks are stuffed and visibly chewing. Why is he chewing? Words above him: MUFT KA KHANA",
+  "0.5 Twang, he lets go. The camera races after the arrow along the curved ground, speed lines. The words stay over the flying arrow until 1.05 s so they can be read",
+  "1.25 A juggler with three tomatoes: the arrow takes the top one out of the air. Frozen frames, juice star. He goes on juggling two and stares",
+  "2.0 A cook swings a cleaver at a cube of paneer held up in his hand: the arrow takes the paneer first, the cleaver cuts air",
+  "2.75 A man opens his mouth wide to bite a big green capsicum: gone, he bites on nothing",
+  "3.5 A man cries rivers over an onion: the arrow takes the onion, the tears stop at once and he dances with joy; the camera stays close on him until 4.25",
+  "4.25-5.9 Pull back: the whole planet is visible, small enough to see everybody on it. The arrow draws a dotted line round it. The robbed people jump and wave. The arrow has gone most of the way round; ahead of it come the corn seller, and then, back turned, the archer who shot it: it is heading for his back",
+  "6.5 Close again: the corn seller fans his coals, the flame leaps up, the arrow goes through it and everything on it comes out roasted and smoking. It is a kebab now",
+  "7.0-8.0 The archer from behind: he looks at his watch and taps his foot, back to the arrow. In the last moment, without looking, he bends over backwards like a limbo dancer, so that the quiver on his back points at the arrow",
+  "8.0 THUNK: the kebab arrow slides straight into the quiver. Frozen frames, shake, steam",
+  "8.5-9.4 He springs up, pulls the kebab out over his shoulder and swings it to the front; it sparkles",
+  "9.5-10.25 Four bites, one every quarter of a second: onion, capsicum, paneer, tomato. The cheeks get fatter with each. The arrow is clean",
+  "10.5-12.0 Still chewing he spins the clean arrow onto the string and draws: exactly the first picture, same pose, same words, same place in the chewing, empty quiver. The ending causes the beginning: the arrow he shoots is the one he has just eaten from"
+ ],
+ "facts": [
+  {
+   "claim": "The first thing on the arrow is the tomato (answer to the caption question)",
+   "check": "One list of hit times in vertical/cues.py: tomato 1.25 s, paneer 2.0 s, capsicum 2.75 s, onion 3.5 s"
+  },
+  {
+   "claim": "Original characters: unnamed stickmen, no known archer, costume or logo",
+   "check": "Drawn in code; the archer has only a red headband, a bow and a quiver"
+  }
+ ]
+}

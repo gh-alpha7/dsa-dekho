@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "No blocking problems; tomato must stay first in cues.py, bite order and beat grid checked",
+  "files": "41385201c7d5c89f"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Hook honest, no repeat; wishes: capsicum theft different, cheeks big in first half second, arrow visibly closing in at 7-8 s",
+  "files": "41385201c7d5c89f"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems; text correct and in the safe area, order on the arrow matches",
+  "files": "e7076b9386d8deed"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Loop, pace and cover fine; minor: last 30 ms silent, -15.1 LUFS",
+  "files": "e7076b9386d8deed"
+ }
+}
