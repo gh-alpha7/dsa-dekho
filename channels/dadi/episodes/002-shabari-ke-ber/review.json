@@ -1,0 +1,22 @@
+{
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Round 2: open question, honest, sendable; advice: ber visible in the shadow world, same bitten ber in first frame and at e1",
+  "files": "e023201a78aecb9b"
+ },
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Round 2: every claim supported by the four cited pages (read as extracts; Valmiki and Manas text itself could not be opened); sweeping claim gone",
+  "files": "e023201a78aecb9b"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "text, spelling, captions and frames right; small notes: ber floats a moment at 8.45 s, title strip covers part of Ram's forearm at 54.2 s",
+  "files": "ddd495caca22b1bf"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "cover, sound-off story and ending work, -14.9 LUFS, no gaps; slowest stretch 9.0-12.5 s",
+  "files": "ddd495caca22b1bf"
+ }
+}

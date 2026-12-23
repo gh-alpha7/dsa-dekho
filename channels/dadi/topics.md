@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [katha] Ramayan: Shabari's berries
 - [doha] Kabir: "Dheere dheere re mana", Mithi waters a seed ten times a day
 - [katha] Mahabharat: Arjun sees only the bird's eye
 - [kahani] Panchatantra: the monkey and the crocodile
@@ -17,3 +16,4 @@
 - [katha] Mahabharat: Yudhishthir and the dog at the gate
 ## Done
 - 001 [doha] Rahim: "Rahiman dhaga prem ka", after Mithi has a quarrel with her friend; Dadi is mending a kite string
+- 002 [katha] Ramayan: Shabari's berries (folk version), a lamp-lit shadow play; Mithi gives Dadi her own bitten ber

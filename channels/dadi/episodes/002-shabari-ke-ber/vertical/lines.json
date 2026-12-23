@@ -1,0 +1,93 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "दादी, भगवान राम ने जूठे बेर क्यों खाए थे?",
+  "gap": 0.25,
+  "style": "tiny high sweet childlike voice, surprised, wide-eyed, very curious"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "लोक कथा में कहते हैं, जंगल के एक आश्रम में, शबरी नाम की एक भक्त रहती थी।",
+  "gap": 0.3
+ },
+ {
+  "id": "a3",
+  "who": "dadi",
+  "say": "उसके गुरु कह गए थे, एक दिन राम यहाँ आएँगे।",
+  "gap": 0.3
+ },
+ {
+  "id": "b1",
+  "who": "mithi",
+  "say": "फिर? राम आ गए?",
+  "gap": 0.2
+ },
+ {
+  "id": "b2",
+  "who": "dadi",
+  "say": "नहीं बिटिया। पर शबरी रोज़ आश्रम को फूलों से सजाती, और रोज़ उनके लिए बेर चुनती।",
+  "gap": 0.3
+ },
+ {
+  "id": "b3",
+  "who": "mithi",
+  "say": "रोज़? कितने दिन?",
+  "gap": 0.2
+ },
+ {
+  "id": "b4",
+  "who": "dadi",
+  "say": "बरसों। बाल सफ़ेद हो गए, पर एक दिन भी नहीं छोड़ा।",
+  "gap": 0.4,
+  "style": "very old frail voice, slow, tender, a little moved"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "और हर बेर, पहले चखकर देखती। खट्टा अलग, मीठा राम के लिए।",
+  "gap": 0.35
+ },
+ {
+  "id": "c2",
+  "who": "mithi",
+  "say": "अच्छा! इसलिए जूठे थे!",
+  "gap": 0.35,
+  "style": "tiny high childlike voice, sudden happy discovery"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "फिर एक दिन, सच में, राम आ गए!",
+  "gap": 0.35,
+  "style": "very old frail voice, hushed, then full of joy"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "जूठे बेर? उन्होंने छी नहीं बोला?",
+  "gap": 0.25
+ },
+ {
+  "id": "d3",
+  "who": "dadi",
+  "say": "ना। राम ने जूठन नहीं देखी, प्यार देखा। और बड़े चाव से, सारे बेर खा लिए।",
+  "gap": 0.5,
+  "style": "very old frail voice, soft, warm and tender"
+ },
+ {
+  "id": "e1",
+  "who": "mithi",
+  "say": "दादी, ये लो। सबसे मीठा वाला। मैंने चख लिया है!",
+  "gap": 0.3,
+  "style": "tiny high childlike voice, proud and playful"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "<laugh> अरे! इससे मीठा बेर तो, मैंने कभी नहीं खाया।",
+  "gap": 1.3,
+  "style": "very old frail voice, laughing softly, deeply touched"
+ }
+]
