@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after title and beat edits: 1726 motif public domain, matches characters.md, 12 men, two words, one answer (nose); keep all twelve countable",
+  "files": "6333d0eed58c109d"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Strong stealth opening, feather mistake, false calm, cat as second twist, no repeat of 001-010; advice: tighten 5.9-8.6 s, make the cover readable at once",
+  "files": "6333d0eed58c109d"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Only SHHH! and AACHHOO!, both in the safe area; 14 threads and 12 men counted, beats match cues, no broken frames; minor: bouncing man stands still in mid-air at the freeze, Zs over the moon",
+  "files": "5934f52952e9053b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, something new every beat, clear without sound, -13.9 LUFS, no gaps, ends before the paw lands; minor: feather bends beside the nose, leader's last SHHH easy to miss",
+  "files": "5934f52952e9053b"
+ }
+}

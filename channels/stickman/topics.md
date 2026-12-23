@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [silent] Liliput Gang ties up a sleeping giant stickman with thread; he sneezes
 - [loop] Slow-motion bullet dodge: he bends back under the bullet, it bounces off a pan, a bell and a lamp, and comes back at the same height
 - [silent] Ek Dandi against five fighters: they swing, he turns sideways and is gone; they hit each other
 - [story] Uncle Gyaani freezes a whole wedding queue; a small kid asks him "phir kya hua?" until he freezes himself
@@ -32,3 +31,4 @@
 - [story] Break Bhai stops his belly flop in mid-air for a tea break, then lunch, then the shift is over; Captain Jugaad rang the bell with his foot all day, until its tape gave way (008)
 - [silent] Arrow against pop-gun: every arrow spears a cork, the pairs grow into a wall, both climb it, fight over the one loose piece, it falls and mixes up their weapons; the last cork meets the thrown bow (009)
 - [story] Network Nari borrows the thief's hotspot for the race to the last samosa; he presses aeroplane mode and she turns into an aeroplane, lands on the samosa and flies off with it; "samosa kisne udaaya?" (010; reviewer: no more 'signal gone' Nari for a while)
+- [silent] Liliput Gang ties a sleeping giant down with 14 threads; the leader plants a feather as victory flag on his nose; the sneeze winds all twelve into a ball of thread, and a cat has seen it (011)
