@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Own collision solver plus Hertz contact model confirm 1-4 in = out, the 2/1 swap and 1.33/0.44/0.15/0.05; 3 university sources opened, Wikipedia page not opened; question has one answer",
+  "files": "fdd0ee08ffaf5950"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Strong open, honest, differs from 001-005; advice: show the 'fool them' dare earlier, drop a text card in the last 8 s, shorter closing question",
+  "files": "fdd0ee08ffaf5950"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: broken frame at 4.63 s gone, labels at the 600 limit, numbers and spelling right; minor: CAN WE FOOL THEM? overshoots for 3 frames at 10.63 s",
+  "files": "d960c2486f265934"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, sound-off, ending fine, no glitch in 780 frames, -14.9 LUFS; minor: '3 SLOW' hard to see at phone size",
+  "files": "d960c2486f265934"
+ }
+}

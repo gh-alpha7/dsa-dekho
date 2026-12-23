@@ -1,0 +1,50 @@
+{
+ "title": "These Balls Can Count. Can We Fool Them?",
+ "topic": "Newton's cradle: 1 in 1 out, 2 in 2 out, up to 4, then one ball that weighs double breaks the count",
+ "answer": "Green",
+ "caption": "2 balls hit, 2 balls fly. How does the other side know? 🤯\n\nIt does not count at all. When two balls of the same weight hit, the moving one stops and hands over ALL its speed. So every ball that comes in sends exactly one out.\n\nMake one ball twice as heavy and the trick is over: it keeps a third of its speed, so it hits again, and again.\n\nA computer simulation of a perfect Newton's cradle: gravity, no air, no energy lost. A real one is a little messier and slows down.\n\nIn the round 3 = 3, one ball flew on BOTH sides. Which colour? Watch again and comment it 👇\n\n#physics #newtonscradle #simulation #satisfying #oddlysatisfying",
+ "beats": [
+  "look: five shiny balls in five colours (yellow, coral, green, sky blue, pink) hang on strings from one bar, dark background. Under them a huge live sum, LEFT number = RIGHT number. The first ball already hangs far out to the left and starts to fall in the first frame",
+  "0-1.8 s: THESE BALLS CAN COUNT. The yellow ball falls, click at 0.45 s, a flash runs through the row, only the pink one flies out: 1 = 1. It comes back, click, yellow flies again",
+  "1.8-4.1 s: at the top of the swing a second ball is pulled up to the first (one soft tick). 2 HIT. 2 FLY. The sum shows 2 = 2",
+  "4.1-8.7 s: a third ball joins. 3 HIT. 3 FLY? The sum shows 3 = 3, first hits a little slower so the eye can follow. Second text: HOW DO THEY KNOW?",
+  "8.7-11.0 s: a fourth joins, only one ball is left hanging. 4 HIT 1. Four fly: 4 = 4",
+  "11.0-14.2 s: now from both sides at once: 2 FROM LEFT, 1 FROM RIGHT. They meet with one click and swap: 1 flies left, 2 fly right. THEY SWAP!",
+  "14.2-16.2 s: LET'S FOOL THEM. The yellow ball swells into a big steel ball marked 2X, WEIGHS DOUBLE, and is pulled up. The sum shows 2X = ?",
+  "16.2-18.5 s: it falls, extreme slow motion just before the hit: WILL 2 FLY? One ball shoots away higher than ever, the others spread out behind it like a fan, each slower than the one before. 1 FAST, 3 SLOW",
+  "18.5-22.4 s: THE COUNT IS BROKEN. The clean click turns into a rattle, all five balls swing out of step. Then the reason: EQUAL BALLS STOP DEAD / THE BIG ONE KEEPS PUSHING",
+  "22.4-25.3 s: the row hangs still again, all five colours glow up one after another, three times faster each time: IN 3 = 3, ONE BALL FLEW ON BOTH SIDES / WHICH COLOUR?",
+  "25.3-26.0 s: the big ball shrinks back to yellow and is pulled up to the left, straight into the first frame (loop)"
+ ],
+ "sound": "No voice. The cradle itself is the clock: one crisp steel click plus a soft kalimba note per hit, a new note joins the chord for each extra ball, 1 to 4. The soft beat runs exactly in the time of the swing. With the heavy ball the rhythm breaks into a thinned-out rattle, then silence for the question.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: five pendulums 80 cm long, gravity 9.81 m/s2, full pendulum equation, balls let go from 26 degrees (the heavy one from 22). Touching balls pass the hit on one after the other, every hit perfectly elastic. No random numbers.",
+   "checked": "vertical/cues.py is the simulation; the scene only draws its saved angles. Same result with half and double the time step (python3 vertical/cues.py)."
+  },
+  {
+   "claim": "1, 2, 3, 4 in from the left: 1, 2, 3, 4 out on the right.",
+   "checked": "python3 vertical/cues.py: half a swing later exactly that many balls are at +26.0 degrees, the others at 0. This is also what real cradles show at the first swings (en.wikipedia.org/wiki/Newton%27s_cradle)."
+  },
+  {
+   "claim": "2 from the left and 1 from the right at the same moment: 1 flies left, 2 fly right.",
+   "checked": "python3 vertical/cues.py: angles half a swing later -26, 0, 0, 26, 26. Two equal balls in an elastic head-on hit exchange their speeds, so the speeds run through the row."
+  },
+  {
+   "claim": "Two balls of the same weight: the moving one stops dead and hands over all its speed. Said for equal balls when the other one is at rest.",
+   "checked": "Elastic hit in one line: v1' = (m1-m2)/(m1+m2) v = 0 for m1 = m2, v2' = v."
+  },
+  {
+   "claim": "The ball of double weight keeps a third of its speed and hits again, the four others all leave: 1 fast, 3 slow.",
+   "checked": "(2-1)/(2+1) = 1/3. Simulation: speeds right after are 1.33, 0.44, 0.15, 0.05 of the incoming speed, highest angles 29.5, 9.7, 3.2 and 1.1 degrees before the next hit. The heavy ball itself keeps 0.01."
+  },
+  {
+   "claim": "Closing question: green, the middle ball (number 3), flew on both sides in the round 3 = 3.",
+   "checked": "From the left come 1, 2, 3 (yellow, coral, green), on the right 3, 4, 5 fly (green, sky blue, pink). Only number 3 is in both groups. In the round with 4 there are three such balls, so the question names the round 3 = 3."
+  },
+  {
+   "claim": "Simplified: no air, no loss, balls only touch in the middle and hits run one after the other. In a real cradle the steel balls press on each other for a moment, so the resting ones also twitch a little, and it slows down. Pulling up the extra balls, the swap to the heavy ball and the flash through the row are drawings. The heavy hit runs in slow motion.",
+   "checked": "Design choices, visible in cues.py (put, run, move). The caption says perfect cradle and that a real one is messier."
+  }
+ ]
+}
