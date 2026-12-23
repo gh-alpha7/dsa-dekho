@@ -1,0 +1,57 @@
+{
+ "title": "Subah Boya, Shaam Ko Aam Kahan Hai? | Dheere Dheere Re Mana",
+ "topic": "Kabir's doha: Dheere dheere re mana",
+ "answer": "Sau",
+ "caption": "Subah aam boya. Shaam ho gayi. Aam kahan hai?! 🥭\n\nDheere dheere re mana, dheere sab kuchh hoy.\nMali seenche sau ghada, ritu aaye phal hoy.\n(Kabir)\n\nMatlab: are mann, dheeraj rakh, sab kuchh dheere dheere hi hota hai. Mali sau ghade paani de de, tab bhi phal apne mausam mein hi aata hai.\n\n(Asli gamle mein sau ghade mat daalna, zyada paani se jad gal sakti hai. Aur beej se ugaye aam ko pehla phal dene mein aksar 5 se 8 saal lagte hain.)\n\nBatao, dohe mein mali kitne ghade paani deta hai? 👇\n\nUse bhejo jo subah mehnat karke shaam ko result maangta hai. 😄\n\n#dadi #kabirkedohe #doha #hindikahani #dheeraj",
+ "facts": [
+  {
+   "claim": "Text of the doha: धीरे-धीरे रे मना, धीरे सब कुछ होय। माली सींचे सौ घड़ा, ऋतु आए फल होय॥",
+   "check": "Both opened in this run and both print exactly this whole form: https://www.successcds.net/hindi/kabir-ke-dohe-arth-sahit (Doha 5) and https://navbharatlive.com/lifestyle/what-are-the-inspiring-couplets-of-kabir-das-1250456.html . Other pages print सींचै / आये; that form is not mixed in."
+  },
+  {
+   "claim": "Poet: Kabir",
+   "check": "Both pages above, and https://blogs.transparent.com/hindi/?p=6754 and https://www.sarthaks.com/2775283/"
+  },
+  {
+   "claim": "Meaning: be patient; even a hundred pots of water bring fruit only in its season (mausam)",
+   "check": "Meaning given on all four pages above"
+  },
+  {
+   "claim": "A mango grown from a seed needs some years to fruit ('kuchh baras lagenge'; caption: often 5 to 8 years)",
+   "check": "https://www.epicgardening.com/mango-tree-growth/ ('between five and eight years after planting'); https://www.hunker.com/12624345/how-long-do-mango-trees-from-seedlings-bear-fruit gives three to six years for the first harvest and up to 15 for a full crop. Hence 'aksar', not always"
+  },
+  {
+   "claim": "Dadi (about 70) planted the big tree when she was as small as Mithi (about 5), so the tree is about 65 years old and large",
+   "check": "Mango trees can live 100 years or longer (epicgardening page above) and grow 30 to 100 ft (University of Florida IFAS, https://ask.ifas.ufl.edu/publication/MG216)"
+  },
+  {
+   "claim": "A sprout appears after some weeks, with reddish young leaves (last picture, 'KUCHH HAFTE BAAD')",
+   "check": "Two to four weeks (hunker page above); young leaves 'pinkish, amber, or pale green' (IFAS page above)"
+  },
+  {
+   "claim": "Underground picture: stone closed on DIN 1, opened with a root by DIN 20, nothing above the soil yet",
+   "check": "Germination takes about two to four weeks (https://www.hunker.com/12624345/how-long-do-mango-trees-from-seedlings-bear-fruit); a sowing trial (phytojournal.com 2019, 8-1) found 13 days or more until it starts. The root comes out before the shoot"
+  },
+  {
+   "claim": "Too much water harms the plant (caption)",
+   "check": "IFAS page above: too much water too often causes root rot"
+  },
+  {
+   "claim": "Dadi's examples (the seed working quietly, learning to walk) are her own, not said to be Kabir's",
+   "check": "Kabir is named only for the couplet itself"
+  }
+ ],
+ "beats": [
+  "a1: Golden evening in the garden under a huge old mango tree. Mithi, dead serious, holds a big magnifying glass over a small clay pot that is already brim-full of water, with a paper boat floating in it. A big empty basket stands ready. Cover words: SUBAH BOYA / AAM KAHAN HAI?",
+  "a2: Dadi on her charpai laughs so much that her glasses slip",
+  "a3: Mithi drags in a whole line of water pots and tips them; the little pot floats off like a boat, Dadi's feet go up",
+  "b1-c2: Dadi draws with rangoli powder on the courtyard floor, seen from above. The couplet appears word by word in coloured powder, two lines above and two below a bare rangoli tree. On 'sau ghada' exactly 100 little pots pop up in rings around the tree",
+  "c3: Mithi bursts in, stamps with both arms up on the edge of the rangoli: DEKHA? SAU! She is sure Kabir agrees with her",
+  "c4: Dadi lifts one finger: PURA TOH SUN. The last quarter of the couplet appears; a rangoli sun turns, the tree fills with mangoes, Mithi's arms sink. The whole couplet stands on the floor, complete",
+  "d1: A wheel of seasons turns round the tree: cold, rain, heat. A little powder gardener pours pot after pot while the tree stays bare; only when the wheel stops at the heat do the mangoes come. MAUSAM AANE PAR",
+  "d2-d3: Mithi looks at the bare soil. The camera sinks under the ground: DIN 1, the mango stone is closed and only soaks up water, a sleepy earthworm watches. Sun and moon race past above the soil and a counter runs from DIN 1 to DIN 20: only now the stone opens and a white root creeps down, while above the soil there is still nothing to see. UPAR: KUCHH NAHI / NEECHE: KAAM CHALU",
+  "e1: Memory in soft colours: baby Mithi stands up, wobbles, sits down, bump; again, bump; then she runs, right into Dadi's open arms",
+  "e2-e3: Dadi looks up. The camera climbs the giant tree; time runs back: the tree shrinks to a sapling, and beside it stands a girl in a coral frock, Dadi as a child, with her little water pot. Then the years run forward again, girl and tree grow together until she is Dadi and the tree is full of mangoes",
+  "f1: Dusk. Mithi has put the magnifying glass away, gives the pot one small cupful and whispers to the soil. Then without words: sun and moon pass over, KUCHH HAFTE BAAD, and a tiny reddish sprout pops out; Mithi beams"
+ ]
+}

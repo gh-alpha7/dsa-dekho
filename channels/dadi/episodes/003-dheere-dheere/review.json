@@ -1,0 +1,12 @@
+{
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Round 2: Mithi interrupts the couplet, structure no longer like 001; optional: funny first bump in e1, caption question a bit flat",
+  "files": "092ce6c227bef9ab"
+ },
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Round 2: couplet word for word, DIN 1 to DIN 20 marked, jad gal sakti hai; video must show exactly 100 pots and no root before late days",
+  "files": "092ce6c227bef9ab"
+ }
+}
