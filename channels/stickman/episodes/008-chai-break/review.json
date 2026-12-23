@@ -1,0 +1,22 @@
+{
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Round 2: clash with 002 gone, chai-lunch-chhutti escalates, reveal explains it; keep him relaxed and floating, middle fast, string visible, bell silent at the reveal",
+  "files": "e275383b0b0675ab"
+ },
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Round 2: exactly 4 rings, twist from his known weakness, no weapon; ring 4 as loud as the others, silent sway at d1",
+  "files": "e275383b0b0675ab"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Round 2: cover with the clue, change on every line, sound-off clear, -14.5 LUFS, no gaps; tea stream in front of him for a moment",
+  "files": "8546a28a9aae5e6f"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Round 2: string on the foot at every ring, headlines inside the safe area, 4 TINGs; tiny note: tea stream passes his face for 0.4 s",
+  "files": "8546a28a9aae5e6f"
+ }
+}

@@ -1,0 +1,15 @@
+[
+{"id": "a1", "say": "रुक! चाय पीके मारता हूँ!", "gap": 0.2, "voice": "hm_psi", "speed": 1.05},
+{"id": "a2", "say": "हवा में ही रुक गया?!", "gap": 0.2, "voice": "hm_omega", "speed": 1.12},
+{"id": "a3", "say": "गुंडा हूँ, मशीन नहीं!", "gap": 1.0, "voice": "hm_psi", "speed": 1.02},
+{"id": "b1", "say": "हाँ, तो हम कहाँ थे?", "gap": 1.9, "voice": "hm_psi", "speed": 1.05},
+{"id": "b2", "say": "लंच!", "gap": 0.9, "voice": "hm_psi", "speed": 1.0},
+{"id": "b3", "say": "वैसे, हम लड़ क्यों रहे हैं?", "gap": 0.3, "voice": "hm_psi", "speed": 1.0},
+{"id": "b4", "say": "पता नहीं, भाई।", "gap": 1.2, "voice": "hm_omega", "speed": 1.0},
+{"id": "c1", "say": "अब तो गया तू!", "gap": 0.8, "voice": "hm_psi", "speed": 1.08},
+{"id": "c2", "say": "छुट्टी!", "gap": 0.5, "voice": "hm_psi", "speed": 1.0},
+{"id": "c3", "say": "एक मुक्का तो मार दे!", "gap": 0.25, "voice": "hm_omega", "speed": 1.1},
+{"id": "c4", "say": "सॉरी यार। ओवरटाइम नहीं करता।", "gap": 0.9, "voice": "hm_psi", "speed": 1.0},
+{"id": "d1", "say": "घंटी मेरी, टाइम भी मेरा!", "gap": 1.7, "voice": "hm_omega", "speed": 1.05},
+{"id": "d2", "say": "चाय?!", "gap": 1.3, "voice": "hm_psi", "speed": 1.0}
+]

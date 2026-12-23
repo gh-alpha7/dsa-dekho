@@ -444,3 +444,47 @@ export const suit=(col:string,t:number,ant:number,o:Partial<Skin>={}):Skin=>({bo
 /** plain green bottle without a label, hand at 0,0, mouth at 0,-104. cap = closed, foam 0..1 = level of foam */
 export function softDrink(c:C2,cap:boolean,foam=.25){c.save();c.lineJoin='round';const b=()=>{c.beginPath();c.moveTo(-24,30);c.lineTo(-24,-34);c.quadraticCurveTo(-24,-58,-10,-70);c.lineTo(-10,-98);c.lineTo(10,-98);c.lineTo(10,-70);c.quadraticCurveTo(24,-58,24,-34);c.lineTo(24,30);c.closePath();};b();ol(c,'#2FA84F',9);
   c.save();b();c.clip();c.fillStyle='#8BE3A0';c.fillRect(-24,-46,48,80*foam);c.fillStyle='rgba(255,255,255,.55)';c.fillRect(-18,-40,7,62);c.restore();if(cap){c.beginPath();c.rect(-15,-112,30,16);ol(c,COL.coral,7);}c.restore();}
+
+// ---- added with 008: Break Bhai, his helper, big bell, ladder, tea things
+export const B8:Record<string,Pose>={
+  flop:[0,-60,150,162,146,156,10,2,-8,-20],
+  sofa:[-14,6,54,140,-70,-110,80,20,96,-6],
+  sip:[-8,-6,62,160,-60,-100,80,20,96,-6],
+  crack:[6,8,60,120,40,130,14,4,-14,-10],
+  climb:[6,-6,150,168,120,140,70,-16,14,-30],
+  squat:[4,4,46,118,20,100,86,-72,100,-64],
+  chew:[4,6,58,156,20,96,86,-72,100,-64],
+  lean:[-14,4,44,150,-40,30,34,-4,-6,-6],
+  cheek:[16,-14,64,158,-30,-10,26,4,-16,-18],
+  bye:[8,14,62,136,24,70,10,2,-10,-12],
+  carry1:[2,2,24,-6,28,84,10,2,-10,-12],
+};
+/** Break Bhai: huge and black, bowler hat, curled moustache, yellow braces. coat = he is off duty */
+export const breakBhai=(o:Partial<Skin>={},coat=false):Skin=>({body:COL.ink,edge:COL.cream,ink:COL.cream,E:8,m:1.25,
+  behind:c=>{const r=50+((o.m??1.25)-1.25)*70;c.beginPath();c.ellipse(26,-48,r+8,r+4,0,0,7);c.lineWidth=30;c.strokeStyle=COL.cream;c.stroke();c.lineWidth=14;c.strokeStyle=COL.ink;c.stroke();c.fillStyle=coat?COL.blue:COL.coral;c.fill();},
+  vest:c=>{c.fillStyle=coat?COL.blue:COL.coral;c.fillRect(-90,-140,180,150);if(coat){c.fillStyle=COL.cream;c.beginPath();c.moveTo(-6,-140);c.lineTo(34,-140);c.lineTo(12,-70);c.closePath();c.fill();c.fillStyle=COL.yellow;for(const y of[-52,-26]){c.beginPath();c.arc(14,y,6,0,7);c.fill();}}
+    else{c.fillStyle=COL.yellow;for(const x of[-30,18]){c.save();c.translate(x,-62);c.fillRect(-7,-80,14,160);c.restore();}c.fillRect(-90,-18,180,20);}},
+  hat:c=>{c.lineCap='round';for(const [w,k] of [[20,COL.ink],[11,COL.cream]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(14,12);c.quadraticCurveTo(-8,20,-18,10);c.quadraticCurveTo(-26,0,-16,-4);c.moveTo(14,12);c.quadraticCurveTo(36,20,48,10);c.quadraticCurveTo(58,0,48,-6);c.stroke();}
+    c.beginPath();c.arc(-2,-38,32,Math.PI,0);c.closePath();ol(c,COL.yellow,7);c.fillStyle=COL.coral;c.fillRect(-34,-48,64,11);c.beginPath();c.roundRect(-52,-41,100,12,6);ol(c,COL.yellow,7);},...o});
+/** his small helper: a paper cap and a towel */
+export const chhotu=(o:Partial<Skin>={}):Skin=>({body:COL.ink,edge:COL.cream,ink:COL.cream,E:10,m:.25,
+  vest:c=>{c.fillStyle='#36CFA8';c.fillRect(-60,-130,120,132);},
+  hat:c=>{c.beginPath();c.moveTo(-46,-24);c.lineTo(40,-24);c.lineTo(28,-66);c.lineTo(-34,-66);c.closePath();ol(c,'#FFFFFF',8);c.fillStyle=COL.coral;c.fillRect(-42,-38,78,9);},...o});
+/** brass bell, hangs from 0,0, 230 high. swing in radians, sq = squash 1 is normal, clap 9 = no clapper */
+export function bigBell(c:C2,swing=0,sq=1,clap=0){c.save();c.rotate(swing);c.scale(2-sq,sq);c.lineJoin='round';
+  if(Math.abs(clap)<5){c.strokeStyle=COL.ink;c.lineWidth=14;c.beginPath();c.moveTo(clap*22,150);c.lineTo(clap*46,226);c.stroke();c.beginPath();c.arc(clap*48,232,20,0,7);ol(c,COL.coral,8);}
+  c.beginPath();c.arc(0,16,18,0,7);c.lineWidth=20;c.strokeStyle=COL.ink;c.stroke();c.lineWidth=8;c.strokeStyle=COL.yellow;c.stroke();
+  const b=()=>{c.beginPath();c.moveTo(-28,34);c.quadraticCurveTo(0,22,28,34);c.bezierCurveTo(84,60,66,150,122,206);c.lineTo(-122,206);c.bezierCurveTo(-66,150,-84,60,-28,34);c.closePath();};b();ol(c,'#F2A81D',12);
+  c.save();b();c.clip();c.fillStyle='#FFD96A';c.beginPath();c.ellipse(-34,110,16,74,.16,0,7);c.fill();c.fillStyle='#C97A12';c.fillRect(-140,158,280,13);c.fillStyle='rgba(120,60,0,.25)';c.beginPath();c.moveTo(60,20);c.lineTo(150,220);c.lineTo(70,220);c.closePath();c.fill();c.restore();
+  c.beginPath();c.roundRect(-134,196,268,24,12);ol(c,'#F2A81D',10);c.restore();}
+/** ladder with its feet at 0,0, h high */
+export function ladder8(c:C2,h:number){c.lineCap='round';for(const [w,k] of [[26,COL.ink],[13,'#C98A3A']] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();for(const s of[-1,1]){c.moveTo(s*42,0);c.lineTo(s*34,-h);}for(let y=46;y<h-10;y+=62){c.moveTo(-36,-y);c.lineTo(36,-y);}c.stroke();}}
+/** tea cup, bottom at 0,0. full = tea and steam */
+export function cup8(c:C2,t:number,full=true,s=1){c.save();c.scale(s,s);c.beginPath();c.arc(30,-28,14,-1.4,1.6);c.lineWidth=16;c.strokeStyle=COL.ink;c.stroke();c.lineWidth=6;c.strokeStyle='#FFFFFF';c.stroke();
+  c.beginPath();c.moveTo(-32,-56);c.lineTo(32,-56);c.quadraticCurveTo(28,-2,14,0);c.lineTo(-14,0);c.quadraticCurveTo(-28,-2,-32,-56);c.closePath();ol(c,'#FFFFFF',9);c.fillStyle=COL.coral;c.fillRect(-28,-36,56,8);
+  if(full){c.fillStyle='#B5652A';c.beginPath();c.ellipse(0,-56,27,7,0,0,7);c.fill();c.strokeStyle='#FFFFFF';c.lineCap='round';for(let i=0;i<3;i++){const k=(t*.9+i/3)%1;c.globalAlpha=Math.sin(k*Math.PI)*.9;c.lineWidth=8;c.beginPath();c.moveTo(-16+i*16,-70-k*60);c.quadraticCurveTo(-4+i*16,-84-k*60,-16+i*16,-98-k*60);c.stroke();}c.globalAlpha=1;}c.restore();}
+/** kettle, hand on top at 0,0 */
+export function kettle8(c:C2,tip=0){c.save();c.rotate(tip);c.beginPath();c.arc(0,34,34,Math.PI,0);c.lineWidth=18;c.strokeStyle=COL.ink;c.stroke();c.beginPath();c.moveTo(34,64);c.lineTo(84,34);c.lineTo(92,46);c.lineTo(44,96);c.closePath();ol(c,STEEL,9);c.beginPath();c.ellipse(0,74,52,42,0,0,7);ol(c,STEEL,10);c.beginPath();c.arc(0,30,9,0,7);ol(c,COL.coral,6);c.restore();}
+/** steel tiffin, bottom centre at 0,0. open = the boxes stand side by side */
+export function tiffin8(c:C2,open:boolean,t=0){const box=(x:number,y:number,food?:string)=>{if(food){c.beginPath();c.ellipse(x,y-42,44,20+Math.sin(t*3+x)*2,0,Math.PI,0);ol(c,food,8);}c.beginPath();c.roundRect(x-50,y-44,100,44,9);ol(c,STEEL,9);};
+  if(open){box(-62,0,'#FFFFFF');box(62,0,COL.yellow);box(0,14,'#4FAE3C');}else{for(let i=0;i<3;i++)box(0,-i*42);c.beginPath();c.moveTo(-58,-4);c.lineTo(-58,-142);c.arc(0,-142,58,Math.PI,0);c.lineTo(58,-4);c.lineWidth=8;c.strokeStyle=COL.ink;c.stroke();}}

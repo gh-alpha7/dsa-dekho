@@ -1,0 +1,26 @@
+{
+ "title": "Ruk! Chai Peeke Maarta Hoon! | Captain Jugaad vs Break Bhai",
+ "topic": "The villain asks for a five minute tea break in mid-fight",
+ "answer": "4 baar",
+ "caption": "Ruk! Chai peeke maarta hoon! ☕👊\n\nGunda hai, machine nahi. Chai, lunch, chhutti: sab time pe chahiye. 😂\n\nPoore video mein ghanti kitni baar baji? Dobara dekho, aur is baar Captain Jugaad ke PAIR par nazar rakhna 👀👇\n\nUs dost ko bhejo jo kabhi overtime nahi karta.\n\n#stickman #animation #chai #comedy #hindicomedy",
+ "beats": [
+  "Set for the whole video: an empty yard. A brass bell hangs high up between the two; its hook is held only by yellow tape. A thin yellow string runs from the bell down a post, along the ground, to Captain Jugaad's foot. It is there from the first frame but nobody mentions it",
+  "0.0 Cover: a huge new villain, Break Bhai (black, small bowler hat, big curled moustache, yellow braces), comes flying through the air in a giant belly flop, flat above little Captain Jugaad. The bell swings, TING (ring 1: Jugaad's foot has just pulled the string). Break Bhai stops dead in the AIR, all anger gone, and holds out an empty tea cup. Words: RUK! CHAI!",
+  "a2 Jugaad pokes the floating giant with one finger; he bobs like a balloon",
+  "a3 Break Bhai sits up in the air as if on a sofa. His tiny goon runs in with a kettle; steam, one long happy sip",
+  "b1 Cup away. 'So, where were we?' The goon holds a ladder, Break Bhai climbs back up into the air, lies down in exactly the same flying pose, puts the angry face back on. Go on: he drops, one hand's width above Jugaad's helmet TING (ring 2)",
+  "b2-b4 LUNCH! Noon sun. Both sit on the ground, one big tiffin between them, chewing like old friends, wondering why they are fighting at all. Shrug",
+  "after b4, without words: the sun slides down to evening, the ladder again, the same pose again, now with a full belly and slower",
+  "c1 'Now you are finished!' He drops, TING (ring 3). c2 CHHUTTI! (end of the shift): in one move he has his jacket on and the tiffin under his arm",
+  "c3 Jugaad, very brave now, holds out his cheek. c4 Break Bhai, really sorry: no overtime. He walks off into the sunset",
+  "d1 The reveal: Jugaad leans on the post, grins at us and wiggles his foot, the string pulls the bell a little (it only sways, no ring): the bell was his own trick all day. 'My bell, my time!'",
+  "His known weakness: what he repairs breaks too late. The yellow tape on the hook peels off strip by strip, he looks up. The bell drops over him like a hat: TING (ring 4). Only his feet stick out",
+  "d2 From the edge Break Bhai comes flying back through the air in the first pose, cup in hand: 'CHAI?!' The bell with two feet runs away with small steps"
+ ],
+ "facts": [
+  {"claim": "The bell rings exactly 4 times: chai, lunch, end of the shift, and when it falls on Jugaad (answer to the caption question)", "check": "One list BELL in vertical/cues.py with an assert on its length; picture and sound both play that list. Every other hit has a dull or wooden sound, nothing else rings"},
+  {"claim": "Rings 1 to 3 are caused by Jugaad's foot pulling the string", "check": "The same list drives the foot and the string: the foot pulls 0.12 s before each ring"},
+  {"claim": "The twist follows from Captain Jugaad's known weakness: his repairs break too late", "check": "characters.md. The tape is on the hook from the first frame and gives way only after the fight is over"},
+  {"claim": "Original characters: Captain Jugaad from characters.md, Break Bhai and his goon invented for this episode. Nobody is hurt, no weapon in the video", "check": "Drawn and synthesised in code"}
+ ]
+}
