@@ -278,3 +278,42 @@ export function trunk(c:C2,open=0,inside?:(c:C2)=>void){const W=92,H=96;c.lineJo
 export function zapFx(c:C2,x:number,g:number,u:number,s=1){if(u<-.1||u>.42)return;const k=cl((u+.1)/.52),w=(1-k)*150*s;c.save();c.globalAlpha=1-k*k;c.fillStyle=COL.yellow;c.fillRect(x-w/2,g-470*s,w,470*s);c.fillStyle='#FFFFFF';c.fillRect(x-w/5,g-470*s,w*.4,470*s);
   c.lineCap='round';for(const [lw,cc] of [[22,COL.ink],[12,COL.yellow]] as [number,string][]){c.strokeStyle=cc;c.lineWidth=lw*s;for(const a of[0,Math.PI])for(const r of[.6,1]){c.beginPath();c.arc(x,g-230*s,(90+k*230)*r*s,a-.65,a+.65);c.stroke();}}
   c.fillStyle=COL.cream;for(let i=0;i<14;i++){const a=i*2.4,r=(60+k*250)*s,z=(1-k)*24*s;c.fillRect(x+Math.cos(a)*r-z/2,g-230*s+Math.sin(a)*r-z/2,z,z);}c.restore();}
+
+// ---- added with 004: Uncle Gyaani, ice, advice waves
+export const G:Record<string,Pose>={
+  upPunch:[22,4,114,114,-46,40,44,2,-36,-44],
+  low:[2,4,-14,142,-20,-8,10,4,-10,-10],
+  advise:[-2,2,84,166,-20,-8,10,4,-10,-10],
+  lean:[12,4,40,140,-30,-110,20,2,-12,-18],
+  iceKick:[-44,-6,30,70,24,96,97,97,-6,-12],
+  stretchL:[-20,-8,36,-40,184,172,14,2,-14,-6],
+  stretchR:[20,8,36,-40,184,172,14,2,-14,-6],
+  shrug:[-8,-8,40,120,-40,-120,8,2,-8,-8],
+  pinned:[0,14,104,100,30,60,5,2,-5,-4],
+};
+export const ICE='#BDEBFF';
+/** Uncle Gyaani: round glasses, white side hair, blue diamond sweater, coral muffler, one finger always up */
+export const gyaani=(t:number,o:Partial<Skin>={}):Skin=>({body:COL.yellow,edge:COL.ink,E:11,m:.45,
+  behind:(c,n)=>{const w=Math.sin(t*7)*8;c.beginPath();c.moveTo(n[0],n[1]);c.lineTo(n[0]-58,n[1]+30+w);c.lineTo(n[0]-50,n[1]+100+w);c.lineTo(n[0]-18,n[1]+94+w);c.lineTo(n[0]-14,n[1]+30);c.closePath();ol(c,COL.coral,14);},
+  vest:c=>{c.fillStyle=COL.blue;c.fillRect(-60,-130,120,132);c.fillStyle=COL.cream;for(let i=0;i<3;i++)for(let j=-1;j<2;j++){c.beginPath();const x=j*34,y=-88+i*34;c.moveTo(x,y-13);c.lineTo(x+11,y);c.lineTo(x,y+13);c.lineTo(x-11,y);c.fill();}c.fillStyle=COL.coral;c.fillRect(-60,-134,120,24);},
+  hat:c=>{for(const [x,y,r] of [[-42,-6,17],[-46,12,15],[-36,-24,14]]){c.beginPath();c.arc(x,y,r,0,7);ol(c,'#FFFFFF',14);}for(const [x,y,r] of [[-42,-6,17],[-46,12,15],[-36,-24,14]]){c.beginPath();c.arc(x,y,r,0,7);c.fillStyle='#FFFFFF';c.fill();}
+    c.beginPath();c.ellipse(52,6,13,9,0,0,7);c.fillStyle=COL.yellow;c.fill();c.strokeStyle=COL.ink;c.lineWidth=9;c.beginPath();c.ellipse(52,6,14,10,0,-1.9,1.9);c.stroke();
+    c.strokeStyle=COL.ink;c.lineWidth=6;for(const e of[0,30]){c.beginPath();c.arc(e,-6,16,0,7);c.stroke();}c.beginPath();c.moveTo(-16,-8);c.lineTo(-40,-12);c.stroke();},
+  held:c=>{c.lineCap='round';for(const [w,k] of [[34,COL.ink],[14,COL.yellow]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(0,0);c.lineTo(0,-44);c.stroke();}},...o});
+const jag=(i:number)=>{const x=Math.sin(i*127.1+7)*43758.5;return x-Math.floor(x);};
+/** block of ice, bottom centre x,g. k 0..1 grows from the ground, crack 0..1. Draw it over the frozen figure */
+export function ice(c:C2,x:number,g:number,w:number,h:number,k:number,crack=0,seed=0){if(k<=0)return;
+  c.save();c.translate(x,g);c.scale(1,Math.max(.02,k));c.lineJoin='round';const pt:number[][]=[],n=5;
+  for(let i=0;i<=n;i++)pt.push([-w/2+w*i/n,-h+(i%2?-34:12)+jag(i+seed)*20]);for(let i=1;i<4;i++)pt.push([w/2+(i%2?16:-6),-h+h*i/4]);pt.push([w/2+14,0],[-w/2-14,0]);for(let i=3;i>0;i--)pt.push([-w/2-(i%2?16:-6),-h+h*i/4]);
+  const path=()=>{c.beginPath();pt.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.closePath();};
+  path();c.fillStyle='rgba(150,220,255,.34)';c.fill();c.lineWidth=22;c.strokeStyle=COL.ink;c.stroke();c.lineWidth=10;c.strokeStyle='#FFFFFF';c.stroke();
+  c.save();path();c.clip();c.fillStyle='rgba(255,255,255,.3)';for(const [a,b] of [[.12,.1],[.27,.04]]){c.beginPath();c.moveTo(-w/2+w*a,0);c.lineTo(-w/2+w*(a+b),0);c.lineTo(-w/2+w*(a+b)+h*.34,-h-40);c.lineTo(-w/2+w*a+h*.34,-h-40);c.fill();}
+  if(crack>0){c.lineCap='round';for(const [lw,cc] of [[13,COL.ink],[5,'#FFFFFF']] as [number,string][]){c.strokeStyle=cc;c.lineWidth=lw;for(let i=0;i<7;i++){const a=i*.9+seed;c.beginPath();c.moveTo(0,-h*.55);for(let j=1;j<6;j++){const r=j/5*crack*Math.max(w,h)*.7,b=a+(jag(i*7+j+seed)-.5)*.7;c.lineTo(Math.cos(b)*r,-h*.55+Math.sin(b)*r);}c.stroke();}}}
+  c.restore();c.restore();}
+/** the block bursts. u = seconds since */
+export function shards(c:C2,x:number,g:number,w:number,h:number,u:number){if(u<0||u>.8)return;c.save();c.lineJoin='round';c.globalAlpha=cl((.8-u)*5);
+  for(let i=0;i<22;i++){const a=jag(i)*6.28,v=500+jag(i+50)*900,px=x+(jag(i+9)-.5)*w+Math.cos(a)*v*u,py=Math.min(g-8,g-jag(i+20)*h+Math.sin(a)*v*u-300*u+1700*u*u),s=18+jag(i+70)*46;c.save();c.translate(px,py);c.rotate(a+u*9);c.beginPath();c.moveTo(-s,s*.5);c.lineTo(0,-s);c.lineTo(s*.8,s*.6);c.closePath();ol(c,i%3?ICE:'#FFFFFF',8);c.restore();}c.restore();}
+/** cold breath of advice travelling from x0 to x1. k = phase in seconds */
+export function advice(c:C2,x0:number,y0:number,x1:number,t:number,a=1){const d=Math.sign(x1-x0);c.save();c.lineCap='round';for(let i=0;i<4;i++){const k=((t*1.5+i/4)%1+1)%1,x=lerp(x0,x1,k),r=40+k*130;c.globalAlpha=a*Math.min(1,k*6)*cl((1-k)*3);for(const [w,cc] of [[24,COL.ink],[13,'#FFFFFF']] as [number,string][]){c.strokeStyle=cc;c.lineWidth=w;c.beginPath();const m=d<0?Math.PI:0;c.arc(x-d*r*.6,y0,r,m-.6,m+.6);c.stroke();}}c.restore();}
+/** snowflake */
+export function flake(c:C2,x:number,y:number,r:number,rot:number,col='#FFFFFF'){c.save();c.translate(x,y);c.rotate(rot);c.strokeStyle=col;c.lineWidth=r*.2;c.lineCap='round';for(let i=0;i<6;i++){c.rotate(Math.PI/3);c.beginPath();c.moveTo(0,0);c.lineTo(0,-r);c.moveTo(-r*.28,-r*.9);c.lineTo(0,-r*.6);c.lineTo(r*.28,-r*.9);c.stroke();}c.restore();}

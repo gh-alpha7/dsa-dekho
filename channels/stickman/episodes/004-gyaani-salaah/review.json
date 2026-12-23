@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Answer 4 fits the timing; story rules match characters.md; build must have the assert, one landed punch only, seconds countdown and never 12 o'clock, no turban",
+  "files": "8dfbb9ee79cfb13c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Strong honest hook, very sendable; advice: third freeze must look bigger, ending must show the sleeping hero lying on Uncle before e2",
+  "files": "8dfbb9ee79cfb13c"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: all four problems fixed, captions and numbers right, clock reads 4 at the hit; minor: KADAAAK tag touches the clock border for 2 frames",
+  "files": "cdf76436a0858552"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, every line changes, sound-off, ending fine; -14.8 LUFS, no gaps; minor: 20.5-23.9 s is the calmest stretch",
+  "files": "cdf76436a0858552"
+ }
+}

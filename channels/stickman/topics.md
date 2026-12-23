@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Uncle Gyaani's advice against Somwaar Singh's punch
 - Two heroes fight over who pays the bill
 - The villain asks for a five minute tea break
 - Network Nari and a thief race to the last samosa; the thief just switches on aeroplane mode
@@ -16,3 +15,4 @@
 - Somwaar Singh beats ten villains, then the calendar turns to Monday (001)
 - Captain Jugaad fights with an umbrella, a pressure cooker lid and a chappal (002)
 - Network Nari teleports into a lift and loses signal (003)
+- Uncle Gyaani's advice against Somwaar Singh's punch (004)

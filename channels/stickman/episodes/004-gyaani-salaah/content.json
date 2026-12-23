@@ -1,0 +1,10 @@
+{
+ "title": "Ek Inch Pehle Ruk Gaya Mukka! | Uncle Gyaani vs Somwaar Singh",
+ "topic": "Uncle Gyaani's advice against Somwaar Singh's punch",
+ "answer": "4",
+ "caption": "Ye mukka naak se ek inch pehle ruk gaya! 👊🧊\n\nUncle Gyaani ki bin maangi salaah bande ko wahin jama deti hai. Bas aakhri salaah thodi zyada achhi nikal gayi. 😂\n\nJab mukka laga, tab badi ghadi par kitne second likhe the? Dobara dekho aur number comment karo 👇\n\nUs dost ko bhejo jo bina pooche salaah deta hai.\n\n#stickman #animation #salaah #comedy #hindicomedy",
+ "facts": [
+  {"claim": "The big clock counts down the seconds to Monday in real time and reads 4 when the punch lands", "check": "cues.py: one countdown for the whole video, shown = ceil(MID - t); it asserts that the value is 4 from 0.2 s before the hit to 0.2 s after it"},
+  {"claim": "Story rules: unasked advice freezes the listener in ice; Somwaar Singh has no strength on Mondays", "check": "From characters.md, a cartoon rule and not a lesson. The last advice ('do it now') is one he wants to follow, so the ice breaks. At the end the sleeping hero lies on Uncle, Uncle gives advice again and freezes the weight on top of himself"}
+ ]
+}
