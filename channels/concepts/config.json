@@ -1,0 +1,16 @@
+{
+ "handle": "",
+ "outputs": {
+  "vertical": [
+   "instagram"
+  ]
+ },
+ "voices": [
+  "hf_beta",
+  "hm_omega",
+  "hf_alpha",
+  "hm_psi"
+ ],
+ "token_secret": "IG_TOKEN_CONCEPTS",
+ "ig_user_id": ""
+}
