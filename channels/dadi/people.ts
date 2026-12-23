@@ -22,7 +22,7 @@ function mouth(c:C2,x:number,y:number,talk:number,smile:number,w:number){
   if(talk>.12){c.fillStyle='#6A1524';c.beginPath();c.ellipse(x,y+2,w*(.62+.2*smile),w*.18+w*.72*talk,0,0,7);c.fill();oval(c,x,y+w*(.18+.45*talk),w*.36,w*.2*talk+1,COL.coral);}
   else{c.strokeStyle='#6A1524';c.lineWidth=6;c.lineCap='round';c.beginPath();c.moveTo(x-w,y-smile*2);c.quadraticCurveTo(x,y+smile*w*.95,x+w,y-smile*2);c.stroke();}
 }
-export type Girl={t:number,L:V,R:V,talk?:number,smile?:number,cross?:number,puff?:number,look?:V,frock?:string,trim?:string,bob?:boolean,run?:number,bendL?:number,bendR?:number,seed?:number,tilt?:number,hair?:'plaits'|'bob'|'pony'|'buns'|'boy',wear?:'frock'|'lehenga'|'kurta'|'sweater'|'school',ribbon?:string,legs?:string,motif?:string,flower?:boolean};
+export type Girl={t:number,L:V,R:V,talk?:number,smile?:number,cross?:number,puff?:number,look?:V,frock?:string,trim?:string,bob?:boolean,run?:number,bendL?:number,bendR?:number,seed?:number,tilt?:number,hair?:'plaits'|'bob'|'pony'|'buns'|'boy',wear?:'frock'|'lehenga'|'kurta'|'sweater'|'school',ribbon?:string,legs?:string,motif?:string,flower?:boolean,brow?:number};
 /** Mithi: two plaits, yellow ribbons, blue frock. bob:true draws a friend with short hair instead. About 355 units tall. */
 export function girl(c:C2,x:number,y:number,s:number,o:Girl){
   const t=o.t,sm=o.smile??1,cr=o.cross??0,pf=o.puff??0,fr=o.frock??COL.blue,tr=o.trim??COL.yellow,k=o.seed??0,lk=o.look??[0,0],r=o.run,hs=o.hair??(o.bob?'bob':'plaits'),wr=o.wear??'frock',rb=o.ribbon??COL.yellow,mo=o.motif??COL.cream;const lg=o.legs??(wr==='kurta'||wr==='sweater'?'#F4E7D0':SKIN);
@@ -65,7 +65,7 @@ export function girl(c:C2,x:number,y:number,s:number,o:Girl){
   c.fillStyle=HAIR;c.beginPath();c.arc(0,hy-2,75,Math.PI*1.04,Math.PI*1.96);if(hs==='boy'){c.quadraticCurveTo(58,hy-46,26,hy-40);c.quadraticCurveTo(4,hy-62,-18,hy-38);c.quadraticCurveTo(-52,hy-48,-74,hy-12);}else if(hs==='bob'){c.quadraticCurveTo(40,hy-34,0,hy-32);c.quadraticCurveTo(-40,hy-34,-74,hy-12);}else{c.quadraticCurveTo(48,hy-40,0,hy-62);c.quadraticCurveTo(-48,hy-40,-74,hy-12);}c.fill();
   const b=blink(t,k+1);
   for(const d of [-1,1]){const ex=d*28+lk[0]*7,ey=hy+4+lk[1]*7;oval(c,ex,ey,10.5,13*b,HAIR);if(b>.5)dot(c,ex+3.5,ey-5,3.8,'#FFFFFF');
-    ln(c,[[d*42+lk[0]*4,hy-21+lk[1]*4-(1-sm)*2],[d*17+lk[0]*4,hy-25+lk[1]*4+(1-sm)*7.5]],6,HAIR);
+    const bw=o.brow??sm; /* brow: 2 worried, 1 calm, -1 angry; follows the smile if not given */ln(c,[[d*42+lk[0]*4,hy-21+lk[1]*4-(1-bw)*2],[d*17+lk[0]*4,hy-25+lk[1]*4+(1-bw)*7.5]],6,HAIR);
     c.globalAlpha=.3+.25*pf;oval(c,d*48,hy+27,15+6*pf,10+5*pf,COL.coral);c.globalAlpha=1;}
   if(hs==='boy')ln(c,[[6,hy-78],[16,hy-98+Math.sin(t*3)*3]],9,HAIR);if(o.flower)for(const d of [-1,1])for(let q=0;q<5;q++)dot(c,d*62+Math.cos(q*1.257)*9,hy-44+Math.sin(q*1.257)*9,7,q%2?'#FFFFFF':'#FFE3EC');
   oval(c,lk[0]*9,hy+17+lk[1]*4,5,4,SKIN2);mouth(c,lk[0]*8,hy+37+lk[1]*3,o.talk??0,sm,17-4*pf);c.restore();

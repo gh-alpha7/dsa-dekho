@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [katha] "Hanuman ji ne suraj ko phal kyun samjha?": little Hanuman leaps at the sun; winter bedroom, under the quilt; Malai jumps at the lamp
 - [katha] "Krishna ne mitti khayi thi?": Yashoda looks into his mouth and sees the whole sky; aangan; Chhotu has mud on his face
 - [kahani] "Bandar apna dil ghar bhool aaya?": Panchatantra, the monkey and the crocodile; train by the window; Dadaji asleep on the crocodile side
 - [doha] "Bade log chup kyun rehte hain?": Rahim, "Bade badai na karein"; mela, Mithi boasts about the big wheel
@@ -20,3 +19,4 @@
 - 001 [doha] Rahim: "Rahiman dhaga prem ka", after Mithi has a quarrel with her friend; Dadi is mending a kite string
 - 002 [katha] Ramayan: Shabari's berries (folk version), a lamp-lit shadow play; Mithi gives Dadi her own bitten ber
 - 003 [doha] Kabir: "Dheere dheere re mana", Mithi sowed a mango in the morning and wants the fruit by evening; rangoli couplet with 100 pots, the seed under the soil, the tree Dadi planted as a child
+- 005 [katha] Valmiki Ramayan, Uttarkand 35: little Hanuman takes the sun for a fruit, the sun sees "ye toh bachcha hai" and does not burn him; a sewn cloth world inside the quilt; Malai jumps on the ball lamp and Mithi forgives her with the same words (002 and 005 both end on "meetha": not again soon) [look: bedroom, sardi, sardi, Malai]

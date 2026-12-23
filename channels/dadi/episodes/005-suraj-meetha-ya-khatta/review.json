@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Round 3 (one line reworded for the voice): all claims match the Sanskrit sarg 35, Shastri and a second translation; caption is honest about the second reason",
+  "files": "e5e4856e2c3270d3"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Round 3: odd open question, real pulls at c1 and c3, forgiving echo is the line to send; advice: the picture must settle that he did not eat the sun; no khatta/meetha endings in the next episodes",
+  "files": "e5e4856e2c3270d3"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Round 2: text, spelling, positions and caption times right, no broken frame; note: captions linger up to 0.3 s over some cuts",
+  "files": "ae764b3b6b18c6ea"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Round 2: cover, sound-off story and ending work, -14.6 LUFS, no unplanned gaps; weakest stretch 2.5-4.9 s, Dadi's laugh does not read without sound",
+  "files": "ae764b3b6b18c6ea"
+ }
+}
