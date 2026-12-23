@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Every bounce makes the ball bigger: when does it fill the circle?
 - Two balls, one differs by a hair: chaos
 - Newton's cradle with 1, 2, 3 balls, each a note
 - Balls rolling down a straight, curved and cycloid track: which wins?
@@ -13,6 +12,7 @@
 - Two pucks, one 100 times heavier: count the clicks (they spell pi)
 - Slinky dropped from a tower: when does the bottom start to fall?
 - Cannon on a mountain: which shot never comes down?
+- Every bounce makes the ball bigger: when does it fill the circle? (dropped 23 Dec at the scene review, hook failed twice: same text beats as 004-domino-giants, that is growth rule, 'only 3%', 'change your guess', next number to work out. Next time: rule on screen by 2 s, no guess prompts, end on something to catch by rewatching, such as which bounce made it a quarter full)
 ## Done
 - Ball inside spinning rings with one gap each: does it get out before time ends? (001-ring-escape)
 - Marble race down a long board: five colours, last at half time wins by 0.05 s (002-marble-race)
