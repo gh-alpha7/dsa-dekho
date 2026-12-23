@@ -1,0 +1,25 @@
+{
+ "handle": "",
+ "outputs": {
+  "vertical": [
+   "instagram"
+  ]
+ },
+ "voices": [
+  "hf_alpha"
+ ],
+ "cast": {
+  "dadi": {
+   "voice": "hf_beta",
+   "speed": 0.92,
+   "pitch": 0.9
+  },
+  "poti": {
+   "voice": "hf_alpha",
+   "speed": 1.05,
+   "pitch": 1.2
+  }
+ },
+ "token_secret": "IG_TOKEN_DADI",
+ "ig_user_id": ""
+}

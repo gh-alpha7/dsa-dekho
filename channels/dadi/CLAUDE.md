@@ -1,0 +1,11 @@
+# Dadi and poti
+A grandmother tells her granddaughter stories, dohas, aartis and tales from the Ramayan and Mahabharat, 35-80 s (longer than the usual vertical limit, on purpose). Warm, slow, gentle. Simple Hindi, not Hinglish slang.
+- **Characters** (`characters.md`): always the same two, drawn the same way. Voices: `who: "dadi"` and `who: "poti"` in `lines.json`. Poti asks what a child would really ask; Dadi answers with a picture from daily life.
+- **Scene**: a new place each time (terrace under stars, kitchen, verandah in rain, mango tree, train, temple steps, winter quilt). When the story starts, it comes alive around them as shadow play, rangoli or cloth-puppet shapes.
+- Kinds, marked in `topics.md`: **[doha]** the couplet in full on screen, its meaning, one small situation where it helps. **[katha]** one episode of the Ramayan, Mahabharat or Puranas, one feeling, one question. **[kahani]** Panchatantra and folk tales. **[aarti]** one verse spoken softly with bells, and what it means.
+- **Text must be exact.** Doha, chaupai, shloka and aarti word for word from 2 reliable sources opened in this run, poet named correctly (Kabir, Rahim, Tulsidas and Vrind are often mixed up online). Old dohas have several printed forms (chatkaay / chhitkaay): use one printed form whole, never mix two. Unsure of the words or the poet: choose another. Only traditional texts by authors who died long ago; no film songs, TV dialogue, modern poems or recorded tunes.
+- **Katha**: name the source (Valmiki, Ramcharitmanas, Vyas, folk version). Versions differ; for a folk version Dadi says "lok katha mein kehte hain". Never present a tale as history or science, and no miracle cures.
+- **Respect**: gods and saints are never the butt of a joke, and are drawn simply and with dignity, not after any TV show, film or known painting. No politics, no comparison of religions, nothing that puts down a caste, community, gender or faith. War without blood, and leave out what does not suit a child.
+- The voice cannot sing. Speak an aarti or doha with rhythm, over a soft drone and bells made in `sound.py`.
+- End softly: Poti's one-line understanding, or a question for the family. The caption gives the text and its meaning.
+- Look: warm evening colours made from `COL`; the calm pace is wanted here, but something always moves gently (lamp flame, leaves, a hand).

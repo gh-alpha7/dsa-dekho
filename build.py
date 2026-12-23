@@ -20,7 +20,9 @@ def voice():
         if not os.path.exists(f'{M}/{f}'):urllib.request.urlretrieve('https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'+f,f'{M}/{f}')
     k=Kokoro(M+'/kokoro-v1.0.onnx',M+'/voices-v1.0.bin');t=.12;T={};clips=[]
     for l in json.load(open(ep+'/lines.json')):
-        a,sr=k.create(l['say'],voice=l.get('voice',V),speed=l.get('speed',1.12),lang='hi')
+        c={**cfg.get('cast',{}).get(l.get('who'),{}),**l};pt=c.get('pitch',1)   # `who` picks a character from config.json
+        a,sr=k.create(l['say'],voice=c.get('voice',V),speed=c.get('speed',1.12)/pt,lang='hi')
+        if pt!=1:a=np.interp(np.arange(0,len(a)-1,pt),np.arange(len(a)),a)   # higher or lower voice, same pace
         n=np.where(np.abs(a)>.012)[0];a=a[max(0,n[0]-300):n[-1]+1200];a=a/np.abs(a).max()*.85
         clips.append((t,a));T[l['id']]=[round(t,3),round(t+len(a)/sr,3)];t+=len(a)/sr+l['gap']
     T['end']=round(t,3);w=np.zeros(int(t*sr)+sr)
