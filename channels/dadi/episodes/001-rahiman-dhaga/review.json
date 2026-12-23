@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Doha matches both sources word for word, Rahim and about 400 years right, chatkaay = jhatke se; textbook original itself could not be opened, only its study pages",
+  "files": "7dce4fd4dc888b09"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Real dare, honest and sendable; advice: snapped thread visible from the first frame, show the Mithi-Pinki thread only stretched and never snapped in the end",
+  "files": "7dce4fd4dc888b09"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Round 2: frayed ends clear of the doha, thread stays in the puppet's hand; text, spelling and captions right",
+  "files": "a7e7a0cdd6338557"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Round 2: cover, sound-off and ending fine, -15.1 LUFS, no gaps; calmest stretch 41.8-44.9 s",
+  "files": "a7e7a0cdd6338557"
+ }
+}

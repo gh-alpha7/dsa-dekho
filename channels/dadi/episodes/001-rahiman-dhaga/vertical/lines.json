@@ -1,0 +1,18 @@
+[
+{"id": "a1", "who": "dadi", "say": "मीठी, ये टूटा धागा जोड़ दो। पर गाँठ नहीं पड़नी चाहिए!", "gap": 0.2, "style": "very old frail voice, soft and husky, playful, giving a small dare with a smile"},
+{"id": "a2", "who": "mithi", "say": "बस इतना सा? अरे! ये तो जुड़ता ही नहीं!", "gap": 0.3},
+{"id": "a3", "who": "dadi", "say": "और ये मुँह क्यों फूला है?", "gap": 0.2},
+{"id": "b1", "who": "mithi", "say": "पिंकी ने मेरी पतंग फाड़ दी! अब उससे कभी बात नहीं करूँगी। कट्टी!", "gap": 0.35, "style": "tiny high childlike voice, hurt and sulking, a little angry"},
+{"id": "b2", "who": "dadi", "say": "कट्टी? इसी धागे की बात रहीम करीब चार सौ साल पहले कह गए।", "gap": 0.4},
+{"id": "c1", "who": "dadi", "say": "रहिमन धागा प्रेम का, मत तोड़ो चटकाय।", "gap": 0.35, "style": "very old frail voice, reciting a couplet slowly with rhythm, tender"},
+{"id": "c2", "who": "dadi", "say": "टूटे से फिर ना मिले, मिले गाँठ परि जाय।", "gap": 0.4, "style": "very old frail voice, reciting a couplet slowly with rhythm, tender"},
+{"id": "c3", "who": "mithi", "say": "चटकाय मतलब?", "gap": 0.2},
+{"id": "d1", "who": "dadi", "say": "झटके से। प्यार भी एक धागा है। गुस्से में झटका दोगी, तो टूट जाएगा।", "gap": 0.2},
+{"id": "d2", "who": "mithi", "say": "तो मैं फिर जोड़ लूँगी!", "gap": 0.25},
+{"id": "d3", "who": "dadi", "say": "जुड़ तो जाएगा, बिटिया। पर गाँठ रह जाएगी।", "gap": 0.4},
+{"id": "e1", "who": "mithi", "say": "तो गुस्सा आए, तो क्या करूँ?", "gap": 0.25, "style": "tiny high childlike voice, quiet, thoughtful"},
+{"id": "e2", "who": "dadi", "say": "पतंग ज़ोर से खिंचे, तो धागा तोड़ते हैं क्या? थोड़ी ढील देते हैं।", "gap": 0.4},
+{"id": "e3", "who": "mithi", "say": "मतलब, गुस्सा थोड़ा ढीला छोड़ दूँ?", "gap": 0.5, "style": "tiny high childlike voice, slowly understanding"},
+{"id": "f1", "who": "mithi", "say": "पिंकी! आ जा, नई पतंग साथ में बनाएँगे!", "gap": 0.35, "style": "tiny high childlike voice, calling out loud and happy"},
+{"id": "f2", "who": "dadi", "say": "देखा? ना धागा टूटा, ना गाँठ पड़ी।", "gap": 1.2}
+]
