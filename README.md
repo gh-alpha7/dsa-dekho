@@ -4,5 +4,5 @@ Code-drawn short videos for several channels, posted automatically.
 - `schedule.json`: active channels and hours between posts. Now: one reel an hour from 06:34 to 00:34 Indian time, four channels in turn, so 4-5 a day each. Nothing at night. Few and good beats many: each run spends its whole hour on one episode.
 - `.github/workflows/reel.yml` builds and posts the next reviewed episode.
 
-New channel: copy a folder in `channels/`, fill `handle` and `ig_user_id` in `config.json`, add the token as the GitHub secret named in `token_secret`, then add the channel to `schedule.json`.
+New channel: follow `NEW_CHANNEL.md`. `new_channel.py` makes the folder; once its token is saved as a secret, `connect.yml` checks it and adds the channel to `schedule.json` by itself.
 Needs Node 22, Python 3, ffmpeg, Chrome. Voice: Kokoro (runs locally).

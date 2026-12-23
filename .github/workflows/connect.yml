@@ -1,0 +1,32 @@
+name: Connect new channels
+on:
+  schedule: [{cron: '17 1-19/3 * * *'}]   # finds a newly saved token by itself; "Run workflow" does it at once
+  workflow_dispatch: {}
+permissions: {contents: write}
+concurrency: {group: connect, cancel-in-progress: false}
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.l.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - {id: l, run: 'echo "m=$(python3 publish.py pending)" >> "$GITHUB_OUTPUT"'}
+  connect:
+    needs: list
+    if: needs.list.outputs.m != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 1   # each one pushes schedule.json
+      matrix: {include: "${{ fromJSON(needs.list.outputs.m) }}"}
+    name: ${{ matrix.ch }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - env: {IG_TOKEN: '${{ secrets[matrix.secret] }}', CH: '${{ matrix.ch }}'}
+        run: |
+          set +e; python3 publish.py join "$CH" > r.txt 2>&1; R=$?; echo "::notice::$(tr '\n' ' ' < r.txt)"; rm r.txt; [ $R = 0 ] || exit $R
+          git diff --quiet schedule.json && exit 0
+          set -e
+          git config user.name dsa-dekho-bot && git config user.email bot@users.noreply.github.com
+          git commit -qm "$CH joins the schedule" schedule.json && git pull -q --rebase && git push -q

@@ -2,16 +2,18 @@ name: Check tokens
 on: {workflow_dispatch: {}}   # reads account names only, posts nothing
 permissions: {contents: read}
 jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.l.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - {id: l, run: 'echo "m=$(python3 publish.py all)" >> "$GITHUB_OUTPUT"'}
   check:
+    needs: list
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      matrix:
-        include:
-          - {ch: dsa, secret: IG_TOKEN}
-          - {ch: physics, secret: IG_TOKEN_PHYSICS}
-          - {ch: stickman, secret: IG_TOKEN_STICKMAN}
-          - {ch: dadi, secret: IG_TOKEN_DADI}
+      matrix: {include: "${{ fromJSON(needs.list.outputs.m) }}"}
     name: ${{ matrix.ch }}
     steps:
       - uses: actions/checkout@v4
