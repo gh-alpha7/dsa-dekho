@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Heap: hospital emergency, top K
 - Trie: how autocomplete works
 - Dijkstra: how a map picks a route
 - Big O: 1 second against 31 years, same problem
@@ -16,3 +15,4 @@
 - 008 Memoization
 - 009 BFS
 - 010 DFS
+- 011 Heap (10 lakh wrestlers, top 7: everyone fights only the weakest, at the gate)

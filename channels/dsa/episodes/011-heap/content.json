@@ -1,0 +1,37 @@
+{
+ "title": "Champion Ko Challenge Karna Mana Hai! 10 Lakh Mein Se Top 7 | Heap",
+ "topic": "Heap",
+ "answer": "70",
+ "caption": "Champion ko challenge karna mana hai! 10 lakh pehelwan, top 7 chunne hain, aur sab ladenge saat mein sabse KAMZOR se. 🤼\n\nJo usse haar gaya, wo baaki chhe ko kya haraayega? Ek kushti, baahar. Jeet gaya toh kursi uski, aur ab saat mein jo sabse kamzor hai wo gate pe. Yahi hai Min Heap, aur interview ka \"Top K\" sawaal aksar isi se hota hai. (Max Heap mein ulta: sabse taakatwar upar.)\n\n(Maan lo zyada taakat wala hamesha jeetta hai.)\n\n3 kursiyan: 50, 70, 90. Phir aaye 60, 55, 80, isi order mein. Aakhir mein gate pe kaun? Number comment karo 👇\n\nUs dost ko bhejo jo seedha champion se ladne jaata hai.\n\n#dsa #heap #priorityqueue #codinginterview #leetcode",
+ "look": "A wrestling pit seen from the front. Seven stools stand like a family tree: one at the gate on top, two below, four below them. On them sit round wrestlers with moustaches and their strength as a number on the chest. Newcomers walk in from the left to the gate stool only. Losers fly out spinning. The swaps are shown by two wrestlers changing stools. The end shows a small tree of three stools and three newcomers waiting in line.",
+ "facts": [
+  {
+   "claim": "If everybody fights only the weakest of the seven, the true top seven of 10 lakh are left at the end (the stronger one always wins).",
+   "checked": "python3 vertical/cues.py: 20,000 random lines, the heap always held exactly the top 7. Reason: one who loses to the weakest of the seven has at least seven stronger ones, so he cannot be in the top seven. This is the usual min-heap way to find the top K."
+  },
+  {
+   "claim": "Challenging the champion is not allowed: a newcomer may only challenge the one at the gate, the weakest of the seven.",
+   "checked": "The rule of the game, and what the heap does: a new value is compared with heap[0] only. After a win he only changes stools downwards."
+  },
+  {
+   "claim": "First seven come in, the weakest, 40, sits at the gate. 25 loses there, 65 wins and takes the place.",
+   "checked": "The picture is the real heap 40, 55, 45, 70, 60, 90, 50 from vertical/cues.py; 25 < 40 < 65."
+  },
+  {
+   "claim": "After 65 wins, the weaker of the two below comes up, then once more: two swaps and all is in order.",
+   "checked": "vertical/cues.py runs it: 65 swaps with 45 (45 < 55), then with 50 (50 < 90), giving 45, 55, 50, 70, 60, 90, 65. The parent is never stronger than the two below. With seven stools there are never more than 2 swaps (20,000 random lines)."
+  },
+  {
+   "claim": "Min heap: the weakest is always at the gate. (Caption: a max heap has the strongest on top.)",
+   "checked": "Smallest at the root of a min-heap, largest at the root of a max-heap: Stanford CS106B heaps lecture (web.stanford.edu/class/archive/cs/cs106b/cs106b.1262/lectures/17-heaps/), University of Pennsylvania CIS 1210 recitation 5."
+  },
+  {
+   "claim": "10 lakh in random order: on average only about 90 ever get a stool, all others are out after one fight.",
+   "checked": "The i-th wrestler gets a stool with chance 7/i: 7 + sum of 7/i for i = 8 to 10,00,000 = 89.6. Simulated exactly 300 times: average 89.3. In a line sorted from weak to strong everyone would get a stool, therefore 'random' and 'ausatan' are said."
+  },
+  {
+   "claim": "Quiz: stools 50, 70, 90; then 60, 55, 80 come. At the end 70 sits at the gate.",
+   "checked": "vertical/cues.py: 60 beats 50 (60, 70, 90), 55 loses to 60, 80 beats 60 (70, 80, 90). The weakest is 70."
+  }
+ ]
+}

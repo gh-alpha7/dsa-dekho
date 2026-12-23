@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: min heap named, champion rule, swaps, average 89.6 and quiz 70 all correct; heap definitions from Stanford and UPenn pages",
+  "files": "2fad85f9c8c14913"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: strange rule in 2.3 s, new metaphor, c2 longest stretch but acceptable; build advice: show the 1-2-4 tree clearly, light up the two below before each swap",
+  "files": "2fad85f9c8c14913"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: all headlines inside the limit, numbers, captions, spelling right; minor: AUSATAN chip box slightly past the right limit, letters inside",
+  "files": "05567dfe4150a0a2"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: no blocking problems, change on every line, -14.9 LUFS; minor: counters stand still while losers still fly at 39.7-42.2 s",
+  "files": "05567dfe4150a0a2"
+ }
+}
