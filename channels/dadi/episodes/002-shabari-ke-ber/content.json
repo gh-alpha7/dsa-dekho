@@ -1,0 +1,33 @@
+{
+ "title": "Bhagwan Ram Ne Joothe Ber Kyun Khaye? | Shabari Ki Kahani",
+ "topic": "Katha: Shabari's berries (folk version)",
+ "answer": "Pyaar dekha, joothan nahi",
+ "caption": "Bhagwan Ram ne joothe ber kyun khaye? 🌿\n\nShabari ne barson intezaar kiya, roz aashram phoolon se sajaya, aur har ber chakhkar dekha, taaki Ram ko sirf meethe milein. Ram ne joothan nahi dekhi, pyaar dekha.\n\n(Chakhe hue ber waali baat lok katha aur baad ki bhakti kathaon se hai. Valmiki Ramayan aur Tulsidas ji ki Ramcharitmanas mein Shabari Ram ko van ke phal deti hain, chakhne ka zikr nahi hai.)\n\nAapke ghar mein kaun hai jo sabse meetha tukda aapke liye bacha kar rakhta hai? 👇\n\nUnhe ye kahani bhejo.\n\n#dadi #shabari #ramayan #hindikahani #bhakti",
+ "facts": [
+  {
+   "claim": "Told as a folk version: Dadi says 'lok katha mein kehte hain' before the story starts.",
+   "check": "Philip Lutgendorf, 'Dining Out at Lake Pampa' https://franpritchett.com/00generallinks/lutgendorf_santoshi/txt_lutgendorf_shabari.pdf and Devdutt Pattanaik https://devdutt.com/did-shabari-actually-feed-ram-tasted-berries/ , both opened in this run: the tasted fruit is not in Valmiki or Tulsidas; it comes from later devotional and regional tellings (mangoes already in Balaram Das's Odia Ramayan, 15th or early 16th century; berries in Priyadas, about 1712)."
+  },
+  {
+   "claim": "Caption: in Valmiki and in the Ramcharitmanas Shabari offers forest fruit (Tulsidas: fruits and tubers), with no tasting.",
+   "check": "Both pages above (Lutgendorf cites Valmiki 3.70 and Manas 3.34)."
+  },
+  {
+   "claim": "Her guru had said that Ram would come; she waited for years and decorated the ashram with flowers every day.",
+   "check": "Guru's promise: Lutgendorf (Priyadas) and https://en.wikipedia.org/wiki/Shabari . Years of decorating with flowers: Devdutt Pattanaik (from the Kalyan telling). Waiting for years on end: https://www.jkp.org.in/a-tale-of-shabari/ . Part of the folk and devotional version, not claimed for Valmiki. Sweeping the path for Ram is left out: only found in a TV serial."
+  },
+  {
+   "claim": "Ram ate the berries with delight.",
+   "check": "Folk version. In the Manas too he praises her fruit again and again (Lutgendorf on 3.34). Lakshman's objection is left out: sources differ on how old it is."
+  }
+ ],
+ "beats": [
+  "Winter afternoon in the courtyard under a ber tree. Mithi, with a bitten ber in her fingers, stares at Dadi; a brass bowl of red and green ber between them",
+  "Dadi lifts her hand, the light dims and a white cloth on the line behind them becomes a shadow-play screen lit by a lamp: forest, a small ashram hut, Shabari as a cut-out shadow puppet with black hair. Her guru's shadow points down the empty path",
+  "Shabari hangs flower garlands on the ashram; they wilt and she hangs fresh ones; sun, rain and moon pass over the screen, her hair turns from black to white; the path stays empty",
+  "She bites one ber after another: sour ones go to the left heap with a funny shudder, sweet ones into the leaf bowl",
+  "Two shadows with bows appear at the far end of the path; fresh flowers fall around them. Shabari joins her hands",
+  "Ram, drawn simply as a dignified shadow with a bow and a soft glow, sits and takes a ber from her leaf bowl; each ber he eats turns into a small light that floats up",
+  "Back in the courtyard: Mithi holds out her own bitten ber to Dadi. Dadi eats it and laughs"
+ ]
+}
