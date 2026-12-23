@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: all three faults fixed; own integrator with 1000 starts all locked under a minute; 207 and round 2 confirmed",
+  "files": "3952fa0068678f4f"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: odd promise at once, 190 to 207 a real surprise, listening test new. Asked to show the jump back into step as a cut",
+  "files": "3952fa0068678f4f"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No visible problems; numbers match the simulation; tiny overshoot of one text for 2 frames",
+  "files": "b304cfe09dd6403b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, sound-off clear, -13.9 LUFS, no gaps; round 1 in the dark is the longest unchanged stretch (3.2 s), not a perfect loop",
+  "files": "b304cfe09dd6403b"
+ }
+}
