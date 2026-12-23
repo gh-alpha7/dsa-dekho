@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: no world claims, cartoon rule stated, one answer (archer, red headband) shown 14.9-16.9 s; keep headband and hat on, no one holds the gun during the fall",
+  "files": "a820ac074edb96b2"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: strong hook, each stage changes the problem, not a repeat of 007; keep the drum roll tight and give the thrown bow room to read",
+  "files": "a820ac074edb96b2"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Text correct and in the safe area, moments match cues, archer holds the pop-gun as in the answer; minor: jump arrow points down for 4-5 frames at 1.3 s, sleeves cut at the edge at times",
+  "files": "1bd4af56605e5de7"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover, pace, sound-off and ending fine, -14.8 LUFS, no gaps; minor: a bit of the kite string at the edge 15.5-16.7 s, kite ending not in the beats",
+  "files": "1bd4af56605e5de7"
+ }
+}

@@ -488,3 +488,29 @@ export function kettle8(c:C2,tip=0){c.save();c.rotate(tip);c.beginPath();c.arc(0
 /** steel tiffin, bottom centre at 0,0. open = the boxes stand side by side */
 export function tiffin8(c:C2,open:boolean,t=0){const box=(x:number,y:number,food?:string)=>{if(food){c.beginPath();c.ellipse(x,y-42,44,20+Math.sin(t*3+x)*2,0,Math.PI,0);ol(c,food,8);}c.beginPath();c.roundRect(x-50,y-44,100,44,9);ol(c,STEEL,9);};
   if(open){box(-62,0,'#FFFFFF');box(62,0,COL.yellow);box(0,14,'#4FAE3C');}else{for(let i=0;i<3;i++)box(0,-i*42);c.beginPath();c.moveTo(-58,-4);c.lineTo(-58,-142);c.arc(0,-142,58,Math.PI,0);c.lineTo(58,-4);c.lineWidth=8;c.strokeStyle=COL.ink;c.stroke();}}
+
+// ---- added with 009: arrow that spears a cork, trumpet pop-gun, floppy-hat gunman, kite, moth
+/** arrow pointing right, tip at 0,0, 230 long */
+export function arrow9(c:C2){c.save();c.lineCap='round';c.lineJoin='round';
+  for(const [w,k] of [[26,COL.cream],[17,COL.ink],[8,'#E9A24B']] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-216,0);c.lineTo(-26,0);c.stroke();}
+  c.beginPath();c.moveTo(0,0);c.lineTo(-44,-21);c.lineTo(-33,0);c.lineTo(-44,21);c.closePath();c.lineWidth=16;c.strokeStyle=COL.cream;c.stroke();ol(c,STEEL,7);
+  for(const s of[-1,1]){c.beginPath();c.moveTo(-218,0);c.lineTo(-234,s*24);c.lineTo(-194,s*24);c.lineTo(-172,0);c.closePath();ol(c,COL.coral,6);}c.restore();}
+/** cork flying to the left, front face at 0,0, 84 long */
+export function cork9(c:C2){c.save();c.lineJoin='round';c.beginPath();c.moveTo(0,-23);c.lineTo(78,-29);c.quadraticCurveTo(88,0,78,29);c.lineTo(0,23);c.quadraticCurveTo(-7,0,0,-23);c.closePath();c.lineWidth=17;c.strokeStyle=COL.cream;c.stroke();ol(c,'#D89A55',8);
+  c.fillStyle='#8A4B1B';for(const [x,y,r] of [[20,-9,4],[44,10,5],[60,-12,4],[30,12,3],[70,6,3]]){c.beginPath();c.arc(x,y,r,0,7);c.fill();}c.restore();}
+/** invented pop-gun like a brass trumpet, hand at 0,0, mouth at 0,-118. load = cork in the mouth */
+export function popGun(c:C2,load:boolean,hot=0){c.save();c.lineJoin=c.lineCap='round';if(load){c.save();c.translate(0,-160);c.rotate(Math.PI/2);cork9(c);c.restore();}
+  c.beginPath();c.roundRect(-12,-12,48,26,11);ol(c,'#8A3B12',7);c.beginPath();c.roundRect(-17,-74,34,74,12);ol(c,COL.blue,8);c.fillStyle=COL.cream;c.fillRect(-13,-48,26,9);
+  c.beginPath();c.moveTo(-13,-70);c.quadraticCurveTo(-15,-98,-46-hot*10,-118);c.lineTo(46+hot*10,-118);c.quadraticCurveTo(15,-98,13,-70);c.closePath();ol(c,COL.yellow,8);
+  c.beginPath();c.arc(25,-40,11,0,7);c.lineWidth=7;c.strokeStyle=COL.ink;c.stroke();c.restore();}
+/** the gunman: cream, floppy blue hat, drooping moustache, coral waistcoat */
+export const topiwala=(t:number,o:Partial<Skin>={}):Skin=>({body:COL.cream,edge:COL.ink,ink:COL.ink,E:9,m:.3,
+  vest:c=>{c.fillStyle='#7A3FD1';c.fillRect(-60,-130,120,96);c.fillStyle=COL.yellow;for(const y of[-104,-78,-52]){c.beginPath();c.arc(12,y,5,0,7);c.fill();}},
+  hat:c=>{const w=Math.sin(t*8)*4;c.strokeStyle=COL.ink;c.lineCap='round';c.lineWidth=12;c.beginPath();c.moveTo(17,13);c.quadraticCurveTo(0,10,-8,32);c.moveTo(17,13);c.quadraticCurveTo(36,10,43,32);c.stroke();
+    c.beginPath();c.moveTo(-88,-10+w);c.quadraticCurveTo(-52,-34,-42,-34);c.quadraticCurveTo(-40,-92,4,-88);c.quadraticCurveTo(44,-86,44,-34);c.quadraticCurveTo(66,-32,94,-14-w);c.quadraticCurveTo(0,-30,-88,-10+w);c.closePath();c.lineWidth=20;c.strokeStyle=COL.cream;c.stroke();ol(c,COL.blue,8);
+    c.save();c.clip();c.fillStyle=COL.yellow;c.fillRect(-44,-48,90,13);c.restore();},...o});
+/** paper kite, centre 0,0 */
+export function kite9(c:C2,t:number){c.save();c.lineJoin='round';c.strokeStyle=COL.cream;c.lineWidth=7;c.beginPath();c.moveTo(0,74);c.quadraticCurveTo(Math.sin(t*9)*40,130,Math.sin(t*9+1)*34,190);c.stroke();
+  c.beginPath();c.moveTo(0,-78);c.lineTo(72,0);c.lineTo(0,78);c.lineTo(-72,0);c.closePath();ol(c,'#D6408F',9);c.beginPath();c.moveTo(0,-78);c.lineTo(72,0);c.lineTo(0,0);c.closePath();c.fillStyle=COL.yellow;c.fill();c.lineWidth=6;c.strokeStyle=COL.ink;c.beginPath();c.moveTo(0,-78);c.lineTo(0,78);c.moveTo(-72,0);c.quadraticCurveTo(0,-40,72,0);c.stroke();c.restore();}
+/** moth */
+export function moth9(c:C2,t:number){const f=.35+.65*Math.abs(Math.sin(t*30));c.save();for(const s of[-1,1]){c.save();c.scale(s*f,1);c.beginPath();c.ellipse(20,-8,22,15,-.5,0,7);ol(c,COL.cream,6);c.beginPath();c.ellipse(14,12,13,10,.5,0,7);ol(c,COL.cream,6);c.restore();}c.beginPath();c.ellipse(0,0,6,17,0,0,7);c.fillStyle=COL.ink;c.fill();c.restore();}

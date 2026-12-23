@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [silent] Arrow against gun: one archer, one gunman; each shot meets the other in mid-air, the pile between them grows into a wall, and they have to climb it to go on
 - [story] Network Nari and a thief race to the last samosa; the thief just switches on aeroplane mode
 - [silent] Liliput Gang ties up a sleeping giant stickman with thread; he sneezes
 - [loop] Slow-motion bullet dodge: he bends back under the bullet, it bounces off a pan, a bell and a lamp, and comes back at the same height
@@ -32,3 +31,4 @@
 - [story] Captain Jugaad and Network Nari fight over who pays a ₹20 bill; it grows to ₹20,000, then both want the other to pay (006)
 - [silent] Space fight: every shot pushes the shooter backwards until both are gone; then the spectator opens his cold drink (007)
 - [story] Break Bhai stops his belly flop in mid-air for a tea break, then lunch, then the shift is over; Captain Jugaad rang the bell with his foot all day, until its tape gave way (008)
+- [silent] Arrow against pop-gun: every arrow spears a cork, the pairs grow into a wall, both climb it, fight over the one loose piece, it falls and mixes up their weapons; the last cork meets the thrown bow (009)

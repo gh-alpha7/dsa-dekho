@@ -1,0 +1,37 @@
+{
+ "title": "Dono Ka Nishana Perfect, Isliye Dono Fail | Teer vs Goli",
+ "topic": "Arrow against pop-gun: every arrow spears the cork that was fired at it, the pairs pile up into a wall between the two, they climb it, fight over the one loose piece in it, and the fall mixes up their weapons",
+ "answer": "Teerandaaz (laal patti wala)",
+ "caption": "Dono ka nishana perfect. Isliye dono fail! 🏹🔫😂\n\nHar teer ne har goli ko hawa mein hi pakad liya... aur beech mein deewar ban gayi.\n\nDeewar girne ke baad bandook kiske haath mein thi: laal patti wale ke, ya neeli topi wale ke? Comment karo 👇\n\nUs dost ko bhejo jiske saath tumhari ladai kabhi khatam nahi hoti.\n\n#stickman #animation #teer #comedy #hindicomedy",
+ "beats": [
+  "Silent, about 19 s. Mint-green sky, cream sun, dark ground. Left: an archer, black stickman, red headband, quiver. Right: a gunman, cream stickman with a big floppy blue hat and a drooping moustache, with an invented fat pop-gun shaped like a brass trumpet that fires CORKS as big as a fist. The only words on screen, first 1.3 s: TEER vs GOLI",
+  "0.0 Cover, extreme close-up in slow motion: a giant arrow tip and a giant flying cork, a finger's width apart in the middle of the picture, the two furious fighters small behind them on both sides",
+  "0.4 TOK! The arrow spears the cork in mid-air. Frozen frames, star. The camera jerks back to show both fighters whole. The speared pair drops straight down and clatters on the ground between them (0.9). Both look down at it, then at each other: accident?",
+  "1.5 Both show off: the archer shoots while jumping, the gunman shoots behind his own back. TOK, dead centre again, it lands exactly on the first one. 2.25 Both crouch and shoot low. TOK again. Three neat pieces, lying one on the other",
+  "3.0-4.5 Rage: a shot every quarter second. Each arrow spears each cork over the middle, each pair drops on the stack. They have to aim higher and higher, the stack becomes a wall, knee, belly, head",
+  "4.6-6.0 Twice as fast, a drum roll of TOKs, steep shots over the top, the camera climbs with the top of the wall. A surprise in the middle of it: a pink paper kite sails past over the wall and gets pinned into it (about 5.1). The wall is now more than two men high; arrow tails stick out on one side, corks on the other",
+  "6.0 Silence. Both stand small at the foot of the wall and cannot see each other. The archer hops to look over it: no chance. 7.0 He knocks on the wall, tok-tok. From the other side: tok-tok back",
+  "8.0-10.2 Weapons on their backs, both climb: the archer uses the arrow tails as a ladder, the gunman the corks like a climbing wall. The camera rides up with them. The gunman slips, drops two rungs and has to catch up",
+  "10.25 Both heads pop up over the top at the same moment, nose to nose. Shock. 10.75 The archer grabs into his quiver: empty, one moth flies out. The gunman pulls the trigger: only a sad puff of dust",
+  "11.4 A rattle. One single pair a little way down is loose: it shakes in its gap and flashes yellow, all others sit tight. Both pairs of eyes snap down to it. 11.8 They slide down to it, he grabs the arrow, the other grabs the cork: tug of war, the whole wall sways left and right with them",
+  "13.0 PLOP. It comes out and apart. One happy with an arrow, one happy with a cork. Then a crack runs in a zigzag from the hole down the whole wall to the ground, their eyes follow it. The wall bends",
+  "13.6 The whole wall comes down, arrows, corks, bow, gun and both men whirling through the picture. 14.2 BOOM, dust fills everything",
+  "14.9 The dust clears: two heaps, one on each side, and an empty clean spot in the middle. Both sit dizzy on their heap, headband and blue hat still on. Each has blindly pulled the first weapon out of the heap: the archer has the pop-gun, with a cork from the heap in it, the gunman has the bow and an arrow. They look at it. They look at each other. Slow evil grin",
+  "15.8-16.9 Both take aim with the wrong weapon and hold it, trembling. 16.9 Fire! The gunman has no idea how a bow works: he keeps the arrow in his hand and lets go of the BOW. 17.25 TOK! The flying bow and the cork meet dead centre, of course",
+  "17.7-19 Bow and cork clatter down on the empty spot in the middle, exactly where the first pair fell. Both stare at it, the gunman with the arrow still in his hand and no bow. End: the first piece of the next wall"
+ ],
+ "facts": [
+  {
+   "claim": "Original characters: unnamed stickmen, an invented trumpet-shaped pop-gun that fires corks, no known costume, sound or logo, no real gun model",
+   "check": "Drawn and synthesised in code. Nobody is ever hit by an arrow or a cork: every shot meets the other one in mid-air"
+  },
+  {
+   "claim": "Every arrow that is shot meets a cork exactly over the middle; the very last cork meets the thrown bow there",
+   "check": "Cartoon rule, not a claim about the world. vertical/cues.py sets both flights to the same point and time"
+  },
+  {
+   "claim": "After the fall the pop-gun is in the hands of the archer (red headband); answer to the caption question",
+   "check": "Shown from about 15 s until he fires it at 16.9 s; before the fall it is always with the man in the blue hat"
+  }
+ ]
+}
