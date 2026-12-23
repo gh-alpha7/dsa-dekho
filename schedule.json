@@ -1,12 +1,9 @@
 {
- "every_minutes": 30,
+ "every_minutes": 60,
  "order": [
-  "physics",
   "dsa",
   "dadi",
   "stickman",
-  "physics",
-  "dsa",
-  "stickman"
+  "physics"
  ]
 }

@@ -1,6 +1,6 @@
-name: Reel every half hour, channels in turn
+name: Reel every hour of the day, channels in turn
 on:
-  schedule: [{cron: '17,47 * * * *'}]   # backup only: the Claude scheduled task starts this run
+  schedule: [{cron: '47 1-19 * * *'}]   # backup only: the Claude scheduled task starts this run
   workflow_dispatch:
     inputs:
       channel: {description: 'Folder in channels/ (empty = whose turn it is)', type: string, default: ''}

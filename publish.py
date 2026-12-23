@@ -11,7 +11,8 @@ now=lambda:datetime.datetime.now(datetime.timezone.utc)
 cmd,*a=sys.argv[1:] or ['help']
 if cmd in('turn','turns'):
     s=json.load(open('schedule.json'));o=s['order'];m=s['every_minutes'];k=int(now().timestamp()//60//m)
-    if cmd=='turns':k-=k%(60//m);print(*[o[(k+i)%len(o)] for i in range(60//m)])   # every channel of this hour, in posting order
+    k+=int(now().timestamp()//86400)   # one step more each day, so a channel's hours change from day to day
+    if cmd=='turns':k-=int(now().timestamp()//60//m)%(60//m);print(*[o[(k+i)%len(o)] for i in range(60//m)])   # every channel of this hour, in posting order
     else:print(o[k%len(o)])
     sys.exit()
 if cmd not in('next','waiting','secret','check','post'):sys.exit(__doc__)
