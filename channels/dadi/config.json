@@ -5,21 +5,18 @@
    "instagram"
   ]
  },
- "voices": [
-  "hf_alpha"
- ],
+ "voices": [],
  "cast": {
   "dadi": {
-   "voice": "hf_beta",
-   "speed": 0.92,
-   "pitch": 0.9
+   "voice": "Gacrux",
+   "style": "very old frail voice, soft, husky and slightly trembling, slow bedtime story pace, loving smile"
   },
-  "poti": {
-   "voice": "hf_alpha",
-   "speed": 1.05,
-   "pitch": 1.2
+  "mithi": {
+   "voice": "Leda",
+   "style": "tiny high sweet childlike voice, innocent, curious, a little breathless, playful"
   }
  },
  "token_secret": "IG_TOKEN_DADI",
- "ig_user_id": ""
+ "ig_user_id": "17841422751065915",
+ "voice_engine": "gemini"
 }

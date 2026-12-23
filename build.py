@@ -12,6 +12,18 @@ def voice():
     import numpy as np,soundfile as sf
     if not os.path.exists(ep+'/lines.json'):   # no voice (ASMR): length comes from meta.json
         sf.write(W+'/voice.wav',np.zeros(int(meta['length']*24000)),24000);return {'end':meta['length']}
+    if cfg.get('voice_engine')=='gemini':
+        import hashlib
+        if not os.path.exists(ep+'/voice.json'):sys.exit('no recorded voice yet: run the Record voice workflow (formats/vertical/GUIDE.md)')
+        rec=json.load(open(ep+'/voice.json'));L=json.load(open(ep+'/lines.json'))
+        assert rec['lines']==hashlib.sha256(json.dumps([[l['id'],l['who'],l['say']] for l in L],ensure_ascii=False).encode()).hexdigest()[:16],'lines.json changed after the recording: record again'
+        x,sr=sf.read(ep+'/voice.ogg');x=x/np.abs(x).max()*.85;t=.12;T={};clips=[]
+        for l in L:
+            s,e=rec['at'][l['id']];a=x[int(s*sr):int(e*sr)].copy();f=int(.015*sr);a[:f]*=np.linspace(0,1,f);a[-f:]*=np.linspace(1,0,f)
+            clips.append((t,a));T[l['id']]=[round(t,3),round(t+len(a)/sr,3)];t+=len(a)/sr+l['gap']
+        T['end']=round(t,3);w=np.zeros(int(t*24000)+24000)
+        for s,a in clips:p=int(s*24000);w[p:p+len(a)]+=a
+        assert sr==24000;sf.write(W+'/voice.wav',w[:int(t*24000)],24000);return T
     # the voice rotates with the episode number; meta.json or a single line can override it
     vs=cfg['voices'];V=meta.get('voice') or vs[(int(e.split('-')[0])-1)%len(vs)];print('voice',V)
     from kokoro_onnx import Kokoro
