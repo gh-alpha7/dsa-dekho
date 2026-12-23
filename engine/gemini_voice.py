@@ -19,7 +19,9 @@ norm=lambda s:re.sub(r'[^\u0900-\u097Fa-z0-9]','',re.sub(r'<[^>]*>','',s).lower(
 def locate(wav,L):
     """hear the recording with Whisper, match it to the script, return each line's start and end and how well it matched"""
     from faster_whisper import WhisperModel
-    seg,_=WhisperModel(os.environ.get('WHISPER','medium'),compute_type='int8').transcribe(wav,language='hi',word_timestamps=True,beam_size=5,condition_on_previous_text=False)
+    import scipy.signal as ss
+    y,r0=sf.read(wav);ear=ss.resample_poly(y if y.ndim<2 else y.mean(1),16000,r0).astype('float32')
+    seg,_=WhisperModel(os.environ.get('WHISPER','medium'),compute_type='int8').transcribe(ear,language='hi',word_timestamps=True,beam_size=5,condition_on_previous_text=False)
     H,HT=[],[]
     for s in seg:
         for w in s.words:
@@ -52,8 +54,12 @@ def locate(wav,L):
     return at,dict(zip([l['id'] for l in L],[round(c,2) for c in cov])),round(m.ratio(),2)
 if __name__=='__main__':
     d=sys.argv[1].rstrip('/');v=d+'/vertical';cfg=json.load(open(d+'/../../config.json'));L=json.load(open(v+'/lines.json'))
-    open('/tmp/v.wav','wb').write(say(L,cfg['cast'],cfg.get('voice_model','gemini-3.8-flash-tts')))
-    at,cov,ratio=locate('/tmp/v.wav',L)
-    sp.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/v.wav','-ar','24000','-ac','1','-c:a','libvorbis','-q:a','6',v+'/voice.ogg'],check=True)
-    json.dump({'lines':hashlib.sha256(json.dumps([[l['id'],l['who'],l['say']] for l in L],ensure_ascii=False).encode()).hexdigest()[:16],'match':ratio,'line_match':cov,'at':at},open(v+'/voice.json','w'),indent=1)
+    h=hashlib.sha256(json.dumps([[l['id'],l['who'],l['say']] for l in L],ensure_ascii=False).encode()).hexdigest()[:16]
+    old=json.load(open(v+'/voice.json')) if os.path.exists(v+'/voice.json') else {}
+    if old.get('lines')!=h:   # a recording of the same words is kept; delete voice.json to record it again
+        open('/tmp/r.wav','wb').write(say(L,cfg['cast'],cfg.get('voice_model','gemini-3.8-flash-tts')))
+        sp.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/r.wav','-ar','24000','-ac','1','-c:a','libvorbis','-q:a','6',v+'/voice.ogg'],check=True)
+        json.dump({'lines':h},open(v+'/voice.json','w'));print('recorded')
+    sp.run(['ffmpeg','-y','-loglevel','error','-i',v+'/voice.ogg','/tmp/v.wav'],check=True)
+    at,cov,ratio=locate('/tmp/v.wav',L);json.dump({'lines':h,'match':ratio,'line_match':cov,'at':at},open(v+'/voice.json','w'),indent=1)
     print('OK match',ratio,cov,at)

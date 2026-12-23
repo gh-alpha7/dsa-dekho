@@ -19,10 +19,11 @@ jobs:
         with: {python-version: '3.12'}
       - uses: actions/cache@v4
         with: {path: ~/.cache/huggingface, key: whisper-medium}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy soundfile faster-whisper
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy scipy soundfile faster-whisper
       - env: {GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}'}
         run: |
           set +e; python3 engine/gemini_voice.py "channels/${EPISODE%%/*}/episodes/${EPISODE#*/}" > r.txt 2>&1; R=$?; cat r.txt; echo "::notice::$(tail -c 1500 r.txt | tr '\n' ' ')"; rm r.txt; exit $R
-      - run: |
+      - if: always()   # keep the recording even if finding the lines failed
+        run: |
           git config user.name dsa-dekho-bot && git config user.email bot@users.noreply.github.com
-          git add channels && git commit -qm "Voice for $EPISODE" && git push -q origin "HEAD:$BRANCH"
+          git add channels && git diff --cached --quiet || git commit -qm "Voice for $EPISODE" && git push -q origin "HEAD:$BRANCH"
