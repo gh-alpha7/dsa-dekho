@@ -1,10 +1,18 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
+- [graph 4] Topological Sort: the order of getting dressed, why socks never come after shoes. Link: BFS again, but only those enter the queue who wait for nobody any more (indegree 0)
+- [graph 5] Cycle in a directed graph: "pehle experience lao, phir job milegi"; nobody ever reaches indegree 0. Link: topological sort that gets stuck shows the cycle
 - Linked List cycle: slow and fast runner (dropped 2026-12-23 after two video rounds: script passed with a scooter that overtakes a cycle in fog and comes back from behind; the on-screen turn counter ran one ahead of the moves, so counting along gave 13 instead of 12. Next time: a BAARI number stays up during its own move and the rest after it)
+- [graph 6] Union Find: which of the 1000 baraatis are from the same family, asked only "who is your eldest?" Link: DFS also finds groups, but must start again after every new handshake
+- [graph 7] Minimum Spanning Tree (Kruskal): light all villages with the least wire; take the cheapest wire unless both ends are already connected. Link: Union Find answers "already connected?"
 - Merge Sort: two sorted queues joining into one (dropped 2026-12-23 after two scene rounds: hook "shaadi ki photo mein Fufaji gayab" and all numbers passed, but the script ran 63.9 s with the real voice, limit 55, and sagged when explaining how the two lines got sorted. Next time: measure the voice before asking reviewers, about 640 characters in all, and go from the 6 naap straight to 1024 guests, 5 lakh against under 10 hazaar)
-- Union Find: which of the 1000 baraatis are from the same family, asked only "who is your eldest?"
-- Topological Sort: the order of getting dressed, why socks never come after shoes
+- [graph 8] Prim: the same wires, but growing from one village. Link: Dijkstra's heap, with one change: distance to the TREE, not from the start
+- [graph 9] Number of Islands: puddles on the terrace after rain, count them. Link: a grid is a graph too, each new puddle is one BFS or DFS
 - Greedy (activity selection): the most weddings in one day, go to the one that ENDS first
+- [graph 10] Multi-source BFS: one rotten tomato is bad, three start at once; when is the whole crate gone? Link: BFS with many starting points in the queue
+- [graph 11] Bipartite: two dinner tables, no two rivals at the same one. Link: BFS that colours each new wave the other colour
 - Quick Sort: one student stands up as the pivot, shorter left, taller right
+- [graph 12] Bellman-Ford: a road that pays you back; where Dijkstra's promise breaks. Link: Dijkstra never looks back, this one checks every road V-1 times
+- [graph 13] Floyd-Warshall: all cities to all cities, "is it shorter via Nagpur?" Link: DP on a graph
 - Prefix Sum: the auto meter, fare between any two stops with one subtraction
 - Kadane: the best run of days at a tea stall, when to forget the past
 - Backtracking: seating 4 relatives who do not speak to each other (N-Queens)
