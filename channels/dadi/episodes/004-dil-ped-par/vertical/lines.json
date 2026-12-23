@@ -1,0 +1,106 @@
+[
+ {
+  "id": "a1",
+  "who": "dadi",
+  "say": "बीच नदी में मगरमच्छ बोले, तेरा दिल खाऊँगा! तू क्या करेगी?",
+  "gap": 0.2,
+  "style": "very old frail voice, soft and husky, playful, pretending to be a scary crocodile, then teasing"
+ },
+ {
+  "id": "a2",
+  "who": "mithi",
+  "say": "तैर के भाग जाऊँगी!",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, brave and quick"
+ },
+ {
+  "id": "a3",
+  "who": "dadi",
+  "say": "<laugh> मगरमच्छ से तेज़? एक बंदर तो, बस एक बात बोलकर बच गया था।",
+  "gap": 0.2,
+  "style": "very old frail voice, laughing softly, then making her curious"
+ },
+ {
+  "id": "a4",
+  "who": "mithi",
+  "say": "कौन सी बात?",
+  "gap": 0.35,
+  "style": "tiny high childlike voice, hushed, very curious"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "एक बंदर रोज़, अपने दोस्त मगर को मीठे जामुन खिलाता था।",
+  "gap": 0.3
+ },
+ {
+  "id": "b2",
+  "who": "dadi",
+  "say": "मगर की पत्नी बोली, इतने मीठे जामुन खाने वाले का दिल, कितना मीठा होगा! मुझे वही चाहिए।",
+  "gap": 0.3,
+  "style": "very old frail voice, storytelling, acting greedy and dreamy with a smile"
+ },
+ {
+  "id": "b3",
+  "who": "mithi",
+  "say": "हाय! दोस्त का दिल?",
+  "gap": 0.35,
+  "style": "tiny high childlike voice, shocked"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "मगर बोला, चलो दोस्त, मेरे घर दावत है। और बीच नदी में बोला, मेरी पत्नी को तेरा दिल चाहिए!",
+  "gap": 0.45,
+  "style": "very old frail voice, friendly and sweet at first, then hushed and slow, confessing"
+ },
+ {
+  "id": "c3",
+  "who": "mithi",
+  "say": "फिर? बंदर रोया?",
+  "gap": 0.3,
+  "style": "tiny childlike voice, whispering, worried"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "ना। वो बोला, अरे! दिल तो मैं पेड़ पर ही भूल आया!",
+  "gap": 0.4,
+  "style": "very old frail voice, calm, then acting the clever monkey, very innocent"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "दिल भी कोई भूलता है क्या?",
+  "gap": 0.25,
+  "style": "tiny high childlike voice, giggling"
+ },
+ {
+  "id": "d3",
+  "who": "dadi",
+  "say": "यही तो! पर मगर ने सोचा ही नहीं, और वापस मुड़ गया। किनारा आते ही, बंदर पेड़ पर!",
+  "gap": 0.45,
+  "style": "very old frail voice, delighted, faster at the end"
+ },
+ {
+  "id": "e1",
+  "who": "mithi",
+  "say": "मतलब, डर लगे, तो पहले दिमाग लगाओ!",
+  "gap": 0.3,
+  "style": "tiny high childlike voice, proud discovery"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "शाबाश बिटिया। चल, अब सो जा।",
+  "gap": 0.7,
+  "style": "very old frail voice, soft, tender, sleepy"
+ },
+ {
+  "id": "e3",
+  "who": "mithi",
+  "say": "नींद? वो तो मैं पेड़ पर ही भूल आई!",
+  "gap": 2.2,
+  "style": "tiny high childlike voice, wide awake, cheeky"
+ }
+]
