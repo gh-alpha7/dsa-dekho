@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Re-review: all first-round points fixed; rods, swings, 14 at +26 and fake at -26, answer 10 confirmed with own solver; notes: thin the notes, show NEITHER GROUP a bit later",
+  "files": "17c8758cd3cf2113"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Re-review: clear dare, new elimination structure, honest; suggestions: 4.5-9.4 s has two explaining cards, 'warm' is a designer word",
+  "files": "17c8758cd3cf2113"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Texts, numbers, safe area match; notes: pop-in bounce passes x 490 for 2-4 frames, LOOK NOW stays 0.3 s longer than planned",
+  "files": "2c1695be939c41f3"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover, sound-off clarity and loop work, -14.1 LUFS, no gaps; notes: balls 10 and 11 touch at 0 s, counting light faint on the smallest balls",
+  "files": "2c1695be939c41f3"
+ }
+}
