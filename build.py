@@ -51,7 +51,12 @@ run('ffmpeg','-y','-loglevel','error','-f','concat','-i',W+'/l.txt','-i',W+'/mix
 j=json.loads(sp.check_output(['ffprobe','-v','error','-count_packets','-show_streams','-of','json',o]));v,a=j['streams'][:2]
 assert (v['width'],v['height'])==(1080,1920),'wrong size'
 assert abs(int(v['nb_read_packets'])-fr)<=2,f"frames {v['nb_read_packets']} of {fr}"
-assert a['codec_type']=='audio' and 15<=T['end']<=88,f"length {T['end']}"
+assert a['codec_type']=='audio' and (7 if meta.get('loop') else 15)<=T['end']<=88,f"length {T['end']}"
 blank=sp.run(['ffmpeg','-i',o,'-vf','freezedetect=n=-60dB:d=4','-an','-f','null','-'],capture_output=True,text=True).stderr.count('freeze_start')
 assert not blank,'picture stands still for 4 s or more'
+if meta.get('loop'):   # the last frame must lead straight into the first
+    for n,s in(('first','eq(n,0)'),('last',f'eq(n,{fr-1})')):run('ffmpeg','-y','-loglevel','error','-i',o,'-vf',f"select='{s}',scale=270:-1",'-frames:v','1',f'{W}/{n}.png')
+    e=sp.run(['ffmpeg','-i',W+'/first.png','-i',W+'/last.png','-lavfi','ssim','-f','null','-'],capture_output=True,text=True).stderr
+    q=float(e.split('All:')[1].split()[0]);assert q>=.88,f'loop does not close: first and last frame match only {q:.2f}'
+    print('loop closes, match',round(q,3))
 print('OK',o,T['end'],'s, rendered in',round(time.time()-t0),'s')

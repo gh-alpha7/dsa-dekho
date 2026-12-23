@@ -1,16 +1,25 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Two heroes fight over who pays the bill
-- The villain asks for a five minute tea break
-- Network Nari and a thief race to the last samosa; the thief just switches on aeroplane mode
-- Uncle Gyaani freezes a whole wedding queue; a small kid asks him "phir kya hua?" until he freezes himself
-- Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line
-- Captain Jugaad repairs the villain's robot by mistake, one second before it hits him
-- Two stickmen fight over the window seat; the bus was never going to move
-- Network Nari hides from Uncle Gyaani, but he has the wifi password
-- The world's laziest villain sends a stand-in, who also sends a stand-in
-- Shadow boxing: a hero's own shadow starts dodging, then asks for overtime
-- Lights go out in the middle of a fight; when they come back everyone is holding the wrong thing
-- A fight in a library where every sound costs a point, and the squeaky shoe decides it
+- [loop] Archer shoots an arrow off the right edge; it flies round and comes in from the left at his own back; he ducks, it lands in his quiver, he draws it and shoots
+- [story] Two heroes fight over who pays the bill
+- [silent] Space fight: two stickmen with blasters, no gravity; every shot pushes the shooter backwards until both drift out of the picture, still shooting
+- [story] The villain asks for a five minute tea break
+- [silent] Arrow against gun: one archer, one gunman; each shot meets the other in mid-air, the pile between them grows into a wall, and they have to climb it to go on
+- [story] Network Nari and a thief race to the last samosa; the thief just switches on aeroplane mode
+- [loop] Slow-motion bullet dodge: he bends back under the bullet, it bounces off a pan, a bell and a lamp, and comes back at the same height
+- [story] Uncle Gyaani freezes a whole wedding queue; a small kid asks him "phir kya hua?" until he freezes himself
+- [silent] Spaceship boarding fight; somebody leans on the gravity switch: floor, ceiling, floor
+- [story] Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line
+- [loop] Two stickmen chase each other through a round space station; the one in front is also the one behind
+- [story] Captain Jugaad repairs the villain's robot by mistake, one second before it hits him
+- [silent] Archer against a hundred arrows: he steps aside once, and they draw his own outline on the wall
+- [story] Two stickmen fight over the window seat; the bus was never going to move
+- [silent] Quick-draw duel: long stares, tiny gestures, then both guns pop out a flag, and the flags start fighting
+- [story] Network Nari hides from Uncle Gyaani, but he has the wifi password
+- [loop] A punch sends him round a tiny planet; he arrives behind the puncher and punches him
+- [story] The world's laziest villain sends a stand-in, who also sends a stand-in
+- [story] Shadow boxing: a hero's own shadow starts dodging, then asks for overtime
+- [story] Lights go out in the middle of a fight; when they come back everyone is holding the wrong thing
+- [story] A fight in a library where every sound costs a point, and the squeaky shoe decides it
 ## Done
 - Somwaar Singh beats ten villains, then the calendar turns to Monday (001)
 - Captain Jugaad fights with an umbrella, a pressure cooker lid and a chappal (002)
