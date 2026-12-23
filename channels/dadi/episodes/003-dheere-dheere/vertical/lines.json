@@ -1,0 +1,17 @@
+[
+{"id": "a1", "who": "mithi", "say": "दादी! सुबह आम बोया था। शाम हो गई, आम कहाँ है?", "gap": 0.25, "style": "tiny high sweet childlike voice, impatient, a little cross, completely serious"},
+{"id": "a2", "who": "dadi", "say": "<laugh> अरे! एक ही दिन में?", "gap": 0.2, "style": "very old frail voice, surprised, laughing softly"},
+{"id": "a3", "who": "mithi", "say": "दस बार पानी दिया! अब सौ बार दूँगी!", "gap": 0.35, "style": "tiny high childlike voice, stubborn and determined"},
+{"id": "b1", "who": "dadi", "say": "सौ बार? कबीर ने भी सौ घड़ों की बात कही थी।", "gap": 0.35, "style": "very old frail voice, amused, eyebrows up, making her curious"},
+{"id": "c1", "who": "dadi", "say": "धीरे धीरे रे मना, धीरे सब कुछ होय।", "gap": 0.3, "style": "very old frail voice, reciting a couplet slowly with rhythm, tender"},
+{"id": "c2", "who": "dadi", "say": "माली सींचे सौ घड़ा...", "gap": 0.12, "style": "very old frail voice, reciting a couplet slowly with rhythm, tender"},
+{"id": "c3", "who": "mithi", "say": "देखा! सौ! मैंने भी यही कहा था!", "gap": 0.25, "style": "tiny high childlike voice, bursting in, triumphant"},
+{"id": "c4", "who": "dadi", "say": "पूरा तो सुन। ऋतु आए फल होय।", "gap": 0.4, "style": "very old frail voice, chuckling, then reciting slowly with rhythm"},
+{"id": "d1", "who": "dadi", "say": "सौ घड़े डाल दो, फिर भी फल अपने मौसम में ही आएगा।", "gap": 0.3},
+{"id": "d2", "who": "mithi", "say": "तो पानी देना बेकार है?", "gap": 0.25, "style": "tiny high childlike voice, puzzled, a little disappointed"},
+{"id": "d3", "who": "dadi", "say": "ना ना। पानी देते रहना, बस जल्दी मत मचाना। मिट्टी के नीचे, बीज चुपचाप काम करता है।", "gap": 0.4, "style": "very old frail voice, hushed as if telling a secret, warm"},
+{"id": "e1", "who": "dadi", "say": "तू भी चलना ऐसे ही सीखी थी। रोज़ गिरी, रोज़ उठी। फिर एक दिन, दौड़ पड़ी!", "gap": 0.35, "style": "very old frail voice, tender memory, then delighted"},
+{"id": "e2", "who": "mithi", "say": "तो मेरा आम कब आएगा?", "gap": 0.25},
+{"id": "e3", "who": "dadi", "say": "कुछ बरस लगेंगे। ये पेड़ देख। इसे मैंने बोया था, जब मैं तेरे जितनी थी।", "gap": 0.5, "style": "very old frail voice, slow, quiet, deeply moved"},
+{"id": "f1", "who": "mithi", "say": "आराम से आना, आम। मैं यहीं हूँ।", "gap": 3.4, "style": "tiny childlike voice, whispering lovingly to a seed"}
+]

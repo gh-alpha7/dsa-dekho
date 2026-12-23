@@ -1,0 +1,22 @@
+{
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Round 2: Mithi interrupts the couplet, structure no longer like 001; optional: funny first bump in e1, caption question a bit flat",
+  "files": "092ce6c227bef9ab"
+ },
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Round 2: couplet word for word, DIN 1 to DIN 20 marked, jad gal sakti hai; video must show exactly 100 pots and no root before late days",
+  "files": "092ce6c227bef9ab"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Round 2: cover, opening, laugh and rangoli fixed, -15.5 LUFS accepted, no gaps, idea clear without sound",
+  "files": "f3ed55fc0bbb9bce"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Round 2: couplet clean, sleeve, sun and moon, DIN counter fixed; only tiny pop-in notes",
+  "files": "f3ed55fc0bbb9bce"
+ }
+}

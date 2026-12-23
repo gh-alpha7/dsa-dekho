@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [doha] Kabir: "Dheere dheere re mana", Mithi waters a seed ten times a day
 - [katha] Mahabharat: Arjun sees only the bird's eye
 - [kahani] Panchatantra: the monkey and the crocodile
 - [doha] Rahim: "Bade badai na karein"
@@ -17,3 +16,4 @@
 ## Done
 - 001 [doha] Rahim: "Rahiman dhaga prem ka", after Mithi has a quarrel with her friend; Dadi is mending a kite string
 - 002 [katha] Ramayan: Shabari's berries (folk version), a lamp-lit shadow play; Mithi gives Dadi her own bitten ber
+- 003 [doha] Kabir: "Dheere dheere re mana", Mithi sowed a mango in the morning and wants the fruit by evening; rangoli couplet with 100 pots, the seed under the soil, the tree Dadi planted as a child
