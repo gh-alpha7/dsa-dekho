@@ -33,9 +33,9 @@ export function* drop(r:Reference<any>,d=.18){yield* all(r().scale(.6,d,easeInCu
 
 // Captions: [cue id, where in that line it starts (0-1), text]. *word* is yellow.
 export type Cap=[string,number,string];
-export function captions(view:Node,CAP:Cap[],cue:any,END:number,y=545){
+export function captions(view:Node,CAP:Cap[],cue:any,END:number,y=545,font='Anton'){
   const box=createRef<Rect>(),txt=createRef<Txt>();
-  view.add(<Rect ref={box} y={y} fill={COL.ink} layout padding={[10,34,18,34]} opacity={0}><Txt ref={txt} fontFamily={'Anton'} fontSize={84} lineHeight={102} fill={COL.cream}/></Rect>);
+  view.add(<Rect ref={box} y={y} fill={COL.ink} layout padding={[10,34,18,34]} opacity={0}><Txt ref={txt} fontFamily={font} fontWeight={font==='Baloo'?800:400} fontSize={84} lineHeight={102} fill={COL.cream}/></Rect>);
   return function*(){
     let now=0;const at0=(c:Cap)=>cue[c[0]][0]+(cue[c[0]][1]-cue[c[0]][0])*c[1];
     for(let i=0;i<CAP.length;i++){const [id,,s]=CAP[i];const b=cue[id][1];const st=at0(CAP[i]);
@@ -43,7 +43,7 @@ export function captions(view:Node,CAP:Cap[],cue:any,END:number,y=545){
       if(st>now){yield* waitFor(st-now);now=st;}
       txt().removeChildren();
       txt().add(s.split('*').map((p,j)=><Txt text={p} fill={j%2?COL.yellow:COL.cream}/>));
-      const fs=Math.min(84,Math.floor(2080/s.replace(/\*/g,'').length));txt().fontSize(fs);txt().lineHeight(fs*1.22);
+      const fs=Math.min(84,Math.floor((font==='Baloo'?1750:2080)/s.replace(/[*\u093c\u0941-\u0948\u094d\u0901\u0902]/g,'').length));txt().fontSize(fs);txt().lineHeight(fs*1.22);
       box().opacity(1);box().scale(.82);yield* box().scale(1,.12,easeOutBack);now+=.12;
       if(en>now){yield* waitFor(en-now);now=en;}
       if(ns-en>.02)box().opacity(0);
