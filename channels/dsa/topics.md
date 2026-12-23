@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- DFS: getting out of a maze
 - Heap: hospital emergency, top K
 - Trie: how autocomplete works
 - Dijkstra: how a map picks a route
@@ -16,3 +15,4 @@
 - 007 Recursion
 - 008 Memoization
 - 009 BFS
+- 010 DFS

@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: loop closes after 10 steps, DFS out in 26 with one dead end and one own-wool meeting, max 2 uses in 3000 mazes, quiz C; note: cues.py should also check walking in from the exit",
+  "files": "efa08afc283c4968"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: tip fails in front of you, one clean action per line, honest title; advice: claim as text in frame one with lap counter, all rooms readable from g1's first word",
+  "files": "efa08afc283c4968"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: headlines inside y -760, replay cut and confetti fixed, captions and counts match; minor: wool bow covers part of the face at 15.7-16.9 s",
+  "files": "ad5a91792464b251"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, sound-off, replay cut and ending fine, -14.5 LUFS; minor: wool bow looks tied to the hero for a second",
+  "files": "ad5a91792464b251"
+ }
+}

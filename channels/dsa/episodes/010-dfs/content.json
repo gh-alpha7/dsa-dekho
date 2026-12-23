@@ -1,0 +1,32 @@
+{
+ "title": "Hamesha Right Mudo? Is Maze Se Kabhi Nahi Nikloge | DFS",
+ "topic": "DFS",
+ "answer": "C",
+ "caption": "\"Maze mein kho jao toh hamesha right mudo.\" Is maze mein karoge, toh dadaji ban jaoge par nikloge nahi. 👴\n\nRight wala rule tab kaam karta hai jab tum bahar se andar aaye ho. Beech mein kho gaye aur raasta gol nikla, toh ghoomte raho.\n\nPakka tareeka: oon ka gola. Nayi gali mile toh andar. Aage band ya apna hi oon dikhe, toh bas pichhle mod tak wapas. Yahi hai DFS, aur oon hi uska stack hai.\n\n7 kamre, A se shuru. DFS se chalo, har baar pehle baayan. 5va naya kamra kaunsa khulega? Letter comment karo 👇\n\nUs dost ko bhejo jo raasta pata hone ki acting karta hai.\n\n#dsa #dfs #graph #codinginterview #leetcode",
+ "facts": [
+  {
+   "claim": "In this maze, starting where the video starts, 'always turn right' never gets out: you walk the same ring for ever.",
+   "checked": "python3 vertical/cues.py: right if open, else straight, else left, else turn round. After 10 steps the walker is on the start square facing the same way, so it repeats for ever; not out after 100,000 steps. The maze (7 x 6, seed 345191) was picked because it shows this; the script says 'yahan se'. The walker faces left at the start; facing up or right he would get out."
+  },
+  {
+   "claim": "The right-hand rule works when you walked in from the outside (caption).",
+   "checked": "Following one wall is guaranteed when the walls are joined to the outer wall, otherwise you can come back to where you were (EPFL, graphsearch.epfl.ch). vertical/cues.py: walking in through the exit opening, the rule gets out of this maze too."
+  },
+  {
+   "claim": "With the wool: new corridor, go in; closed or own wool ahead, wind back to the last turn that still has a new corridor. In this maze: one dead end, one meeting with the own wool, then out.",
+   "checked": "Depth-first search in vertical/cues.py: 26 steps, turns back at a dead end and at the ring, then reaches the exit. The wool on the floor is exactly the stack."
+  },
+  {
+   "claim": "No corridor is walked more than twice, and if there is a way out it is found.",
+   "checked": "DFS goes into a corridor once and comes back through it at most once, and it reaches everything connected to the start. Checked on 3,000 random mazes: at most 2 uses, out every time. Tremaux's old maze method is the same idea and is guaranteed to work (Florida State University, people.sc.fsu.edu)."
+  },
+  {
+   "claim": "DFS: go deep, when stuck go one turn back.",
+   "checked": "York University slides on DFS: the rope is the recursion stack, go on until stuck, then back (eecs.yorku.ca)."
+  },
+  {
+   "claim": "Quiz: rooms A (doors to B left, C right), B (D left, E right), C (F left, G right), DFS, left door first: the 5th new room is C.",
+   "checked": "python3 vertical/cues.py: A, B, D, E, C, F, G. BFS would open E fifth. The picture shows the seven rooms and the doors, left as the viewer sees it, A counted as the first."
+  }
+ ]
+}
