@@ -30,3 +30,23 @@ def post(cfg,content,meta,url):
         time.sleep(WAIT)
     else:sys.exit('Instagram took too long to process the video')
     return call(f'{V}/{uid}/media_publish',{'creation_id':c})['id']
+def find(handle):
+    """Account id behind the token. Tries every place Meta may keep it; prints no token."""
+    tried=[]
+    def get(path,**q):
+        q['access_token']=TOK
+        try:return json.load(urllib.request.urlopen(f'{API}/{V}/{path}?{urllib.parse.urlencode(q)}',timeout=60))
+        except urllib.error.HTTPError as e:
+            try:m=json.load(e)['error'].get('message','')
+            except Exception:m=''
+            tried.append(f'{path}: {e.code} {m}'.replace(TOK or '\0','***'));return {}
+    seen={}
+    def add(x):
+        if x.get('username'):seen[x['username']]=str(x.get('user_id') or x['id'])
+    add(get('me',fields='user_id,username'));add(get('me',fields='id,username'))
+    d=get('debug_token',input_token=TOK).get('data',{})
+    for g in d.get('granular_scopes',[]):
+        for t in g.get('target_ids',[]):
+            if handle not in seen:add(get(t,fields='id,username'))
+    for p in get('me/accounts',fields='instagram_business_account{id,username}').get('data',[]):add(p.get('instagram_business_account') or {})
+    return seen.get(handle),sorted(seen),d.get('expires_at'),tried

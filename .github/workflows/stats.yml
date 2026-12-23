@@ -1,19 +1,14 @@
-name: Stats
-on: {workflow_dispatch: {}}   # reads insights, changes nothing
+name: Probe ids
+on: {workflow_dispatch: {}}
 permissions: {contents: read}
 jobs:
-  stats:
+  p:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      matrix:
-        include:
-          - {ch: dsa, secret: IG_TOKEN}
-          - {ch: physics, secret: IG_TOKEN_PHYSICS}
-          - {ch: stickman, secret: IG_TOKEN_STICKMAN}
-          - {ch: dadi, secret: IG_TOKEN_DADI}
-    name: ${{ matrix.ch }}
+      matrix: {include: [{ch: dsa, secret: IG_TOKEN},{ch: dadi, secret: IG_TOKEN_DADI}]}
     steps:
       - uses: actions/checkout@v4
       - env: {IG_TOKEN: '${{ secrets[matrix.secret] }}'}
-        run: set +e; python3 stats.py ${{ matrix.ch }} > r.txt 2>&1; echo "::notice::$(tr '\n' ' ' < r.txt)"
+        run: |
+          python3 -c "import json;from platforms import instagram as i;print(i.find(json.load(open('channels/${{ matrix.ch }}/config.json'))['handle']))" > r.txt 2>&1; echo "::notice::$(tr '\n' ' ' < r.txt)"
