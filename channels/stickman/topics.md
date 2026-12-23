@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [loop] Slow-motion bullet dodge: he bends back under the bullet, it bounces off a pan, a bell and a lamp, and comes back at the same height
 - [silent] Ek Dandi against five fighters: they swing, he turns sideways and is gone; they hit each other
 - [story] Uncle Gyaani freezes a whole wedding queue; a small kid asks him "phir kya hua?" until he freezes himself
 - [loop] A giant looks down at a tiny stickman through a lens; pull back, and a bigger giant is looking at him through a lens; pull back to the first picture
@@ -32,3 +31,4 @@
 - [silent] Arrow against pop-gun: every arrow spears a cork, the pairs grow into a wall, both climb it, fight over the one loose piece, it falls and mixes up their weapons; the last cork meets the thrown bow (009)
 - [story] Network Nari borrows the thief's hotspot for the race to the last samosa; he presses aeroplane mode and she turns into an aeroplane, lands on the samosa and flies off with it; "samosa kisne udaaya?" (010; reviewer: no more 'signal gone' Nari for a while)
 - [silent] Liliput Gang ties a sleeping giant down with 14 threads; the leader plants a feather as victory flag on his nose; the sneeze winds all twelve into a ball of thread, and a cat has seen it (011)
+- [loop] A toy sucker dart flies a hair above a man who bends for a coin and never notices it; pan, bell and lamp send it back, and the bell is what drops the coin again; BAAL BAAL BACHA (012; reviewer: the next [loop] must not be a returning projectile)

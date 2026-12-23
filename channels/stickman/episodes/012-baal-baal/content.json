@@ -1,0 +1,38 @@
+{
+ "title": "Isko Pata Hi Nahi Ye Abhi Bacha Hai! | Baal Baal Bacha",
+ "topic": "Loop: a toy sucker dart flies at a man in slow motion, he bends down for a coin and never notices it; pan, bell and lamp send it back; the bell it hits is what drops the coin again",
+ "answer": "Ghanti",
+ "caption": "Isko pata hi nahi ke iske sar ke upar se kya guzra! 😂🪙\n\nAur ye video khatam nahi hoti. Goli har baar wapas aati hai, aur ye har baar bach jaata hai. Dhyan se dekho kaise.\n\nSikka kiski takkar se gira: tawa, ghanti ya lamp? 👇\n\nUs dost ko bhejo jo har baar kismat se bach jaata hai.\n\n#stickman #animation #loop #comedy #kismat",
+ "beats": [
+  "Silent, 10 s, perfect loop, music at 120 beats a minute; every hit lands on a beat or a half-beat. One small room, teal wall, cream floor line. From left to right: a brass lamp on a chain, the man, a small table with a tower of gold coins and a big brass bell high above it, a frying pan on a hook. Only words on screen, a Hindi saying for a very narrow escape: BAAL BAAL BACHA (saved by a hair)",
+  "The flying thing is a toy sucker dart, as children shoot from toy guns: a wide coral rubber suction cup in front, a thin striped blue and cream stick, two soft yellow fins at the back. Two wobbly paper eyes are glued on the stick, with one big eyebrow. It has moods: sure of itself, shocked, dizzy, rattled, boiling. No shooter and no gun is seen",
+  "0.0 Cover, close, extreme slow motion: the man, one single curly hair on his head, is bent right down, fingers around a gold coin on the floor, smiling. A finger's width above his head hangs the dart. The curly hair is pressed flat under it. Four coins wait on the tower. Words above: BAAL BAAL BACHA",
+  "0.0-1.9 It slides over him, slowly. Its sure look turns to disbelief, its eyes roll down at him while it passes. The hair springs up again, boing. He has noticed nothing and is happy about his coin",
+  "1.9-2.5 Time snaps back to normal speed, the camera races with the dart to the right",
+  "2.5 THWOP! The suction cup sticks to the frying pan. The stick shivers, the eyes spin. It pulls, the cup stretches like chewing gum, and at 3.5 POP, it comes off and shoots upwards",
+  "2.0-4.0 Meanwhile he skips to the table and lays the coin on top of the tower, very carefully: five coins now. 3.5-4.5 the dart tumbles dizzily above him in the same picture. He dusts his hands, proud",
+  "4.5-5.5 DING DING DING DING: the dart has flown into the bell above the table and rattles about in it. Bell and coin tower are in one picture: on the first DING rings of sound come down from the bell and the tower shakes; at 4.75 the top coin hops high, hangs in the air for a moment with its own clear ting",
+  "5.25 The coin lands on its edge and rolls away to the left, along the floor. The man runs after it, arms out. 5.5 the dart falls out of the bell and shoots off to the left, above him",
+  "6.25-7.25 It dives into the lamp, the light flares up. It comes out with a glowing cup, steam from both sides, furious: this time!",
+  "7.25-7.6 It turns round and aims at the man, who stands with his back straight, exactly at the height of his face. The coin wobbles on the floor in front of him and falls flat",
+  "7.6-10.0 Slow motion. The dart comes nearer, the glow fades, its eyes narrow with joy. Closer. In the last moment the man bends down for the coin. The cup arrives where his face was. That is the first picture again: same pose, same speed, same words. The ending causes the beginning: the dart itself rang the bell that dropped the coin that makes him bend"
+ ],
+ "facts": [
+  {
+   "claim": "The coin falls because of the bell (answer to the caption question)",
+   "check": "Times as planned for vertical/cues.py: pan 2.5 s, bell 4.5 to 5.5 s, the coin leaves the tower at 4.75 s, while the dart is in the bell; lamp only at 6.25 s"
+  },
+  {
+   "claim": "Number of coins closes over the loop",
+   "check": "4 on the tower and 1 in his hand at 0.0; 5 on the tower from 4.0 to 4.75; then 4 on the tower and 1 on the floor until the end"
+  },
+  {
+   "claim": "Original characters and no known signature move",
+   "check": "Unnamed stickman with one curly hair; he bends forward for a coin, he does not lean back under a bullet. The flying thing is an ordinary toy sucker dart (flat rubber cup, thin striped stick, fins) with two glued paper eyes: no bullet shape, no goggles, no arms, no mouth"
+  },
+  {
+   "claim": "Different from loop 005 (arrow round a planet)",
+   "check": "There the archer shoots his own lunch round a planet and catches it on purpose. Here everything happens in one room, the man is unaware, the dart is the one who fails, and it causes its own failure"
+  }
+ ]
+}

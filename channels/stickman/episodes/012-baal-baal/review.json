@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "One right answer (ghanti), coin count closes, toy sucker dart no longer resembles any known character",
+  "files": "0b08cbe48d5647e1"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Danger a hair above a smiling man who has no idea, in frame one; bell, coin, bend, miss closes the loop; keep the eyes big",
+  "files": "0b08cbe48d5647e1"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Chain reaches the ceiling, dart hidden by the bell itself, clear gap between cup and head; text and coin count right",
+  "files": "5b13eb7df9e11676"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, loop cut without a jump, bell and coin in one picture, -14.6 LUFS, nothing still",
+  "files": "5b13eb7df9e11676"
+ }
+}
