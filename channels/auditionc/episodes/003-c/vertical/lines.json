@@ -1,0 +1,44 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "दादी, चाँद हमारे साथ साथ क्यों चल रहा है?",
+  "gap": 0.3,
+  "style": "A cheerful, curious Indian girl of about five, native Hindi speaker. High, light, sweet, slightly breathless voice, small childlike pronunciation, quick and natural, never cartoonish, whispering in wonder"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "<laugh> अरे, उसे भी तो घर जाना है!",
+  "gap": 0.3,
+  "style": "A 70-year-old Indian grandmother from Uttar Pradesh, native Hindi speaker. Soft, slightly husky, a little shaky with age, warm, smiling as she speaks. Talks at a natural everyday pace, like chatting at home, not reading aloud, amused, teasing"
+ },
+ {
+  "id": "a3",
+  "who": "mithi",
+  "say": "सच्ची? उसका घर कहाँ है?",
+  "gap": 0.3,
+  "style": "A cheerful, curious Indian girl of about five, native Hindi speaker. High, light, sweet, slightly breathless voice, small childlike pronunciation, quick and natural, never cartoonish, eyes wide, excited"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "जहाँ उसकी दादी रहती है। रोज़ रात को कहानी सुनने जाता है।",
+  "gap": 0.3,
+  "style": "A 70-year-old Indian grandmother from Uttar Pradesh, native Hindi speaker. Soft, slightly husky, a little shaky with age, warm, smiling as she speaks. Talks at a natural everyday pace, like chatting at home, not reading aloud, playful, as if sharing a secret"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "तो आज हम सुना दें? उसकी दादी थक गई होगी ना!",
+  "gap": 0.3,
+  "style": "A cheerful, curious Indian girl of about five, native Hindi speaker. High, light, sweet, slightly breathless voice, small childlike pronunciation, quick and natural, never cartoonish, eager, then caring"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "हाय मेरी बच्ची... आ, इधर बैठ। दोनों को सुनाती हूँ।",
+  "gap": 0.3,
+  "style": "A 70-year-old Indian grandmother from Uttar Pradesh, native Hindi speaker. Soft, slightly husky, a little shaky with age, warm, smiling as she speaks. Talks at a natural everyday pace, like chatting at home, not reading aloud, touched, voice softening with love"
+ }
+]

@@ -1,0 +1,13 @@
+{
+ "cast": {
+  "dadi": {
+   "voice": "Sulafat",
+   "style": "A 70-year-old Indian grandmother from Uttar Pradesh, native Hindi speaker. Soft, slightly husky, a little shaky with age, warm, smiling as she speaks. Talks at a natural everyday pace, like chatting at home, not reading aloud"
+  },
+  "mithi": {
+   "voice": "Zephyr",
+   "style": "A cheerful, curious Indian girl of about five, native Hindi speaker. High, light, sweet, slightly breathless voice, small childlike pronunciation, quick and natural, never cartoonish"
+  }
+ },
+ "voice_engine": "gemini"
+}
