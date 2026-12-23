@@ -1,0 +1,54 @@
+{
+ "title": "The Shortest Track Comes Last",
+ "topic": "Four wires between the same two points: the straight one loses, the cycloid wins. Then five beads start at different heights on the winning curve and reach the bottom together",
+ "answer": "Green",
+ "caption": "The straight track is the shortest. It still comes last. 🤯\n\nA steep start gives speed early, and that speed is worth the longer way. But too steep means too much extra way. The green curve is the perfect mix: with no friction, no other shape is faster. It is called a cycloid.\n\nIts second secret: let go high or low, a bead always needs the same time to the bottom.\n\nA computer simulation: beads on smooth wires, gravity only, no friction, no air. The beads slide through each other.\n\nSame 4 tracks, but on the Moon, where gravity is 6 times weaker. Which colour wins there? Comment it 👇\n\n#physics #cycloid #simulation #satisfying #oddlysatisfying",
+ "beats": [
+  "look: dark night background, four glowing wires fan out from one post at the top left to one finish bell at the bottom right: yellow straight, coral a gentle curve, green a deeper curve, blue almost straight down and then flat. Small lamps sit on every wire and light up when the bead passes",
+  "0-0.55 s: THE SHORTEST TRACK / COMES LAST. A tag SHORTEST hangs on the yellow wire. Four beads tremble behind a gate, the gate snaps open",
+  "0.55-3.5 s: the race in real time. After 1.2 s of racing, the text changes to SO WHO WINS? Blue drops the deepest first, but green is ahead on the way across and rings the bell first, then coral, then blue, yellow last. Each gets its place number at the bell",
+  "3.5-4.7 s: YELLOW: SHORTEST, AND LAST. The yellow bead slides in alone, a sad low note",
+  "4.7-9.0 s: rewind, the same race in slow motion, every bead now pulls a tail as long as its speed. YELLOW: SLOW START, then BLUE: FAST, BUT TOO FAR TO GO, then GREEN: THE PERFECT MIX",
+  "9.0-11.5 s: three wires fall away. The green curve swings up into a full valley. Five beads drop onto it at five different heights: NOW THE WEIRD PART. A dotted line shows that the pink one has a 5X SHORTER TRIP than the yellow one",
+  "11.5-15.3 s: WHO HITS THE BOTTOM FIRST? They are let go together, slow motion before the bottom, all five melt into one flash and one chord: ALL AT ONCE! The picture freezes for a moment",
+  "15.3-16.2 s: the valley moves up, a plain round bowl is drawn below it, same width, same depth, same five starts: DOES A ROUND BOWL DO IT TOO?",
+  "16.2-21.8 s: both are let go together, slow motion as they reach the bottom. Above: one flash, one chord, TOGETHER. Below: no single flash, the beads come through one after the other, notes tumble. Second time in real time: above one flash again, TOGETHER 2X; below the beads are three times further apart: ROUND BOWL: NOPE",
+  "21.8-25.8 s: the first four tracks again, now on a grey Moon with Earth in the sky. NOW ON THE MOON / WHICH COLOUR WINS? The gate opens and the beads float off slowly; the picture never shows who wins",
+  "25.8-26.4 s: everything runs backwards to the post, the sky turns dark blue again and leads into the first frame"
+ ],
+ "sound": "No voice. Every lamp a bead passes plays a soft kalimba note, higher the further down it is, thinned so it never gets busy. A bell at the finish. The five beads on the winning curve hit the bottom as one chord; the ones in the round bowl play the same five notes scattered.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: beads slide on stiff wires, gravity 9.81 m/s2, no friction, no air, let go at rest. The race drops 12 m over a distance of 18.8 m. No random numbers.",
+   "checked": "vertical/cues.py is the simulation; the scene only draws its saved places. Same times with half and double the time step."
+  },
+  {
+   "claim": "Order at the finish: green, coral, blue, yellow. The yellow straight wire is the shortest and comes last.",
+   "checked": "python3 vertical/cues.py: green 2.457, coral 2.562, blue 2.689, yellow 2.913 s (exact for the straight wire: 2.913). Lengths: yellow 22.35, coral 23.12, green 24.00, blue 29.22 m."
+  },
+  {
+   "claim": "The green curve is a cycloid, and without friction no other shape between these two points is faster.",
+   "checked": "The brachistochrone problem, Johann Bernoulli 1696; Wolfram MathWorld mathworld.wolfram.com/BrachistochroneProblem.html. Simulation 2.457 s, exact formula pi*sqrt(6/9.81) = 2.457 s."
+  },
+  {
+   "claim": "Yellow has a slow start; blue is the fastest early on but has the longest way.",
+   "checked": "After 1.2 s: yellow 6.3, coral 9.0, green 10.7, blue 11.8 m/s. Blue has 29.22 m to go, green 24.00 m."
+  },
+  {
+   "claim": "Five beads let go at 100, 80, 55, 35 and 20 percent of the way from the bottom to the rim of the cycloid valley all reach the bottom at the same moment, again and again. The lowest has 5 times less way than the highest.",
+   "checked": "The tautochrone property (Huygens 1659), mathworld.wolfram.com/TautochroneProblem.html. Simulation: all five pass the bottom at 1.419, 4.256 and 7.093 s; exact pi*sqrt(2/9.81) = 1.419 s. The valley is a smaller cycloid (4 m deep, 12.6 m wide), same shape as the green track."
+  },
+  {
+   "claim": "In a round bowl of the same width and depth the same five starts do not arrive together, and the spread grows.",
+   "checked": "python3 vertical/cues.py: first pass 1.325 to 1.435 s (spread 0.11 s, shown in slow motion), second 3.975 to 4.306 s (spread 0.33 s)."
+  },
+  {
+   "claim": "Closing question: green also wins on the Moon.",
+   "checked": "With gravity 1.62 m/s2 the same simulation gives green 6.05, coral 6.31, blue 6.62, yellow 7.17 s. Weaker gravity makes every time longer by the same factor, sqrt(9.81/1.62) = 2.46, so the order cannot change."
+  },
+  {
+   "claim": "Simplified: real beads rub and slow down, real beads would bump into each other. The second look at the race, the moment before ALL AT ONCE and the first arrival in the two bowls are in slow motion, everything else runs in real time. The valley and the bowl are smaller than the race track.",
+   "checked": "Design choices, visible in cues.py."
+  }
+ ]
+}

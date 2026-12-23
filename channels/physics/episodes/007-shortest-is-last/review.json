@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: all times, lengths, speeds, both bowls and the Moon order confirmed with own formulas; MathWorld pages not opened, MacTutor, Wikipedia, NASA used",
+  "files": "82ec36b04928c4c9"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: strong paradox, five parts each open something new; build advice: short freeze, one text at a time in the bowl part, same slow motion for both bowls",
+  "files": "82ec36b04928c4c9"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: frozen finish effect gone, handover, headline pop-in, speed numbers and end fixed; minor: second line touches the first for a few frames while popping in",
+  "files": "4e85a474b78694fd"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: replay seam clean, no blocking problems, -15.4 LUFS; minor: Moon scene slowest part, round bowl's first pass hard to read",
+  "files": "4e85a474b78694fd"
+ }
+}
