@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- BFS: how a rumour spreads, shortest path
 - DFS: getting out of a maze
 - Heap: hospital emergency, top K
 - Trie: how autocomplete works
@@ -16,3 +15,4 @@
 - 006 Queue vs Stack
 - 007 Recursion
 - 008 Memoization
+- 009 BFS

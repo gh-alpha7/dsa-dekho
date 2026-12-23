@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round after wording edits: 60,109 routes, days 3/6/6/5/5, unique chain and quiz = 4 re-run with own code; nothing to correct",
+  "files": "6a6d963e52d1b814"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: strong line 1, honest question, new whodunit metaphor, sendable; optional: keep the three suspects marked while counting, add no words",
+  "files": "6a6d963e52d1b814"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round after rebuild: TUM dim under captions, cut label and hidden cross gone; captions, numbers and spelling match; one skip cross still touches a label, readable",
+  "files": "eef0f69e320abadf"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round on the rebuilt file: cover works, new visual on every line, rule now shown not only written, -14.7 LUFS, no unplanned gaps; first 2 s layout is steady",
+  "files": "eef0f69e320abadf"
+ }
+}

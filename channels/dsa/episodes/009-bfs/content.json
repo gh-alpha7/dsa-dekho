@@ -1,0 +1,32 @@
+{
+ "title": "Raaz Papa Tak Kisne Pahunchaya? 60,000 Raaste, 1 Sawaal | BFS",
+ "topic": "BFS",
+ "answer": "4",
+ "caption": "Math mein 12 number. Raaz sirf 3 logon ko bataya. 5ve din Papa ko pata chal gaya. Un tak kisne pahunchaya? 🤫\n\nMaan lo jise aaj pata chala, wo kal sab doston ko batata hai. Phir bas ek sawaal: \"Sabse pehle kisne bataya?\" Peeche chalte jao, sabse chhota raasta khul jaata hai. Yahi hai BFS: pehle paas wale, phir door wale, har insaan bas ek baar.\n\n5x5 ghar, raaz beech wale ghar mein. Har din sirf aage, peeche, daayen, baayen wale ghar tak. Poore mohalle tak kitne din mein? Number comment karo 👇\n\nUs dost ko bhejo jise raaz batana mana hai.\n\n#dsa #bfs #graph #codinginterview #leetcode",
+ "facts": [
+  {
+   "claim": "In the drawn network (30 people, 52 friendships) there are 60 thousand different routes from you to Papa (60,109, nobody twice on a route).",
+   "checked": "vertical/cues.py counts every simple path by depth-first search: 60,109. The picture is drawn from the same list of friendships."
+  },
+  {
+   "claim": "You told three people. If everyone tells all their friends one day later, 3 people know on day 1, 6 more on day 2, 6 more on day 3, 5 more on day 4, and on day 5 five more, Papa among them.",
+   "checked": "BFS in vertical/cues.py: new people per day 3, 6, 6, 5, 5, 4 (the last 4 on day 6, after Papa)."
+  },
+  {
+   "claim": "Asking 'who told you first?' backwards gives Papa, Sharma ji, chai wala, coaching sir, best friend, you.",
+   "checked": "Parent pointers of the BFS; asserted that there is exactly one shortest route to Papa, so nobody on it was told by two people on the same day."
+  },
+  {
+   "claim": "This is the shortest route: with a shorter one Papa would have known earlier.",
+   "checked": "BFS reaches everyone in order of distance; distance to Papa is 5. Holds when every friendship passes the secret on in the same time (one day), which line b1 states as the assumption."
+  },
+  {
+   "claim": "BFS takes near ones first, then far ones, and puts every person in the queue once.",
+   "checked": "University of Illinois CS 374 notes (https://courses.grainger.illinois.edu/cs374al1/fa2023/notes/08-sssp.pdf) and CS 225 (https://courses.grainger.illinois.edu/cs225/sp2026/resources/bfs-dfs/); the run queues exactly 30 people."
+  },
+  {
+   "claim": "Quiz: 5 x 5 houses, start in the middle, each day only to the houses in front, behind, left and right: all 25 know on day 4.",
+   "checked": "BFS on the 5x5 grid from the centre: largest distance 4 (the corners: 2 + 2)."
+  }
+ ]
+}
