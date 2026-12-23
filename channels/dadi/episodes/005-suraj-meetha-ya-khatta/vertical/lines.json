@@ -1,9 +1,9 @@
 [
-{"id": "a1", "who": "mithi", "say": "सूरज मीठा होता है, या खट्टा?", "gap": 0.2, "style": "tiny high sweet childlike voice, very curious, completely serious"},
+{"id": "a1", "who": "mithi", "say": "सूरज मीठा होता है, या खट्टा?", "gap": 0.2, "style": "tiny high sweet childlike voice, very curious, completely serious, quick natural pace"},
 {"id": "a2", "who": "dadi", "say": "<laugh> अरे मीठी! एक बच्चे ने तो उसे खाने के लिए छलांग लगा दी थी!", "gap": 0.25, "style": "old grandmother voice, laughing with surprise, then eager to tell a secret"},
 {"id": "b1", "who": "dadi", "say": "नन्हे हनुमान को ज़ोर की भूख लगी थी। माँ फल लेने गई थीं।", "gap": 0.2, "style": "old grandmother voice, lively storyteller, natural talking pace"},
 {"id": "b2", "who": "dadi", "say": "तभी, लाल-लाल सूरज निकला!", "gap": 0.2, "style": "old grandmother voice, full of wonder"},
-{"id": "b3", "who": "mithi", "say": "उन्हें लगा, फल है!", "gap": 0.2, "style": "tiny high childlike voice, sudden happy discovery"},
+{"id": "b3", "who": "mithi", "say": "उन्होंने सोचा, ये तो फल है!", "gap": 0.2, "style": "tiny high childlike voice, sudden happy discovery"},
 {"id": "b4", "who": "dadi", "say": "हाँ! और वो उड़ चले, सीधे आसमान में!", "gap": 0.3, "style": "old grandmother voice, excited, faster"},
 {"id": "c1", "who": "mithi", "say": "पर सूरज तो जला देगा!", "gap": 0.25, "style": "tiny high childlike voice, worried, a little breathless"},
 {"id": "c2", "who": "dadi", "say": "पिता पवनदेव पीछे-पीछे उड़े, ठंडी ठंडी हवा करते हुए।", "gap": 0.3, "style": "old grandmother voice, soft and soothing"},
