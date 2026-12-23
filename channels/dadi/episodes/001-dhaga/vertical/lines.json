@@ -1,0 +1,10 @@
+[
+{"id":"a1","who":"mithi","say":"दादी! मैं रिया से कभी बात नहीं करूँगी!","style":"tiny high childlike voice, sulking, close to tears","gap":0.4},
+{"id":"b1","who":"dadi","say":"अरे... इधर आ, मीठी। पहले ये पतंग का धागा देख।","gap":0.5},
+{"id":"b2","who":"dadi","say":"रहीम जी कहते हैं... रहिमन धागा प्रेम का, मत तोड़ो चटकाय।","style":"very old frail voice, reciting a couplet with slow rhythm, tender","gap":0.4},
+{"id":"b3","who":"dadi","say":"टूटे से फिर ना जुड़े, जुड़े गाँठ परि जाय।","style":"very old frail voice, reciting a couplet with slow rhythm, tender","gap":0.7},
+{"id":"c1","who":"mithi","say":"मतलब... जोड़ने पर भी गाँठ रह जाती है?","gap":0.4},
+{"id":"c2","who":"dadi","say":"हाँ, बेटा। इसलिए प्यार का धागा, झटके से नहीं तोड़ते।","gap":0.5},
+{"id":"d1","who":"mithi","say":"तो मैं रिया को अभी सॉरी बोल आऊँ?","style":"tiny high childlike voice, suddenly bright and excited","gap":0.3},
+{"id":"d2","who":"dadi","say":"<laugh> जा, मेरी बच्ची। गाँठ पड़ने से पहले।","gap":0.8}
+]
