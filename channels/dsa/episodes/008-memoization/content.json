@@ -1,0 +1,33 @@
+{
+ "title": "25 Seedhiyan, 332 Saal Ke Tareeke | Memoization",
+ "topic": "Memoization",
+ "answer": "10",
+ "caption": "25 seedhiyan. Ek kadam mein 1 ya 2. Roz naye tareeke se chadho toh 332 saal lag jaayenge. 🤯\n\nItne tareeke gine kaise? Har seedhi ka jawab ek hi baar nikalo aur chalk se likh do. 1.5 lakh sawaal ban gaye sirf 47. Yahi hai Memoization.\n\nAb 8 seedhiyan, par 3sri tooti hai, us pe pair nahi rakh sakte (upar se kood sakte ho). 8vi tak kitne tareeke? Number comment karo 👇\n\nUs dost ko bhejo jo lift band hote hi ghar baith jaata hai.\n\n#dsa #memoization #dynamicprogramming #codinginterview #leetcode",
+ "facts": [
+  {
+   "claim": "25 stairs, starting on the ground, only going up, 1 or 2 stairs per step: 121,393 different ways. One new way a day takes 332 years.",
+   "checked": "Ran ways(1)=1, ways(2)=2, ways(n)=ways(n-1)+ways(n-2) and also listed every single way by brute force in Python: both 121,393. 121393 / 365.2425 = 332.4 years."
+  },
+  {
+   "claim": "Ways to stair 5 = ways to stair 4 + ways to stair 3, because the last step came from one of those two.",
+   "checked": "Step sizes are only 1 and 2; the two groups cannot overlap because the last step differs. Values 1, 2, 3, 5, 8 confirmed by listing."
+  },
+  {
+   "claim": "Without writing anything down, the same function asks more than 1.5 lakh questions for stair 25 (150,049), and stair 3 is asked twice already for stair 5.",
+   "checked": "Counted the calls of the plain recursion with stairs 1 and 2 answered directly: 150,049. For n=5, stair 3 is asked by stair 5 and by stair 4."
+  },
+  {
+   "claim": "With every answer written down once, it is 47 questions.",
+   "checked": "Counted every call of the memoized function, including the ones that only read a written answer: 47 (first call + 2 for each of stairs 3 to 25). Same way of counting as 150,049."
+  },
+  {
+   "claim": "This is memoization: store the result of a call and read it when the same call comes again.",
+   "checked": "Textbook definition. vertical/cues.py runs the top-down function; the order in which it stores answers (3, 4, 5 ... 25) is the order the chalk writes them. Stairs 1 and 2 are the known base cases."
+  },
+  {
+   "claim": "Closing question: 8 stairs, stair 3 may not be stepped on (it can be jumped over): 10 ways.",
+   "checked": "Recursion with ways(3)=0 gives 1, 2, 0, 2, 2, 4, 6, 10. Listing all 34 ways for 8 stairs and removing those that touch stair 3 also leaves 10."
+  }
+ ],
+ "on_screen": "One staircase from the side. Rule on screen in the hook: 1 kadam = 1 ya 2 seedhi. Naive questions pile up as '?' on the stairs with a counter to 1,50,049; then each stair gets its number in chalk. Quiz screen shows 8 stairs, the 3rd broken, and '3 PE PAIR NAHI, UPAR SE KOOD SAKTE HO'."
+}

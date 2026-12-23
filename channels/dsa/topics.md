@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Memoization: Fibonacci, 1 lakh calls becoming 50
 - Linked List cycle: slow and fast runner
 - Merge Sort: two sorted queues joining into one
 - BFS: how a rumour spreads, shortest path
@@ -16,3 +15,4 @@
 - 005 Stack
 - 006 Queue vs Stack
 - 007 Recursion
+- 008 Memoization

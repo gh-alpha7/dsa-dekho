@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round after small wording edits: 121,393 ways, 332 years, 150,049 and 47 calls and quiz = 10 re-run; nothing to correct, show '1 kadam = 1 ya 2' on the quiz screen",
+  "files": "6a574c523b76e1d2"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: line 1 is a real surprise, new metaphor, sendable, honest; optional: g1 slightly clipped, let the picture explain why stair 2 has 2 ways",
+  "files": "6a574c523b76e1d2"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round after fixes: stair label 6 and the climber behind MEMOIZATION are clean; only small cosmetic notes, numbers, captions and spelling match",
+  "files": "5a5face254877886"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round on the rebuilt file: cover works, new visual on every line, clear without sound, -14.9 LUFS, no gaps; code line only 0.7 s on screen",
+  "files": "5a5face254877886"
+ }
+}
