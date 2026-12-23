@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Re-review: 1.6x line now limited to this row, simulation, heights, 27 and answer 8 re-run and confirmed with sources",
+  "files": "85ac1141418fad9f"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Re-review: open question in 2 s, goal bar and size contrast keep it going, new structure; advice: opening text is tight, 1.6x line is the weakest beat",
+  "files": "85ac1141418fad9f"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Re-review: all four fixes confirmed, numbers and safe area fine; note: EIFFEL TOWER tag shows about 0.4 s before the tower itself is in view",
+  "files": "c7c6409dc8c7adaf"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Re-review: cover, pacing, sound-off clarity and loop work, -15.0 LUFS, no gaps",
+  "files": "c7c6409dc8c7adaf"
+ }
+}

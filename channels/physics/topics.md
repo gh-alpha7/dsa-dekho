@@ -1,10 +1,20 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Dominoes that each knock over a bigger one
 - Every bounce makes the ball bigger: when does it fill the circle?
 - Two balls, one differs by a hair: chaos
 - Newton's cradle with 1, 2, 3 balls, each a note
 - Balls rolling down a straight, curved and cycloid track: which wins?
+- Tennis ball on a basketball, then 3, 4, 5 balls stacked: how high does the top one fly?
+- Two metronomes on one moving board: when do they tick together?
+- Block tower leaning over a table edge: how many blocks until the top one is fully past it?
+- Three planets pull on each other: which one gets thrown out?
+- Ball drop with 12 rows of pegs: 500 balls, where does the pile peak, which slot stays empty?
+- Hanging chain cut loose at the top: which link lands first?
+- Coin rolling into a funnel: how many turns before it drops?
+- Two pucks, one 100 times heavier: count the clicks (they spell pi)
+- Slinky dropped from a tower: when does the bottom start to fall?
+- Cannon on a mountain: which shot never comes down?
 ## Done
 - Ball inside spinning rings with one gap each: does it get out before time ends? (001-ring-escape)
 - Marble race down a long board: five colours, last at half time wins by 0.05 s (002-marble-race)
 - Pendulum wave with an impostor: 14 of 15 line up again, one rod is 3.5 cm too long, find it (003-fake-pendulum)
+- Dominoes that each knock over one 1.5x taller: 27 from 1 cm to taller than the Eiffel Tower, how many more to Everest (004-domino-giants)

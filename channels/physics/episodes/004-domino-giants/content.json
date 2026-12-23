@@ -1,0 +1,58 @@
+{
+ "title": "1 cm Domino vs The Eiffel Tower",
+ "topic": "Dominoes that each knock over one 1.5 times taller, from 1 cm until one is taller than the Eiffel Tower",
+ "answer": "8",
+ "caption": "Guess before it ends: how many dominoes from 1 cm to one taller than the Eiffel Tower? 🗼\n\nEach domino is only 1.5 times taller than the one before it. The smallest gets one tiny push, gravity does the rest. A computer simulation of stiff blocks that never break or slip on the ground. In this row a step of 1.6 already stops; other shapes and spacing can do more or less. The clock speed changes, so you can see both the tiny and the giant ones.\n\nMount Everest is 8,849 m high. How many MORE dominoes until one is taller than that? Comment the number 👇\n\n#physics #dominoes #simulation #satisfying #oddlysatisfying",
+ "on_screen": [
+  "0-1.7 s: 1 CM DOMINO / HOW MANY TO BEAT THE EIFFEL TOWER? (a giant fingertip already touching a tiny domino, much bigger ones looming to the right; the push comes at 0.35 s)",
+  "whole run: the camera zooms out without a cut, from 1 cm to hundreds of metres. At the top a live counter: number of the domino being hit, and its height. Below it a bar that stays the whole run: GOAL: EIFFEL TOWER 330 M. Things for scale stand behind the row, each with its real height: EGG 5.5 CM, MUG 10 CM, CAT 30 CM, CHAIR 90 CM, PERSON 1.7 M, GIRAFFE 5 M, TREE 15 M, 10 FLOORS 33 M, QUTUB MINAR 73 M, EIFFEL TOWER 330 M",
+  "1.9 s: EACH ONE IS 1.5X TALLER",
+  "4.7 s: AT 1.6X THIS ROW WOULD STOP",
+  "7.1 s (domino 8): HOW MANY IN TOTAL? GUESS NOW",
+  "9.5 s (domino 11, 58 cm): 11 HIT. STILL UNDER 1 M",
+  "11.9 s (domino 14, 1.9 m): NOW HUMAN SIZE",
+  "14.3 s (domino 17, 6.6 m): ONLY 2% OF THE EIFFEL TOWER",
+  "16.8 s (domino 20, 22 m): CHANGE YOUR GUESS?",
+  "19.9 s (domino 23, 75 m): STILL UNDER A QUARTER",
+  "22.3 s (domino 25, 168 m): HALF THE EIFFEL TOWER",
+  "25 s (domino 27, 379 m, is hit and tips very slowly): WILL IT FALL?",
+  "28.2 s: it crashes down in front of the tower. 27 DOMINOES! / REAL TIME: 1 MIN 44 S",
+  "30.8 s: the camera zooms out once more, the 379 m domino is now tiny next to a mountain: MOUNT EVEREST 8,849 M / HOW MANY MORE DOMINOES? / COMMENT THE NUMBER",
+  "last 1.1 s: the camera dives back from the mountain to the 1 cm domino while all of them stand up again, into the first frame (loop)"
+ ],
+ "sound": "No voice. One soft marimba note per hit, going down step by step from a tiny high click to a deep boom as the dominoes grow. Near silence while the last one hangs, then one huge soft thud.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: 27 stiff blocks of the same shape (thickness 0.12 x height, free space in front 0.5 x height), gravity 9.81 m/s2, bounce 0.2, friction 0.2 between dominoes. The first one gets a small push, nothing else is pushed. No randomness, so there is no seed.",
+   "checked": "vertical/cues.py is the simulation; the scene only draws its saved angles. All 27 fall with time steps 1/500, 1/1000 and 1/2000 (in units of the fall time of the domino)."
+  },
+  {
+   "claim": "27 dominoes from 1 cm to one taller than the Eiffel Tower.",
+   "checked": "1 cm x 1.5^25 = 253 m (number 26), 1 cm x 1.5^26 = 379 m (number 27). Eiffel Tower: 330 m with antennas (toureiffel.paris)."
+  },
+  {
+   "claim": "At 1.6x this row would stop (this shape, spacing and friction; the caption says that others differ).",
+   "checked": "python3 vertical/cues.py scan: this shape works up to a step of 1.55 and stops at 1.60. Other shapes differ: from about 1.3 to 1.7. An ideal theory gives at most 2 (van Leeuwen, arxiv.org/abs/1301.0615, reported in physicsworld.com/a/how-many-dominoes-will-topple-a-cathedral-tower/)."
+  },
+  {
+   "claim": "A step of 1.5 works with real dominoes.",
+   "checked": "Stephen Morris, University of Toronto, shows 13 real ones, and says a 29th would be as tall as the Empire State Building (Physics World, link above; Smithsonian Magazine names the 5 mm start)."
+  },
+  {
+   "claim": "Real time: 1 min 44 s from the first push until number 27 lies on the ground.",
+   "checked": "103.7, 103.8 and 104.1 s with the three time steps. In the video the clock runs slow for the tiny ones and fast for the giants; the speed is shown on screen as SLOW MOTION, REAL SPEED or FAST FORWARD."
+  },
+  {
+   "claim": "Heights on the counter and the comparisons.",
+   "checked": "1 cm x 1.5^(n-1), rounded: number 11 is 58 cm, 14 is 1.9 m, 17 is 6.6 m, 20 is 22 m, 23 is 75 m, 25 is 168 m (half of 330 m is 165). Share of 330 m: number 17 is 2.0 %, 23 is 22.7 %, 25 is 51 %. Qutub Minar is 72.5 m (UNESCO). Giraffe, egg, mug, cat, chair, person, tree and building are typical sizes."
+  },
+  {
+   "claim": "Closing question: 8 more.",
+   "checked": "Mount Everest 8,849 m (2020 survey, height above sea level). 1 cm x 1.5^33 = 6,472 m (number 34), 1 cm x 1.5^34 = 9,707 m (number 35). 35 - 27 = 8."
+  },
+  {
+   "claim": "Simplified: the blocks never bend, break or slip on the ground, and there is no air. A real 379 m block could not be built like this and would break. The finger, the things for scale and the mountain are drawings at the right height, they take no part in the simulation. The last second, where everything stands up again, is the simulation played backwards.",
+   "checked": "Design choices, visible in cues.py. The caption says stiff blocks that never break or slip on the ground."
+  }
+ ]
+}
