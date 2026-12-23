@@ -355,3 +355,56 @@ export const archer=(t:number,lean:number,cheek:number,chew:number,o:Partial<Ski
       c.beginPath();c.arc(20,26+3*s,19*q,.5,2.3);c.stroke();}
     c.fillStyle=COL.coral;c.beginPath();c.moveTo(-40,-26);c.quadraticCurveTo(-80,-50+w,-128,-26-w);c.lineTo(-116,-4-w);c.quadraticCurveTo(-78,-24+w,-42,-12);c.closePath();c.fill();
     c.save();c.beginPath();c.arc(0,0,48,0,7);c.clip();c.fillRect(-50,-36,100,19);c.restore();},...o});
+
+// ---- added with 006: shop owner, table, ceiling fan, tv, taped note, plates, aiming a hand at a point
+export const BL:Record<string,Pose>={
+  duel:[12,4,40,96,-34,20,26,-4,-22,-34],
+  tug:[-24,-2,100,92,96,90,40,20,-10,-30],
+  offer:[12,6,78,92,-20,-10,16,4,-14,-18],
+  refuse:[-12,-10,70,130,60,140,14,2,-16,-20],
+  swing:[-10,-8,170,190,-50,-20,24,2,-24,-36],
+  sorry:[8,16,16,40,-10,30,8,2,-8,-10],
+  pointAway:[-4,0,90,92,-18,-8,8,3,-8,-8],
+};
+/** bend the front arm so that the fist is at world point wx,wy. x,g,s,dir as given to figure() */
+export const aimAt=(p0:Pose,wx:number,wy:number,x:number,g:number,s:number,dir:number,bend=1):Pose=>{const p=[...p0],j=joints(p),[a,b]=armTo((wx-x)/s*dir-j.sh[0],(wy-g)/s+j.low-j.sh[1],bend);p[2]=a;p[3]=b;return p;};
+/** shop owner: white hair, big moustache, blue apron, coral towel on the shoulder */
+export const chacha=(o:Partial<Skin>={}):Skin=>({body:'#E9A24B',edge:COL.ink,E:11,m:.42,
+  vest:c=>{c.fillStyle=COL.cream;c.fillRect(-60,-130,120,132);c.fillStyle=COL.blue;c.fillRect(-26,-96,60,100);c.fillStyle=COL.coral;c.fillRect(-40,-130,22,86);},
+  hat:c=>{c.fillStyle='#FFFFFF';for(const [x,y,r] of [[-44,-8,15],[-45,10,13],[-36,-26,13]]){c.beginPath();c.arc(x,y,r,0,7);c.lineWidth=12;c.strokeStyle=COL.ink;c.stroke();}for(const [x,y,r] of [[-44,-8,15],[-45,10,13],[-36,-26,13]]){c.beginPath();c.arc(x,y,r,0,7);c.fill();}
+    c.lineCap='round';for(const [w,k] of [[23,COL.ink],[13,'#FFFFFF']] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-4,18);c.quadraticCurveTo(6,6,16,13);c.quadraticCurveTo(28,6,40,18);c.stroke();}},...o});
+/** small paper bill, centre 0,0 */
+export function slip(c:C2,w=64,h=84,txt='₹20'){c.beginPath();c.moveTo(-w/2,-h/2);c.lineTo(w/2,-h/2);c.lineTo(w/2,h/2);for(let i=1;i<=6;i++)c.lineTo(w/2-i*w/6,h/2-(i%2?9:0));c.closePath();ol(c,'#FFFFFF',7);c.fillStyle=COL.ink;for(let i=0;i<2;i++)c.fillRect(-w*.32,-h*.34+i*13,w*.64,5);c.font=`${h*.34}px Anton`;c.textAlign='center';c.textBaseline='middle';c.fillText(txt,0,h*.12);}
+const legs=(c:C2,x0:number,x1:number)=>{for(const x of[x0,x1]){c.beginPath();c.rect(x-9,10,18,170);ol(c,COL.coral,8);}};
+/** table, top at 0,0, ground 190 below. u = seconds since it was pulled over (<0 whole); it lands at .5 */
+export function table6(c:C2,u:number){c.save();c.lineJoin='round';
+  const half=(s:number)=>{c.beginPath();c.moveTo(0,-12);c.lineTo(s*150,-12);c.lineTo(s*150,14);c.lineTo(0,14);for(let i=0;i<3;i++)c.lineTo(s*(i%2?0:12),14-i*9);c.closePath();ol(c,COL.yellow,9);c.beginPath();c.rect(s*112-9,14,18,164);ol(c,COL.coral,8);};
+  if(u<.5){const k=Math.max(0,u/.5);c.translate(0,-Math.sin(k*Math.PI)*230+k*60);c.rotate(k*Math.PI);legs(c,-112,112);c.beginPath();c.roundRect(-150,-12,300,26,8);ol(c,COL.yellow,9);}
+  else{const b=Math.abs(Math.sin((u-.5)*16))*34*Math.exp(-(u-.5)*7);for(const s of[-1,1]){c.save();c.translate(s*(24+60*eo((u-.5)/.25)),172-b);c.rotate(s*(-.12)+Math.PI);half(-s);c.restore();}}
+  c.restore();}
+/** ceiling fan, hub at 0,0. ph = rotation */
+export function fanBlade(c:C2,l:number){c.beginPath();c.moveTo(0,-9);c.lineTo(l*.3,-9);c.lineTo(l*.42,-23);c.lineTo(l,-19);c.lineTo(l,19);c.lineTo(l*.42,23);c.lineTo(l*.3,9);c.lineTo(0,9);c.closePath();ol(c,COL.cream,8);}
+export function fan(c:C2,ph:number,blades=3,rod=true){if(rod){c.strokeStyle=COL.ink;c.lineWidth=16;c.beginPath();c.moveTo(0,-1200);c.lineTo(0,0);c.stroke();}
+  const a=[0,1,2].slice(0,blades).map(i=>ph+i*2.094).sort((p,q)=>Math.sin(p)-Math.sin(q));for(const b of a){c.save();c.scale(Math.cos(b)||.01,1);c.translate(0,Math.sin(b)*14);fanBlade(c,205);c.restore();}
+  c.beginPath();c.ellipse(0,0,46,34,0,0,7);ol(c,COL.coral,9);}
+/** tv, bottom centre 0,0. crack 0..1 */
+export function tvset(c:C2,t:number,crack=0){c.lineCap='round';c.strokeStyle=COL.ink;c.lineWidth=10;c.beginPath();c.moveTo(-40,-262);c.lineTo(0,-212);c.lineTo(56,-272);c.stroke();
+  c.beginPath();c.roundRect(-150,-214,300,214,22);ol(c,COL.coral,11);c.save();c.beginPath();c.roundRect(-128,-194,212,174,20);c.clip();
+  if(crack<=0){const k=['#FFFFFF',COL.yellow,'#6FC8FF','#6FD47F',COL.blue];for(let i=0;i<6;i++){c.fillStyle=k[(i+Math.floor(t*3))%5];c.fillRect(-128+i*36,-194,37,174);}c.fillStyle=COL.ink;c.beginPath();c.arc(-22,-107+Math.sin(t*9)*14,38,0,7);c.fill();c.fillStyle=COL.cream;c.beginPath();c.arc(-34,-114+Math.sin(t*9)*14,6,0,7);c.arc(-10,-114+Math.sin(t*9)*14,6,0,7);c.fill();}
+  else{c.fillStyle=COL.ink;c.fillRect(-128,-194,212,174);c.strokeStyle=COL.cream;c.lineWidth=6;for(let i=0;i<9;i++){const a=i*.7;c.beginPath();c.moveTo(-30,-110);c.lineTo(-30+Math.cos(a)*62*crack,-110+Math.sin(a+.2)*62*crack);c.lineTo(-30+Math.cos(a+.18)*150*crack,-110+Math.sin(a+.18)*150*crack);c.stroke();}}
+  c.restore();c.beginPath();c.roundRect(-128,-194,212,174,20);c.strokeStyle=COL.ink;c.lineWidth=8;c.stroke();for(const y of[-160,-112]){c.beginPath();c.arc(116,y,14,0,7);ol(c,COL.yellow,6);}}
+/** invented cartoon note held together by tape. rip = seconds since it tore (<0 whole) */
+export function tapeNote(c:C2,rip=-1){const W=118,H=58;for(const s of[-1,1]){c.save();if(rip>=0){c.translate(s*(14+rip*130),rip*rip*900-rip*120);c.rotate(s*rip*2.4);}
+  c.save();c.beginPath();c.moveTo(0,-H-20);for(let i=0;i<=8;i++)c.lineTo(i%2?9:-9,-H-20+i*(H+20)/4);c.lineTo(s*(W+20),H+20);c.lineTo(s*(W+20),-H-20);c.closePath();c.clip();
+  c.beginPath();c.roundRect(-W,-H,W*2,H*2,8);ol(c,'#6FD47F',11);c.strokeStyle=COL.ink;c.lineWidth=5;c.strokeRect(-W+14,-H+14,W*2-28,H*2-28);c.beginPath();c.arc(0,0,34,0,7);ol(c,COL.cream,6);c.fillStyle=COL.ink;c.beginPath();c.arc(-11,-6,5,0,7);c.arc(11,-6,5,0,7);c.fill();c.lineWidth=5;c.beginPath();c.arc(0,4,15,.2,Math.PI-.2);c.stroke();
+  for(const [x,y,r,l] of [[-78,-20,.5,70],[70,24,-.4,80],[-60,36,-.2,64],[78,-34,.3,60],[0,-42,.08,76],[0,42,-.1,76]]){c.save();c.translate(x,y);c.rotate(r);c.beginPath();c.rect(-l/2,-10,l,20);ol(c,COL.yellow,4);c.restore();}
+  c.restore();c.restore();}}
+/** plate seen from the front. snap = seconds since it broke (<0 whole) */
+export function plate(c:C2,r=92,snap=-1){for(const s of[-1,1]){c.save();if(snap>=0){c.translate(s*(16+snap*110),snap*snap*1100-snap*160);c.rotate(s*snap*2.6);}
+  c.beginPath();c.arc(0,0,r,-Math.PI/2,Math.PI/2,s<0);if(snap>=0)for(let i=1;i<6;i++)c.lineTo(i%2?12:-8,r-i*r/3);c.closePath();if(snap>=0)ol(c,'#FFFFFF',9);else{c.fillStyle='#FFFFFF';c.fill();}
+  c.save();c.clip();c.strokeStyle=COL.coral;c.lineWidth=10;c.beginPath();c.arc(0,0,r*.72,0,7);c.stroke();c.restore();c.restore();}
+  if(snap<0){c.beginPath();c.arc(0,0,r,0,7);c.lineWidth=9;c.strokeStyle=COL.ink;c.stroke();}}
+/** wobbling stack of plates, base centre x,g */
+export function stack(c:C2,x:number,g:number,n:number,lean:number){for(let i=0;i<n;i++){const k=i/n;c.beginPath();c.ellipse(x+lean*k*k*120+((i*37)%13-6),g-i*20-10,86-((i*29)%17),15,0,0,7);ol(c,i%4===2?COL.coral:i%4===0?COL.yellow:'#FFFFFF',7);}}
+/** dust puff at x,g. u = seconds since */
+export function dust(c:C2,x:number,g:number,u:number,s=1){if(u<0||u>.7)return;c.save();c.globalAlpha=1-u/.7;c.fillStyle=COL.cream;for(let i=0;i<12;i++){const a=Math.PI*(i/11),r=(60+u*420)*s*(.7+.3*((i*7)%5)/4);c.beginPath();c.arc(x+Math.cos(a)*r,g-10-Math.sin(a)*r*.45,(34-u*30)*s,0,7);c.fill();}c.restore();}

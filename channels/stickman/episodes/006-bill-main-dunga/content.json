@@ -1,0 +1,26 @@
+{
+ "title": "₹20 Ka Bill, ₹20,000 Ka Kaise Hua?! | Captain Jugaad vs Network Nari",
+ "topic": "Captain Jugaad and Network Nari fight over who pays the bill",
+ "answer": "TV",
+ "caption": "₹20 ka bill, ₹20,000 ka kaise hua?! 🧾😂\n\n\"Bill main dunga!\" \"Nahi, main dungi!\" Bas itni si baat thi. Phir dono ki kamzori ek saath nikal aayi.\n\nBill mein sabse mehngi tooti cheez kaunsi thi? Dobara dekho aur comment karo 👇\n\nUs dost ko bhejo jo har baar bill ke liye ladta hai.\n\n#stickman #animation #bill #comedy #hindicomedy",
+ "beats": [
+  "0.0 Cover: a small tea shop in ruins, the two heroes both pulling at one paper bill, the total above them jumps from ₹20 to ₹20,000. On 'kaise hua' everything runs backwards: broken things fly back into place, the total falls to ₹20",
+  "Whole video: the bill is a paper roll hanging from the top of the picture. Every broken thing is printed on it as a new line and the total jumps: 2 CHAI 20, MEZ (table) 2,000, PANKHA (fan) 3,000, TV 13,000, ROUTER 1,980 = 20,000",
+  "a2 The bill lies on the table between them, both stare at it like a duel, hands twitching",
+  "b2, b3 Both hands slam on the bill at once. Tug of war",
+  "c1 Jugaad pulls the bill together with the whole table: it flips and breaks. +2,000. Table is on the bill",
+  "c2 Nari teleports to the counter with the bill. Jugaad swings his wallet on a rope to get there first: it wraps round the ceiling fan and the fan comes down. +3,000",
+  "after c2, a chain without words: a loose fan blade flies into the TV (+13,000), the TV topples and knocks the wifi router off the shelf (+1,980)",
+  "d1 Silence. The shop owner, with a broken cup in his hand, reads out the total",
+  "d2, d3 The heroes look at the total, at each other, and politely push the bill to the other one: the same fight, backwards",
+  "The moment the router breaks, the signal bars on Nari's top fall from 5 to 0 (they were full and clearly shown when she teleported in c2). e1 She holds up her phone to pay: a big crossed-out signal sign. She cannot teleport away either (her known weakness: only with full signal)",
+  "e2 Jugaad proudly hands over an invented cartoon note, big and full of tape (no portrait, no real banknote). One full second later (a small clock fills up) it falls into two halves in the owner's hand (his known weakness: it always breaks one second late)",
+  "f1 The owner only points sideways: 'the dishes are over there'. Cut: both stand at the sink with a mountain of dishes",
+  "f2, f3 The same fight begins again, over one plate. It snaps. f4 The owner calmly prints one more line: PLATE 50. Total 20,050"
+ ],
+ "facts": [
+  {"claim": "The bill adds up: 20 + 2,000 + 3,000 + 13,000 + 1,980 = 20,000, plus one plate 50 = 20,050", "check": "Computed from one list in vertical/cues.py with an assert"},
+  {"claim": "The most expensive broken thing is the TV, 13,000 (answer to the caption question)", "check": "Same list: the next highest is the fan with 3,000. Prices are invented for the story"},
+  {"claim": "Story rules: Network Nari needs full signal, Captain Jugaad's repairs break one second too late", "check": "From characters.md; cues.py sets the note to break exactly 1.0 s after he hands it over"}
+ ]
+}

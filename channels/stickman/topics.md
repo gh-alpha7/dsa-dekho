@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [story] Two heroes fight over who pays the bill
 - [silent] Space fight: two stickmen with blasters, no gravity; every shot pushes the shooter backwards until both drift out of the picture, still shooting
 - [story] The villain asks for a five minute tea break
 - [silent] Arrow against gun: one archer, one gunman; each shot meets the other in mid-air, the pile between them grows into a wall, and they have to climb it to go on
@@ -32,3 +31,4 @@
 - Network Nari teleports into a lift and loses signal (003)
 - Uncle Gyaani's advice against Somwaar Singh's punch (004)
 - [loop] Archer's arrow flies round a tiny planet, collects tomato, paneer, capsicum and onion, gets roasted and comes back as a kebab into his quiver (005)
+- [story] Captain Jugaad and Network Nari fight over who pays a ₹20 bill; it grows to ₹20,000, then both want the other to pay (006)

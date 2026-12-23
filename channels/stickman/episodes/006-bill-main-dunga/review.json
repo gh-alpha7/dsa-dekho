@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Revised script: bill adds up to 20,000 / 20,050, TV is the unique answer; cues.py must hold the assert and the 1.0 s note, invented note, no brands",
+  "files": "693df3dbc45315a6"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Revised script: strong open question, reversal is the best laugh; keep d3 to e1 tight, show crossed-out signal before the e1 line, full bars clear in c2",
+  "files": "693df3dbc45315a6"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: bill lines stay inside the paper, total inside the safe area, numbers, captions, spelling fine; minor: quick line flicker while the paper moves",
+  "files": "2747a3bf8a1be7f5"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, sound-off, ending, -14.6 LUFS fine; minor: 2.4 s calm hold at the end",
+  "files": "2747a3bf8a1be7f5"
+ }
+}
