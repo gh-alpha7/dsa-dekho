@@ -408,3 +408,39 @@ export function plate(c:C2,r=92,snap=-1){for(const s of[-1,1]){c.save();if(snap>
 export function stack(c:C2,x:number,g:number,n:number,lean:number){for(let i=0;i<n;i++){const k=i/n;c.beginPath();c.ellipse(x+lean*k*k*120+((i*37)%13-6),g-i*20-10,86-((i*29)%17),15,0,0,7);ol(c,i%4===2?COL.coral:i%4===0?COL.yellow:'#FFFFFF',7);}}
 /** dust puff at x,g. u = seconds since */
 export function dust(c:C2,x:number,g:number,u:number,s=1){if(u<0||u>.7)return;c.save();c.globalAlpha=1-u/.7;c.fillStyle=COL.cream;for(let i=0;i<12;i++){const a=Math.PI*(i/11),r=(60+u*420)*s*(.7+.3*((i*7)%5)/4);c.beginPath();c.arc(x+Math.cos(a)*r,g-10-Math.sin(a)*r*.45,(34-u*30)*s,0,7);c.fill();}c.restore();}
+
+// ---- added with 007: weightless stickmen, space suits, toy blasters
+export const Z7:Record<string,Pose>={
+  duel:[40,-6,90,90,-40,30,30,-30,-30,-62],
+  float:[-4,-4,90,90,-70,-20,52,-6,-16,-58],
+  loose:[-14,-10,90,90,-128,-150,70,20,-44,-84],
+  fist:[26,-6,90,90,-70,150,20,-40,-40,-90],
+  hold:[22,0,90,90,130,130,34,-14,-22,-60],
+  sit:[-4,2,30,112,18,96,82,8,72,2],
+  shrug:[-2,8,64,140,-64,-140,82,8,72,2],
+  uncap:[6,14,34,118,62,132,82,8,72,2],
+  soar:[-20,-14,150,176,130,170,40,70,-30,-60],
+};
+/** like figure, but without ground: the shoulders sit at x,y and the body turns round them. dir may be a fraction while he turns round. Returns a function rig point -> picture */
+export function floater(c:C2,x:number,y:number,s:number,dir:number,rot:number,p:Pose,o:Skin){
+  const j=joints(p),sx=0,sy=-118;c.save();c.translate(x,y);c.rotate(rot);c.translate(-sx*dir*s,-sy*s);figure(c,0,j.low*s,s,dir,p,o);c.restore();
+  return (q:number[])=>{const X=(q[0]-sx)*dir*s,Y=(q[1]-sy)*s;return [x+X*Math.cos(rot)-Y*Math.sin(rot),y+X*Math.sin(rot)+Y*Math.cos(rot)];};
+}
+/** round toy blaster, hand at 0,0, muzzle at 0,-96. hot 0..1 = just fired */
+export function toyBlaster(c:C2,hot=0,col='#36CFA8'){c.save();c.lineJoin=c.lineCap='round';
+  c.beginPath();c.roundRect(-13,-14,46,26,10);ol(c,COL.ink,6);c.beginPath();c.ellipse(-6,-42,27,36,0,0,7);ol(c,col,9);c.fillStyle=COL.cream;c.beginPath();c.arc(-6,-42,11,0,7);c.fill();
+  c.beginPath();c.rect(-13,-90,14,18);ol(c,COL.ink,5);c.beginPath();c.arc(-6,-94,14+hot*9,0,7);ol(c,hot>0?COL.yellow:'#D6408F',7);c.restore();}
+/** glass bubble helmet and springy antenna, drawn round the head. ant: 0 = torn off, 1 = there */
+export function helmet(c:C2,t:number,ant=1,wob=1){c.lineCap='round';c.lineJoin='round';
+  if(ant){const w=Math.sin(t*17)*13*wob;c.strokeStyle=COL.cream;c.lineWidth=8;c.beginPath();c.moveTo(0,-66);c.quadraticCurveTo(-10,-92,w,-116);c.stroke();c.beginPath();c.arc(w,-122,14,0,7);c.fillStyle='#36CFA8';c.fill();c.lineWidth=6;c.stroke();}
+  else{c.strokeStyle=COL.cream;c.lineWidth=8;c.beginPath();c.moveTo(0,-66);c.lineTo(5,-80);c.lineTo(-4,-86);c.stroke();}
+  c.beginPath();c.arc(0,0,67,0,7);c.fillStyle='rgba(190,225,255,.20)';c.fill();c.strokeStyle=COL.cream;c.lineWidth=9;c.stroke();
+  c.strokeStyle='#FFFFFF';c.lineWidth=9;c.beginPath();c.arc(0,0,52,-2.7,-1.95);c.stroke();}
+/** space suit skin: bubble helmet, chest box, belt */
+export const suit=(col:string,t:number,ant:number,o:Partial<Skin>={}):Skin=>({body:col,edge:COL.ink,ink:COL.ink,E:9,m:.42,
+  behind:(c,n)=>{c.save();c.translate(n[0]-34,n[1]+58);c.beginPath();c.roundRect(-24,-34,46,84,14);ol(c,COL.cream,9);c.restore();},
+  vest:c=>{c.fillStyle=COL.cream;c.fillRect(-14,-104,52,44);c.fillStyle=COL.ink;c.fillRect(-6,-96,36,9);c.fillStyle='#36CFA8';c.fillRect(-6,-80,14,13);c.fillStyle='#D6408F';c.fillRect(14,-80,14,13);c.fillStyle=COL.ink;c.fillRect(-60,-14,120,14);},
+  hat:c=>helmet(c,t,ant),...o});
+/** plain green bottle without a label, hand at 0,0, mouth at 0,-104. cap = closed, foam 0..1 = level of foam */
+export function softDrink(c:C2,cap:boolean,foam=.25){c.save();c.lineJoin='round';const b=()=>{c.beginPath();c.moveTo(-24,30);c.lineTo(-24,-34);c.quadraticCurveTo(-24,-58,-10,-70);c.lineTo(-10,-98);c.lineTo(10,-98);c.lineTo(10,-70);c.quadraticCurveTo(24,-58,24,-34);c.lineTo(24,30);c.closePath();};b();ol(c,'#2FA84F',9);
+  c.save();b();c.clip();c.fillStyle='#8BE3A0';c.fillRect(-24,-46,48,80*foam);c.fillStyle='rgba(255,255,255,.55)';c.fillRect(-18,-40,7,62);c.restore();if(cap){c.beginPath();c.rect(-15,-112,30,16);ol(c,COL.coral,7);}c.restore();}

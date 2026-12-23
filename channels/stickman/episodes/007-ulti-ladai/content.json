@@ -1,0 +1,44 @@
+{
+ "title": "Goli Chalai, Khud Hi Peeche Ud Gaya! | Ulti Ladai",
+ "topic": "Two stickmen with blasters in zero gravity: every shot pushes the shooter backwards, until both drift out of the picture, still shooting; the spectator goes last, driven by his cold drink",
+ "answer": "Laal",
+ "caption": "Space mein ladai ka ek hi problem: har goli chalane wale ko hi peeche phenkti hai! 🔫🚀😂\n\nAur shaanti se cold drink kholne wale bhaiya ko bhi nahi chhoda.\n\nScreen se pehle kaun bahar gaya, Laal ya Peela? Comment karo 👇\n\nUs dost ko bhejo jo ladai shuru karke khud hi peeche hat jaata hai.\n\n#stickman #animation #space #comedy #physics",
+ "beats": [
+  "Silent, 15.25 s. Every push in the fight has the same size (one shot = one push, one hit = one push). Dark blue space with stars and a ringed planet. Laal wears a red space suit, Peela a yellow one, both with a glass bubble helmet, a chest box and a springy antenna, both with an invented round toy blaster. A third stickman, small, sits on a little rock with a closed, plain, unlabelled bottle of cold drink (green glass, foam inside) and watches like a cinema visitor; he is in the picture from the first frame. The only words on screen: ULTI LADAI (backwards fight), gone soon after the first shot",
+  "0.0 Cover: Laal and Peela helmet to helmet, furious, blaster against blaster, both trembling with anger. Words above: ULTI LADAI",
+  "0.75 Both fire at once: the shots meet, big flash, frozen frames, and both fly BACKWARDS away from each other. Nothing stops them: they go on drifting at a steady speed, puzzled",
+  "1.75 Laal shoots at Peela: the kick pushes Laal back faster. 2.07 the shot bonks Peela's helmet, stars, and pushes him away too. 2.25 Peela, still dizzy, shoots back over his shoulder, 2.8 it knocks Laal head over heels: one full somersault. The camera has to pull out further and further, the spectator's head goes left, right, left like at a tennis match",
+  "3.2 Both tiny at the edges. A light bulb pops up over Laal",
+  "3.5-4.4 Laal turns his BACK to the enemy and fires eight quick shots into empty space, all as strong as before. You see it work step by step: the first ones slow him down, the third stops him, the others send him flying back towards Peela, faster with every shot",
+  "4.0-4.9 Bulb over Peela, same idea, same eight shots. Both race towards each other backwards, the camera rushes in",
+  "5.4 Just before they meet both spin round, grinning, fist up. 5.73 CLONK: helmet against helmet, frozen frames, dizzy eyes, stars",
+  "6.1-7.25 This time they are clever: each grabs the other by the antenna so that nobody can drift off. They put the blasters on each other's nose and grin",
+  "7.25 BOOM: the antennas come off. Each one flies off backwards with the other's antenna in his fist",
+  "8.0-10 Pure rage: single shots first, then a shot every eighth of a second. Every shot makes the shooter faster, he starts to spin like a wheel, two rockets in reverse. The camera gives up following. Laal is out of the picture first (about 9.5), Peela more than half a second later. The shots whistle over the spectator, who ducks",
+  "10.2-11.5 Both are gone; three last shots still come in from outside, further and further apart, closer and closer to the spectator's head. Then silence. He looks left, looks right, shrugs: peace at last",
+  "12.6 He opens his cold drink. The cap pops off. PSSSHHH: the foam shoots out of the bottle and drives him off his rock, spinning, straight out of the picture. The same rule got him as well",
+  "13.9-15.25 Only the bottle cap is left, drifting slowly and turning. 14.5 One very late shot arrives from far away and hits it: tink, and it spins off. End"
+ ],
+ "facts": [
+  {
+   "claim": "A shot pushes the shooter backwards, and in space nothing stops him, so he goes on at the same speed until the next push",
+   "check": "Newton's third and first law (NASA Goddard, pwg.gsfc.nasa.gov/stargaze/Smoment.htm; NASA Glenn, Rocket Principles). vertical/cues.py simulates it with one equal push per shot and per hit: speed changes only at a shot, a hit, the helmet clonk, and while they hold each other by the antenna (6.1-7.25 s), never in between. The strength of the push is exaggerated for the cartoon"
+  },
+  {
+   "claim": "Shooting the other way brings him back",
+   "check": "Same simulation, equal pushes: Laal drifts away at 3 pushes, his eight turned-round shots give 2, 1, 0 away, then 1, 2, 3, 4, 5 back. Same numbers for Peela"
+  },
+  {
+   "claim": "Foam leaving the bottle one way pushes the man the other way",
+   "check": "Same rule (recoil), exaggerated"
+  },
+  {
+   "claim": "Laal leaves the picture first (answer to the caption question)",
+   "check": "Exit times are computed and asserted in vertical/cues.py: Laal at least half a second before Peela; before the rage the camera keeps both in the picture"
+  },
+  {
+   "claim": "Original characters: unnamed stickmen, invented toy blasters, no known costume, sound or logo",
+   "check": "Drawn and synthesised in code"
+  }
+ ]
+}

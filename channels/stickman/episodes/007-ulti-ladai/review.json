@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: equal pushes, times, exits (Laal 9.46 s, Peela 10.03 s) match the simulation; keep suits and helmets clear, blaster on the line of fire",
+  "files": "e157b7c7230e0e55"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: tighter, title honest, new gag at every step; keep the bottle in sight in the quiet part, make the stop on the third shot readable",
+  "files": "e157b7c7230e0e55"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problems: text correct and in the safe area, beats and exits as planned; antenna hold is the weakest picture, blasters at chest height instead of nose",
+  "files": "e343536dcf4d6e3f"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new picture on every beat, clear without sound, -14.2 LUFS, no gaps or dead time; fighters small at 3.2-4.9 s",
+  "files": "e343536dcf4d6e3f"
+ }
+}
