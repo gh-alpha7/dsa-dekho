@@ -1,5 +1,5 @@
 # Dekho studio: rules for every channel
-Code-drawn short videos, posted automatically. One run makes ONE episode for ONE channel. Then read `channels/<channel>/CLAUDE.md` (tone, topics, limits) and `formats/vertical/GUIDE.md` (files, size, look).
+Code-drawn short videos, posted automatically. One run makes ONE episode for EACH channel it was given (`python3 publish.py turns`), one after the other; the steps below are for one episode. Then read `channels/<channel>/CLAUDE.md` (tone, topics, limits) and `formats/vertical/GUIDE.md` (files, size, look).
 
 Never edit: any `published.json`, the workflow, `schedule.json`, `config.json`, or an old episode. Never put a token in a file: this repo is public.
 

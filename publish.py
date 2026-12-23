@@ -1,4 +1,5 @@
 """python3 publish.py turn                      -> channel whose turn it is now (schedule.json)
+python3 publish.py turns                     -> the channels of this hour, in posting order
 python3 publish.py next <channel>            -> next reviewed episode to post (empty if none)
 python3 publish.py waiting <channel>         -> how many reviewed episodes are waiting
 python3 publish.py secret <channel>          -> name of the GitHub secret with its token
@@ -8,8 +9,11 @@ import sys,os,json,datetime,importlib
 from review import missing
 now=lambda:datetime.datetime.now(datetime.timezone.utc)
 cmd,*a=sys.argv[1:] or ['help']
-if cmd=='turn':
-    s=json.load(open('schedule.json'));o=s['order'];print(o[int(now().timestamp()//3600//s['every_hours'])%len(o)]);sys.exit()
+if cmd in('turn','turns'):
+    s=json.load(open('schedule.json'));o=s['order'];m=s['every_minutes'];k=int(now().timestamp()//60//m)
+    if cmd=='turns':k-=k%(60//m);print(*[o[(k+i)%len(o)] for i in range(60//m)])   # every channel of this hour, in posting order
+    else:print(o[k%len(o)])
+    sys.exit()
 if cmd not in('next','waiting','secret','check','post'):sys.exit(__doc__)
 ch,_,ep=a[0].partition('/');D=f'channels/{ch}';LOG=D+'/published.json'
 cfg=json.load(open(D+'/config.json'));done=json.load(open(LOG));to=cfg['outputs']['vertical']
