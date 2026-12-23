@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: straight line and on-screen assumption fixed; steps, 31.69 years, age 53, 1000 s recomputed; NIST and UTK sources support it",
+  "files": "942cf40dd35193d6"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: man ages 22 to 53 at his laptop, new against 001-013, sendable; build advice: c3 must show old Raju clearly, ageing visible by 1 s",
+  "files": "942cf40dd35193d6"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, change on every line, sound-off, ending fine, -14.2 LUFS, no frozen stretch; minor: 21.9-23.3 s calm",
+  "files": "ece5d16e5a70f233"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: all six points fixed, captions, numbers, spelling, limits right; minor: LOG label close to the limit",
+  "files": "ece5d16e5a70f233"
+ }
+}

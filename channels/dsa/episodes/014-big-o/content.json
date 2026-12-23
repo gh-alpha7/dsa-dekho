@@ -1,0 +1,33 @@
+{
+ "title": "Raju Ne 22 Mein Run Dabaya, Jawab Aaya 53 Mein | Big O",
+ "topic": "Big O (O(n) against O(n²))",
+ "answer": "1000 second",
+ "caption": "Raju ne 22 ki umar mein RUN dabaya. Jawab aaya 53 ki umar mein! 👴💻 Pinky ko? 1 second mein. Same sawaal, same computer.\n\nSawaal: 100 crore logon mein sabse lamba kaun? Pinky ek hi chakkar lagati hai: n kadam. Raju har bande ko sabke saath naapta hai: n x n kadam. 10 logon pe farak dikhta hi nahi, 100 crore pe 31 saal. Yahi Big O batata hai: data badhega toh kaam kaise badhega. (Maana ki computer 1 second mein 100 crore kadam karta hai.)\n\nAb tum: Raju ka code 1 lakh logon pe 10 second leta hai. 10 lakh pe kitne second? Comment karo 👇\n\nUs dost ko bhejo jiska code \"mere laptop pe toh chal raha tha\" 😄\n\n#dsa #bigo #codinginterview #leetcode #programming",
+ "look": "Frame 0: Raju on his 22nd birthday (party hat, '22' on a small cake) at a laptop, finger just hitting a big RUN key, slab UMAR 22. RUN is readable in the first frame. Within the first second a loading bar creeps, the age counter races 22 to 53, his hair turns grey, a white beard grows down onto the keyboard, cobwebs appear, the cake candle becomes 53. a2: the picture splits, below him Pinky, still young, green tick, 1 SECOND, with chai. On screen from here on and again in c3: MAANA: 1 SECOND = 100 CRORE KADAM. b1: a sea of 100 crore heads, one of them somewhere is the tallest, a question mark wanders over it. b2: Raju's code: one person is taken along the whole row and stands back to back with every one, then the next person starts the whole row again; a step counter runs to exactly 100 for 10 people (the full 10 x 10 loop, himself included). b3: Pinky walks along the row once with a crown; whenever someone is taller the crown jumps to him, at the end it sits on the tallest. c1: 10 people as dots: Pinky one row of 10, Raju a square of 10 x 10. c2: 100 people: the row gets 10 times longer, the square grows to 100 x 100, the picture has to zoom out, the old square is one small tile in it. c3: Pinky's card 1 SECOND, then Raju's square blows up until it fills the whole screen, and behind it sits old bearded Raju from line 1 while the years count up to 31 SAAL. d1: the word BIG O, one graph in which a gently rising straight line (Pinky) and a steep curve (Raju) grow from the same point. d2: two cards: PINKY O(n) with a row, RAJU O(n²) with a square. Quiz: RAJU KA CODE, card 1 LAKH LOG = 10 SECOND, below it 10 LAKH LOG = ? SECOND, both stay on screen.",
+ "facts": [
+  {
+   "claim": "100 crore people, one pass: 1 second. Everyone against everyone: 31 years, so started on the 22nd birthday the answer comes at the age of 53.",
+   "checked": "Assumption, shown on screen and in the caption: the computer does 100 crore (10^9) steps a second. 10^9 / 10^9 = 1 s. 10^9 x 10^9 / 10^9 = 10^9 s = 31.7 years; 22 + 31.7 = 53.7. Memory limits and faster parallel machines are left out."
+  },
+  {
+   "claim": "Both codes find the same answer; Pinky's looks at each person once and remembers the tallest so far; Raju's puts each person next to everybody.",
+   "checked": "Both written and run on 10, 100 and 300 random heights: same person, 10/100, 100/10,000 and 300/90,000 steps."
+  },
+  {
+   "claim": "10 people: 10 steps against 100, both too fast to notice.",
+   "checked": "Raju's simple code compares each of the 10 with all 10 in the list, himself included (the full 10 x 10 loop). Without himself it would be 90; that changes nothing about the growth. 100 steps at 10^9 a second is 0.0000001 s."
+  },
+  {
+   "claim": "10 times more people: Pinky's work grows 10 times, Raju's 100 times.",
+   "checked": "(10n)^2 = 100 n^2; run: 100 steps at 10 people, 10,000 at 100."
+  },
+  {
+   "claim": "Big O says how the work grows when the data grows; O(n) and O(n^2).",
+   "checked": "NIST Dictionary of Algorithms (https://xlinux.nist.gov/dads//HTML/bigOnotation.html) and University of Tennessee COSC 202 notes (https://web.eecs.utk.edu/courses/fall2025/cosc202/Notes/BigO/index.html): one loop grows linearly, a loop in a loop runs n x n times."
+  },
+  {
+   "claim": "Quiz: 1 lakh people take Raju's code 10 seconds, 10 lakh take 1000 seconds.",
+   "checked": "(10^5)^2 / 10^9 = 10 s, (10^6)^2 / 10^9 = 1000 s, 100 times more. About 16 min 40 s."
+  }
+ ]
+}
