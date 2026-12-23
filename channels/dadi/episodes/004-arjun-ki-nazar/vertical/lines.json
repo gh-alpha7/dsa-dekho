@@ -1,0 +1,16 @@
+[
+{"id": "a1", "who": "mithi", "say": "इस बार नींबू नहीं गिरेगा... नहीं गिरेगा... अरे! गिर गया!", "gap": 0.2, "style": "tiny high sweet childlike voice, whispering with concentration, holding her breath, then a sudden dismayed squeal"},
+{"id": "a2", "who": "dadi", "say": "अच्छा? चलते समय, तू देख क्या रही थी?", "gap": 0.2, "style": "very old frail voice, amused and curious"},
+{"id": "a3", "who": "mithi", "say": "बिल्ली को, पंखे को... और समोसे को!", "gap": 0.3, "style": "tiny high sweet childlike voice, counting honestly, then guilty and playful"},
+{"id": "b1", "who": "dadi", "say": "<laugh> तो अर्जुन की कहानी सुन। इसमें एक राज़ है।", "gap": 0.3, "style": "very old frail voice, laughing softly, then hushed like a secret"},
+{"id": "b2", "who": "dadi", "say": "गुरु द्रोण ने, पेड़ पर नकली चिड़िया रखवाई। बोले, निशाना लगाओ। पर पहले बताओ, क्या दिखता है?", "gap": 0.35},
+{"id": "b3", "who": "dadi", "say": "युधिष्ठिर बोले, पेड़, आप, मेरे भाई, और चिड़िया। गुरु ने कहा, हट जाओ।", "gap": 0.3},
+{"id": "b4", "who": "mithi", "say": "ये तो मेरे जैसे निकले!", "gap": 0.3, "style": "tiny high sweet childlike voice, surprised and delighted"},
+{"id": "c1", "who": "dadi", "say": "फिर आए अर्जुन। बोले, ना पेड़ दिखता है, ना आप। बस, चिड़िया का सिर।", "gap": 0.35, "style": "very old frail voice, hushed, slow, full of wonder"},
+{"id": "c2", "who": "dadi", "say": "और तीर? सीधा निशाने पर!", "gap": 0.4, "style": "very old frail voice, building up, then joyful"},
+{"id": "d1", "who": "mithi", "say": "रुको! सिर? सब तो कहते हैं, आँख!", "gap": 0.25, "style": "tiny high sweet childlike voice, interrupting, puzzled"},
+{"id": "d2", "who": "dadi", "say": "यही तो राज़ है! कई लोग आँख सुनाते हैं। पर व्यास जी की महाभारत में, सिर लिखा है।", "gap": 0.4, "style": "very old frail voice, delighted, sharing a secret"},
+{"id": "e1", "who": "mithi", "say": "अब मेरी बारी। बस नींबू। बस नींबू...", "gap": 0.3, "style": "tiny high sweet childlike voice, whispering, concentrating very hard"},
+{"id": "e2", "who": "dadi", "say": "बिटिया, क्या दिख रहा है?", "gap": 0.2, "style": "very old frail voice, soft, teasing"},
+{"id": "e3", "who": "mithi", "say": "बस नींबू! अरे... दादी! आप कब आईं?", "gap": 1.8, "style": "tiny high sweet childlike voice, proud, then bumping into her, surprised and giggling"}
+]

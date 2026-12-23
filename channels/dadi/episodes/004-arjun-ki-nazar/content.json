@@ -1,0 +1,44 @@
+{
+ "title": "Arjun Ko Chidiya Ki Aankh Nahi Dikhi Thi? | Mahabharat Ka Raaz",
+ "topic": "Katha: Arjun and the bird on the tree",
+ "answer": "Sir",
+ "caption": "Arjun ki kahani mein ek raaz hai, jo kai log nahi jaante. 🏹\n\nGuru Dron ne sabse poocha, kya dikhta hai? Yudhishthir ko ped, guru, bhai aur chidiya, sab dikhe. Arjun ko bas nishana dikha. Jis kaam mein ho, nazar bas usi par.\n\n(Kahani: Vyas ji ki Mahabharat, Adi Parv. Chidiya nakli thi.)\n\nBatao, Vyas ji ki Mahabharat mein Arjun ko chidiya ka kya dikha tha: aankh ya sir? 👇\n\nUse bhejo jiska nimbu hamesha gir jaata hai. 🍋\n\n#dadi #mahabharat #arjun #hindikahani #dadikikahani",
+ "facts": [
+  {
+   "claim": "Guru Dron had an artificial bird placed on a tree, asked the pupils to take aim, and first asked each what he saw.",
+   "check": "K. M. Ganguli's translation of Vyasa's Mahabharata, Adi Parva section 134, https://sacred-texts.com/book/the-mahabharata-book-1-adi-parva/shell/section-cxxxiv ('had caused an artificial bird, as the would be aim, to be placed on the top of a neighbouring tree'; 'shoot and cut off the bird's head, as soon as I give the order'). Also https://vyasa-alpha.vercel.app/substory/ss_adi_123_test_of_aim_with_bird_target . Both opened in this run."
+  },
+  {
+   "claim": "Yudhishthir saw the tree, the guru, his brothers and the bird, and was told to step aside.",
+   "check": "Same section 134: 'I see the tree, myself (= Drona), my brothers, and the bird'; 'Stand thou apart.' Other princes answered alike and were sent aside too (caption and script do not claim he was the only one)."
+  },
+  {
+   "claim": "Arjun said he saw neither the tree nor the guru, only the bird; asked again, only its head.",
+   "check": "Adi Parva section 135, https://sacred-texts.com/hin/m01/m01136.htm and https://mahabharata-online.github.io/1/135.html : 'I see the bird only, but nor the tree, or thyself'; 'I see only the head of the vulture, not its body.' Dadi joins the two answers into one sentence."
+  },
+  {
+   "claim": "In Vyasa's Mahabharat it is the head; many storytellers say the eye.",
+   "check": "Section 135 has only the head, the eye is not mentioned. https://hindutone.com/stories/arjuna-and-the-birds-eye/ : 'In the popular telling that most of us heard as children, Arjuna says, I see only the bird's eye.' Not to be mixed up with the fish at Draupadi's swayamvar, which is another story."
+  },
+  {
+   "claim": "The arrow hit the aim.",
+   "check": "Section 135: the arrow struck off the head of the bird on the tree. It was an artificial bird; shown gently, the toy bird's wooden head pops off into Dron's hand, no blood."
+  }
+ ],
+ "beats": [
+  "Kitchen in the evening, frame 0: Mithi in mid-step, arms out, a steel spoon in her hand and a big yellow lemon wobbling on it. Her eyes stray to a cat on the shelf, the ceiling fan, a plate of steaming samosas; the lemon tips further each time and falls, rolling to Dadi, who sits by a round black stone slab with a bowl of flour",
+  "Dadi catches the lemon and looks over her glasses",
+  "Around Mithi's head pop up the cat, the fan and the samosa, one on each word",
+  "Dadi throws a pinch of flour on the black slab: the slab fills the picture, a flour bow draws itself with a small lock on it",
+  "White flour lines draw a big tree, then a small wooden bird on the top branch, then Guru Dron with his white beard; his arm points at the bird, a big question mark of flour",
+  "Yudhishthir steps in as a flour figure with a bow; the tree, Dron, the brothers and the bird light up one by one; then he steps aside",
+  "Mithi with both hands up next to the slab",
+  "Arjun steps in. The tree, then Dron are wiped away by the wind; only the bird is left, then only its head, in a golden ring in the dark",
+  "The arrow flies through flour dust, the wooden head hops off the toy bird, flour bursts like fireworks, marigolds fall",
+  "Mithi stops everything with her palm and points to her own eye; two flour birds, one with a ring round the eye, one round the head",
+  "The eye ring gets a question mark and storytellers' speech bubbles; the head ring an old palm-leaf book, glowing",
+  "Kitchen again: Mithi walks with the spoon and the lemon, everything around her fades to dark except the lemon in a golden ring; the cat, fan and samosas pass by unseen",
+  "Dadi stands in her way, smiling",
+  "Mithi bumps softly into Dadi, looks up, and the kitchen comes back in colour; the lemon is still on the spoon"
+ ]
+}
