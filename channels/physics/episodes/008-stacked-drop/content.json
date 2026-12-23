@@ -1,0 +1,54 @@
+{
+ "title": "5 Balls. 1 Metre Drop. Watch The Tiny One.",
+ "topic": "Stacked ball drop: each ball weighs a third of the one below; from 1 metre the tiny top one flies 47 metres up, the same stack upside down only about 1 metre",
+ "answer": "9",
+ "caption": "5 balls fall 1 metre. The tiny one leaves at 109 km/h. 🤯\n\nNo motor, no spring. The big ball hits the floor first and turns around. Then it meets the next one, still coming down. Every hit makes a lighter ball faster than the last one, all the way up. Flip the stack and there is no light ball on top to get all that speed.\n\nA computer simulation: every ball weighs a third of the one below, tiny gaps so the hits come one after another, each hit gives back 90% of the closing speed, no air, perfectly straight. Real balls get squashed, tip over and feel the air, so at home it stays far lower. (The upside-down round is calculated with balls that squash, because there the hits overlap.)\n\nDid you see the cat? 🐈 Which floor does it live on? Watch again and comment the number 👇\n\n#physics #bounce #simulation #satisfying #oddlysatisfying",
+ "beats": [
+  "look: warm evening sky, a pale floor, a tall apartment house on the right, one big number painted on every floor (1 = the lowest), windows lit or dark, some with a plant, a lamp or a curtain. In exactly one window, on floor 9, sits a cat with glowing eyes that turns its head after the ball. Nobody points at it before the end. Five shiny balls in one straight stack, biggest at the bottom: blue, pink, green, coral, tiny yellow on top. The yellow ball always pulls a bright tail so it is never lost",
+  "0-0.35 s: 1 METRE DROP. The whole stack is already falling in the first frame",
+  "0.35-2.2 s: it hits. One rattling ladder of five notes, and the tiny yellow ball is gone, out at the top. The camera chases it up along the house in real time, floor numbers racing by: WHERE DID IT GO?! At floor 11 the picture freezes, it is still climbing",
+  "2.2-2.7 s: everything runs backwards, down to the floor",
+  "2.7-4.1 s: the big blue ball alone, same drop, as short as it can be: ALONE: 81 CM",
+  "4.1-5.9 s: pink on top of it: 2 BALLS: 2.9 M. Pink jumps up to the ceiling of floor 1",
+  "5.9-8.2 s: green on top: 3 BALLS: 8.2 M. The camera has to go up after it, to floor 3",
+  "8.2-11.3 s: a surprise instead of the next step: NOW FLIP IT. All five upside down, tiny one at the bottom, huge one on top. They drop, a clumsy low thud, the balls shuffle up a little and the huge one gets as far as a sleepy hop. FLIPPED: 1.1 M / THAT'S ALL",
+  "11.3-15.6 s: right way up again. Just before the floor time almost stops: LOOK INSIDE. Hit after hit runs up the stack, and beside the ball that was just hit its new speed pops up and grows: 14, 27, 46, 72, 109 KM/H, a rising note each. Second text: EACH HIT MAKES THE NEXT ONE FASTER. Then a short stretch in slow motion as the balls come apart",
+  "15.6-19.0 s: real time again. The yellow ball climbs the whole house, a height counter runs, slower and slower, past the cat, over the roof with its water tank, and hangs there for a moment beside the moon: 46.7 M. HIGHER THAN 15 FLOORS",
+  "19.0-21.7 s: the yellow ball starts to fall and drops out of the picture, the lights in the house go out: A CAT SAW IT FLY BY / WHICH FLOOR? The camera goes down the dark house after it, every window shut and every number covered by night. Half way two green eyes open in one dark window, blink once and look at us (a soft meow). No number is shown there, so the answer is only in the climb",
+  "21.7-22.75 s: down at the floor the evening light comes back, the stack is lifted again, straight into the first frame"
+ ],
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand (all rounds except the upside-down one): five balls on one straight line, gravity 9.81 m/s2, no air, every ball a third of the weight of the one below (same material, so 1.44 times smaller), lower edge of the stack 1 m over the floor, 2 mm gaps so that the hits come one after another, each hit gives back 90 % of the closing speed.",
+   "checked": "vertical/cues.py is the simulation; the scene draws its positions."
+  },
+  {
+   "claim": "One ball alone comes back to 81 cm.",
+   "checked": "Bounce height = 0.9 x 0.9 x 1 m = 0.81 m; simulation 0.81."
+  },
+  {
+   "claim": "The top ball of 2, 3 and 5 balls rises 2.9 m, 8.2 m and 46.7 m above its place in the stack resting on the floor.",
+   "checked": "python3 vertical/cues.py: 2.91, 8.17, 46.70 m. With gaps of 0.5 and 5 mm instead of 2 mm: 46.71 and 46.68 m, so the gap does not matter."
+  },
+  {
+   "claim": "Speed of each ball right after it is hit from below, in the 5-ball drop: 14 (blue, by the floor), 27, 46, 72, 109 km/h.",
+   "checked": "Simulation: 3.99, 7.56, 12.66, 19.92, 30.27 m/s = 14.4, 27.2, 45.6, 71.7, 109.0 km/h. By hand: the lighter ball gets v' = -v + 1.9 x 3/4 x (V + v)."
+  },
+  {
+   "claim": "Higher than 15 floors; frozen at floor 11 in the opening.",
+   "checked": "Floors are drawn 3 m high to the same scale as the balls. 15 floors = 45 m; the yellow ball rises 46.7 m from its place in the stack. The opening freezes in real time when the ball is between 30 and 33 m, cues.py finds the moment and asserts it."
+  },
+  {
+   "claim": "Upside down (lightest at the bottom) the highest ball, the huge one on top, gets about 1.1 m up; nobody flies away.",
+   "checked": "Here the hits overlap, so instant hits would be wrong. cues.py soft(): the same balls with Hertz contact and a brake set so that a single ball also comes back to 0.81 m. Highest rise 1.10, 1.08, 1.06, 0.94 m for stiffness 3e7, 1e8, 3e8, 3e9 Pa; the video uses 1e8. The caption says that this round is calculated with squashing balls."
+  },
+  {
+   "claim": "Closing question: the cat sits on floor 9. It is the only cat, and the floor number is painted beside its window. The two green eyes in the dark at the end are the same cat in the same window.",
+   "checked": "Drawn at one place only; passed by the yellow ball in the opening (before the freeze at floor 11) and in the long climb."
+  },
+  {
+   "claim": "Simplified: perfectly straight stack, no spin, no air, hits strictly one after the other. With squashing balls the same stack sends the yellow ball lower (about 30 m in cues.py), and air would brake it too. The time is stretched very much at the hits; the gaps there are drawn bigger so that you can see them.",
+   "checked": "Said in the caption: tiny gaps so the hits come one after another, no air, real balls get squashed, tip over and feel the air, at home it stays far lower."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Final script: heights, speeds, floor 11, flipped about 1 m and answer 9 confirmed with own models and 3 sources; keep the caption's sentences on the simulation and the squashing round",
+  "files": "6db42fd0d5223c13"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Final script: strong open, flip breaks the ladder, honest, not a copy; weakest: ALONE beat and the dark house, 1 METRE DROP text is short",
+  "files": "6db42fd0d5223c13"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: text inside the safe area, numbers, spelling and cat on floor 9 right; minor: 8.2 M label only 0.45 s, yellow ball passes behind captions at 15 s",
+  "files": "d169e832c51371d3"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, pace, sound-off, ending and restart fine, -14.7 LUFS, no gaps; quietest second is THAT'S ALL at 10.3 s",
+  "files": "d169e832c51371d3"
+ }
+}

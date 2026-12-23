@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Tennis ball on a basketball, then 3, 4, 5 balls stacked: how high does the top one fly?
 - Two metronomes on one moving board: when do they tick together?
 - Block tower leaning over a table edge: how many blocks until the top one is fully past it?
 - Three planets pull on each other: which one gets thrown out?
@@ -18,3 +17,4 @@
 - Two balls in a round ring, started one hair, one virus, one atom apart: fully apart after 6, 9 and 14 bounces (005-one-hair-apart)
 - Newton's cradle that seems to count: 1 to 4 in = out, both sides swap, then a ball of double weight breaks it; which colour flew on both sides at 3 = 3 (006-balls-that-count)
 - Four wires between the same two points: the straight, shortest one comes last, the cycloid wins; then five beads from five heights reach the bottom together, a round bowl can't; which colour wins on the Moon (007-shortest-is-last)
+- Stacked ball drop from 1 m: each ball a third of the weight of the one below, the tiny top one flies 47 m past a 15-floor house, the flipped stack only 1.1 m; which floor had the cat? (008-stacked-drop)
