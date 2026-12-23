@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Block tower leaning over a table edge: how many blocks until the top one is fully past it?
 - Three planets pull on each other: which one gets thrown out?
 - Ball drop with 12 rows of pegs: 500 balls, where does the pile peak, which slot stays empty?
 - Hanging chain cut loose at the top: which link lands first?
@@ -8,6 +7,7 @@
 - Slinky dropped from a tower: when does the bottom start to fall?
 - Cannon on a mountain: which shot never comes down?
 - Every bounce makes the ball bigger: when does it fill the circle? (dropped 23 Dec at the scene review, hook failed twice: same text beats as 004-domino-giants, that is growth rule, 'only 3%', 'change your guess', next number to work out. Next time: rule on screen by 2 s, no guess prompts, end on something to catch by rewatching, such as which bounce made it a quarter full)
+- Block tower leaning over a table edge: how many blocks until the top one is fully past it? (dropped 23 Dec at the scene review, facts failed twice, hook passed: a snail wants a berry 0.95 blocks out; even steps crash, the 1/2, 1/4, 1/6, 1/8 staircase at 98% stands but tips under a snail of 1/5 block, the same four with one laid behind as counterweight hold him; which colour is not over the edge? Second fail: after a change of the snail's speed the simulation was cut while one block was still falling, so it hung in the air. Next time: let every fall run until all blocks are at rest, with an assert, and run it before asking the reviewers)
 ## Done
 - Ball inside spinning rings with one gap each: does it get out before time ends? (001-ring-escape)
 - Marble race down a long board: five colours, last at half time wins by 0.05 s (002-marble-race)
