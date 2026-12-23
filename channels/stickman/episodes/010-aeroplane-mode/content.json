@@ -1,0 +1,22 @@
+{
+ "title": "Ek Button, Aur Ye Ladki Ud Jaayegi! | Network Nari",
+ "topic": "Network Nari and a thief race to the last samosa; the thief just switches on aeroplane mode",
+ "answer": "7",
+ "caption": "Ek button, aur ye ladki ud jaayegi! ✈️🥟\n\nNetwork Nari ne race se pehle chor se hi hotspot maang liya. Phir chor ne dabaya: aeroplane mode. 😂\n\nJab aeroplane mode ka button daba, phone par battery kitne percent thi? Dobara dekho aur number comment karo 👇\n\nUs dost ko bhejo jo hamesha bolta hai: \"bhai, hotspot dena\".\n\n#stickman #animation #hotspot #samosa #hindicomedy",
+ "facts": [
+  {"claim": "The battery shows 7% when the aeroplane mode button is pressed", "check": "One constant in scene.tsx: 12% in the opening, 7% in the full-screen close-up of the press. The number is big and on screen for more than a second"},
+  {"claim": "Aeroplane mode turns Network Nari into an aeroplane", "check": "Story rule of a cartoon, not a lesson: she can only teleport with full signal (characters.md), she is on the thief's hotspot, so his aeroplane mode reaches her too"},
+  {"claim": "All figures and props are our own", "check": "Network Nari, the thief and the shop owner come from moves.ts; the phone, the stall and the street are invented shapes without brands"}
+ ],
+ "beats": [
+  "0-2 s: the thief, big in front, grins at us and holds up a phone with one huge aeroplane button (battery 12%). Behind him Network Nari crouches at a start line, far away the last samosa glows",
+  "2-5 s: whip pan down a long street to a stall: the shop owner holds up the last samosa on a plate",
+  "5-9 s: back at the start line: the bars on her shirt are empty. She asks the thief for his hotspot, he hands it over sweetly, waves run from his phone to her shirt, five bars",
+  "9-13 s: 3, 2, 1, go. He does not run. She teleports: on a cart, on a roof, one step from the samosa, waving goodbye",
+  "13-15 s: full-screen close-up: thumb on the aeroplane button, battery 7%. Click",
+  "15-20 s: her arms snap out like wings, a propeller pops out of her hair bun, she is dragged down the street and takes off, screaming, while a calm air hostess voice asks everybody to fasten seat belts. A crow looks at her from the next cloud",
+  "20-23 s: the thief strolls to the stall and lifts the samosa to his mouth",
+  "23-27 s: the air hostess: 'we are now landing on the samosa'. A plane-shaped shadow grows over him, he looks up, WHOOSH, his hand is empty. Nari flies past with the samosa in her mouth: this mode is even faster!",
+  "27-33 s: shop owner: who made the samosa fly (uda diya: made fly, also stole)? Thief: she did! Owner: and who made HER fly? The thief looks at the phone in his hand, silence. Then he asks what he owes. She loops past behind them"
+ ]
+}

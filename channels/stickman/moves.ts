@@ -514,3 +514,33 @@ export function kite9(c:C2,t:number){c.save();c.lineJoin='round';c.strokeStyle=C
   c.beginPath();c.moveTo(0,-78);c.lineTo(72,0);c.lineTo(0,78);c.lineTo(-72,0);c.closePath();ol(c,'#D6408F',9);c.beginPath();c.moveTo(0,-78);c.lineTo(72,0);c.lineTo(0,0);c.closePath();c.fillStyle=COL.yellow;c.fill();c.lineWidth=6;c.strokeStyle=COL.ink;c.beginPath();c.moveTo(0,-78);c.lineTo(0,78);c.moveTo(-72,0);c.quadraticCurveTo(0,-40,72,0);c.stroke();c.restore();}
 /** moth */
 export function moth9(c:C2,t:number){const f=.35+.65*Math.abs(Math.sin(t*30));c.save();for(const s of[-1,1]){c.save();c.scale(s*f,1);c.beginPath();c.ellipse(20,-8,22,15,-.5,0,7);ol(c,COL.cream,6);c.beginPath();c.ellipse(14,12,13,10,.5,0,7);ol(c,COL.cream,6);c.restore();}c.beginPath();c.ellipse(0,0,6,17,0,0,7);c.fillStyle=COL.ink;c.fill();c.restore();}
+
+// ---- added with 010: phone with one big aeroplane button, samosa, Nari as an aeroplane, samosa stall
+export const T10:Record<string,Pose>={
+  sprint:[58,-34,30,20,-40,-70,96,-40,-10,-62],
+  wings:[0,-6,90,92,-90,-92,10,6,-12,-10],
+  plane:[0,-42,90,96,-90,-96,10,4,-14,-10],
+  brag:[-4,2,96,120,-40,20,14,4,-14,-16],
+  showUp:[-8,-6,104,166,-44,40,8,3,-8,-8],
+  hips:[4,2,40,-60,-46,50,10,4,-10,-12],
+};
+/** generic aeroplane seen from above, nose up, about 2 units wide */
+export function planeShape(c:C2,s:number){c.beginPath();for(const [x,y] of [[0,-1],[.13,-.8],[.15,-.3],[1,.22],[1,.42],[.15,.16],[.11,.66],[.4,.9],[.4,1.04],[0,.92],[-.4,1.04],[-.4,.9],[-.11,.66],[-.15,.16],[-1,.42],[-1,.22],[-.15,-.3],[-.13,-.8]])c.lineTo(x*s,y*s);c.closePath();}
+/** invented phone, centre 0,0, 300 x 540. press 0..1, on = mode is on */
+export function phone10(c:C2,bat:number,press=0,on=false){c.save();c.lineJoin='round';c.beginPath();c.roundRect(-150,-270,300,540,44);ol(c,COL.cream,22);c.beginPath();c.roundRect(-126,-244,252,488,26);c.fillStyle=on?COL.deep:COL.blue;c.fill();
+  c.fillStyle=COL.cream;c.font='74px Anton';c.textAlign='right';c.textBaseline='middle';c.fillText(bat+'%',22,-186);c.strokeStyle=COL.cream;c.lineWidth=7;c.beginPath();c.roundRect(38,-212,66,44,8);c.stroke();c.fillRect(107,-200,8,20);c.fillStyle=COL.coral;c.fillRect(45,-205,Math.max(8,52*bat/100),30);
+  const k=1-press*.12;c.save();c.translate(0,50);c.beginPath();c.arc(0,12,108,0,7);c.fillStyle=COL.ink;c.fill();c.translate(0,press*12);c.scale(k,k);c.beginPath();c.arc(0,0,106,0,7);ol(c,on?COL.yellow:COL.coral,10);c.rotate(.6);planeShape(c,66);c.fillStyle=on?COL.ink:COL.cream;c.fill();c.restore();c.restore();}
+/** samosa, centre 0,0, about 100 wide */
+export function samosa10(c:C2,s=1){c.save();c.scale(s,s);c.lineJoin='round';c.beginPath();c.moveTo(0,-50);c.quadraticCurveTo(34,-12,56,34);c.quadraticCurveTo(0,52,-56,34);c.quadraticCurveTo(-34,-12,0,-50);c.closePath();ol(c,'#F0A02C',11);c.strokeStyle='#B5652A';c.lineWidth=6;c.lineCap='round';c.beginPath();for(let i=-3;i<4;i++){c.moveTo(i*14,24-Math.abs(i));c.lineTo(i*14+4,36-Math.abs(i)*1.5);}c.moveTo(-4,-26);c.quadraticCurveTo(-8,-6,-22,8);c.stroke();c.restore();}
+/** Nari's skin with a propeller on her hair bun. k 0..1 = how far it has popped out */
+export const nariPlane=(t:number,sig:number,k:number,food=false,o:Partial<Skin>={}):Skin=>{const n=nari(t,sig,o);return {...n,hat:c=>{n.hat!(c);if(k>0){c.save();c.translate(-6,-50);c.scale(k,k);c.strokeStyle=COL.ink;c.lineWidth=12;c.beginPath();c.moveTo(0,0);c.lineTo(0,-34);c.stroke();const w=96*(.35+.65*Math.abs(Math.sin(t*34)));c.globalAlpha=.35;c.fillStyle=COL.cream;c.beginPath();c.ellipse(0,-36,104,20,0,0,7);c.fill();c.globalAlpha=1;c.beginPath();c.ellipse(-w/2,-36,w/2,12,0,0,7);ol(c,COL.coral,9);c.beginPath();c.ellipse(w/2,-36,w/2,12,0,0,7);ol(c,COL.coral,9);c.beginPath();c.arc(0,-36,13,0,7);ol(c,COL.yellow,8);c.restore();}
+  if(food){c.save();c.translate(50,24);c.rotate(1.3);samosa10(c,.78);c.restore();}}};};
+/** Nari flying head first. x,y = shoulders, dir = flight direction, climb in radians (+ = nose up) */
+export function flyNari(c:C2,x:number,y:number,s:number,dir:number,climb:number,t:number,o:{food?:boolean,face?:Skin['face'],sig?:number}={}){const p=[...T10.plane];p[2]+=Math.sin(t*21)*4;p[4]+=Math.cos(t*19)*4;p[7]+=Math.sin(t*13)*8;p[9]+=Math.cos(t*13)*8;
+  return floater(c,x,y,s,dir,dir*(Math.PI/2-climb),p,nariPlane(t,o.sig??0,1,o.food,{face:o.face??'scared'}));}
+/** samosa stall, front edge centre at x, ground g. Draw the owner between back and front */
+export function stall10(c:C2,x:number,g:number,part:'back'|'front',t:number){c.save();c.translate(x,g);c.lineJoin='round';
+  if(part==='back'){c.fillStyle='#8B2D1C';c.fillRect(-230,-560,460,560);c.fillStyle=COL.ink;for(const s of[-1,1])c.fillRect(s*236-13,-600,26,600);}
+  else{c.beginPath();c.rect(-265,-170,530,170);ol(c,COL.yellow,11);c.fillStyle=COL.coral;for(let i=0;i<5;i++)c.fillRect(-250+i*108,-140,54,132);c.beginPath();c.rect(-285,-200,570,34);ol(c,COL.cream,11);
+    for(let i=0;i<6;i++){c.beginPath();c.moveTo(-300+i*100,-640);c.lineTo(-200+i*100,-640);c.lineTo(-200+i*100,-540);c.arc(-250+i*100,-540,50,0,Math.PI);c.closePath();ol(c,i%2?COL.cream:COL.coral,9);}}
+  c.restore();}

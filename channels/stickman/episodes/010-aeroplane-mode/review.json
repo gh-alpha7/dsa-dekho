@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "7 is the only right answer; hotspot/aeroplane mode logic true at default settings; uda diya pun valid; original characters",
+  "files": "0f8b7ba1c55ba60b"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Strange claim plus open question in line 1, real second twist, sendable. Optional: last line is the weakest beat, keep b1-b3 tight and let the thumb hover",
+  "files": "0f8b7ba1c55ba60b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover works, new picture on every line, sound-off clear, ending readable 1.5 s, -14.7 LUFS",
+  "files": "61325b559919c32a"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: banner text fits now; captions, numbers and spelling all correct, no broken frames",
+  "files": "61325b559919c32a"
+ }
+}
