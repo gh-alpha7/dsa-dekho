@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Coin rolling into a funnel: how many turns before it drops?
 - Two pucks, one 100 times heavier: count the clicks (they spell pi)
 - Slinky dropped from a tower: when does the bottom start to fall?
 - Cannon on a mountain: which shot never comes down?
@@ -18,3 +17,4 @@
 - Five metronomes with five speeds on one board: two cans under it and they tick as one, at 207, faster than the fastest alone (190); cans away, they fall apart; two rounds in the dark, which one had no cans? (009-two-cans)
 - Three equal planets with faces, only gravity: yellow is flung out, blue and coral pair up, yellow comes back and coral is thrown out for good; the new pair hugs 2x closer and that kicks coral out; then the figure-8 dance where all three stay; who is right behind blue? (010-three-friends)
 - Hanging chain, one end let go with an egg on it: the chained egg beats a free one by 17 cm, a 10x heavier chain by 38 cm and saves it from the frying pan, chain let go too = tie; which of three eggs gets fried? (011-chained-egg)
+- Coin in a glass funnel over a hungry piggy bank: 20 laps, rubbing makes it faster (lower = faster), no push = 0 laps, big push = gone, no rubbing = a million laps, like the Moon; how many coins did he get in all? (012-pig-and-coin)

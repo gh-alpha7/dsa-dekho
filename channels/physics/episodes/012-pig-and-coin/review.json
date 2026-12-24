@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "round 2: lap speeds, 20.2 laps, no-push dive, 22 days, coin gaps and answer 7 confirmed with an own simulation, sources opened",
+  "files": "6fca82e960f44e45"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "round 2: pig wants the coin, every round ends differently, Moon is the oh-moment; asked to keep the five last gulps clearly apart and a beat after the last",
+  "files": "6fca82e960f44e45"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "round 2: tag clear of the coin in every frame, numbers and spelling right, text in the safe area; small: LOWER = FASTER over the rim",
+  "files": "8dcc7d1d11684425"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "round 2: cover works, clear without sound, no dead stretch, -13.6 LUFS; small: red sideways arrow is short, last second of the lap counter holds",
+  "files": "8dcc7d1d11684425"
+ }
+}
