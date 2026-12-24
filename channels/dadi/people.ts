@@ -148,7 +148,8 @@ export const SAREES:Record<string,Saree>={
   neel:{saree:'#2E6FA8',border:'#FFFFFF',blouse:'#173F66',fold:'#245A8A',motif:'stripes',ink:'#6FB0E0'},
   dhoop:{saree:'#2E6FA8',border:'#FFD9A0',blouse:'#173F66',fold:'#245A8A',motif:'buti',ink:'#9CCBEE',shawl:'#E0A02A'},
   safar:{saree:'#2F8F6B',border:'#E8B04A',blouse:'#8A1F3D',fold:'#24745A',motif:'stripes',ink:'#5FB48F',shawl:'#F3E3C3'},
-  mela:{saree:'#A81F3F',border:'#FFC23C',blouse:'#6E1230',fold:'#861530',motif:'buti',ink:'#F0A03C',shawl:'#1F8A8F',gajra:true}};
+  mela:{saree:'#A81F3F',border:'#FFC23C',blouse:'#6E1230',fold:'#861530',motif:'buti',ink:'#F0A03C',shawl:'#1F8A8F',gajra:true},
+  barish:{saree:'#E9A93A',border:'#7A1F4B',blouse:'#7A1F4B',fold:'#CC8C28',motif:'buti',ink:'#B8542C',shawl:'#C04A72'}};
 export type Wear=Partial<Pick<Girl,'frock'|'trim'|'hair'|'wear'|'ribbon'|'legs'|'motif'|'flower'>>;
 export const MITHI:Record<string,Wear>={
   roz:{},
@@ -160,7 +161,14 @@ export const MITHI:Record<string,Wear>={
   hara:{frock:'#3FA66B',trim:'#FFE27A',motif:'#FFF3DC',hair:'pony',ribbon:'#FF5B3D'},
   dhoop:{wear:'sweater',frock:'#2F8F6B',trim:'#FFF3DC',motif:'#FFB31F',legs:'#7A2E63',hair:'pony',ribbon:'#FFB31F'},
   safar:{wear:'sweater',frock:'#D6488A',trim:'#FFF3DC',motif:'#FFD21F',legs:'#23457A',hair:'plaits',ribbon:'#FFF3DC'},
-  mela:{wear:'sweater',frock:'#FFB31F',trim:'#D6336C',motif:'#FFFFFF',legs:'#2F6FA8',hair:'buns',ribbon:'#D6336C'}};
+  mela:{wear:'sweater',frock:'#FFB31F',trim:'#D6336C',motif:'#FFFFFF',legs:'#2F6FA8',hair:'buns',ribbon:'#D6336C'},
+  barish:{wear:'sweater',frock:'#F0603A',trim:'#FFF3DC',motif:'#FFD21F',legs:'#2B4A6F',hair:'pony',ribbon:'#FFD21F'}};
 /** friends and family who are children: draw with girl(). Chhotu is about three (scale 0.7 of Mithi) */
 export const CHHOTU:Wear={hair:'boy',wear:'kurta',frock:'#F08A3C',trim:'#FFF3DC',motif:'#FFFFFF',legs:'#FFF3DC'};
 export const PINKI:Wear={hair:'bob',frock:'#1FA588',trim:'#FFF3DC'};
+
+/** a raised hand, back of it to her, palm to us: n fingers up, the rest folded. Wrist at x,y; sleeve goes to (sx,sy) */
+export function panja(c:C2,x:number,y:number,s:number,n:number,sx:number,sy:number,sleeve:string,trim:string,rot=0){ln(c,[[sx,sy],[x,y]],58*s,SKIN);const dx=sx-x,dy=sy-y,d=Math.hypot(dx,dy)||1;ln(c,[[sx,sy],[x+dx/d*46*s,y+dy/d*46*s]],78*s,sleeve);ln(c,[[x+dx/d*40*s-dy/d*34*s,y+dy/d*40*s+dx/d*34*s],[x+dx/d*40*s+dy/d*34*s,y+dy/d*40*s-dx/d*34*s]],16*s,trim);c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);
+  for(let i=0;i<4;i++){const X=-39+i*26,up=i<n&&n<4?true:n>=4;if(up){const h=[104,118,108,84][i],lean=(i-1)*13;ln(c,[[X,-70],[X+lean,-70-h]],25,SKIN2);ln(c,[[X-1.5,-70],[X+lean-1.5,-70-h]],21,SKIN);oval(c,X+lean-1,-76-h,7,9,'#F3C9A6');}}
+  c.fillStyle=SKIN;c.beginPath();c.roundRect(-54,-92,108,104,38);c.fill();for(let i=n;i<4;i++){const X=-39+i*26;oval(c,X,-80,15,20,SKIN);c.strokeStyle=SKIN2;c.lineWidth=4;c.beginPath();c.arc(X,-72,13,.3,2.8);c.stroke();}
+  ln(c,[[44,-20],[n<4?14:78,n<4?-46:-60]],25,SKIN2);ln(c,[[44,-21],[n<4?15:77,n<4?-47:-61]],21,SKIN);c.strokeStyle=SKIN2;c.lineWidth=4;c.beginPath();c.arc(-8,-10,30,3.6,5.2);c.stroke();c.restore();}

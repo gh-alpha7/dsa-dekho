@@ -8,5 +8,15 @@
   "verdict": "pass",
   "note": "No problems need a correction; all claims confirmed in sources opened, framed as lok katha",
   "files": "eca8eca3063c8023"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking problem; minor: her tucked legs in the roll look like two stripes, caption covers her face for 0.2 s in the dive",
+  "files": "4c0966773ff4538b"
+ },
+ "video-watch": {
+  "verdict": "fail",
+  "note": "6.93 s: the leading vaanar in the wide bridge shot vanishes from one frame to the next (the %640 wrap in parda())",
+  "files": "4c0966773ff4538b"
  }
 }
