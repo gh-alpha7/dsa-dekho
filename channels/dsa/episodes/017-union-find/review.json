@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after the d2/e1 change: all true, quiz 3 and 19 steps confirmed; draw the small tree exactly one step shorter",
+  "files": "f28439c4c2222d87"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look after the d2/e1 change: worry before the rule, counter 30 against 1 arrow; no repeat of the last 10",
+  "files": "f28439c4c2222d87"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second look: chain stays above the caption, e2 overlaps gone; numbers and spelling correct; tiny: Monu pops in cut for a few frames at 12.0 s",
+  "files": "270372410407f93f"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second look: bigger tug, new picture on all 16 lines, -14.0 LUFS, no silence; ladder numbers go by fast",
+  "files": "270372410407f93f"
+ }
+}

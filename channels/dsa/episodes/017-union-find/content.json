@@ -1,0 +1,49 @@
+{
+ "title": "Tu Jaanta Nahi Mera Baap Kaun Hai?! | Union Find",
+ "topic": "Union Find (Disjoint Set Union)",
+ "answer": "3",
+ "caption": "\"Tu jaanta nahi mera baap kaun hai?!\" Aakhri golgappe pe ladai ho gayi, toh golgappe wale ne sach mein poochh liya. 😂 Golu ki dadi hi Monu ki naani nikli!\n\nYahi hai Union Find. Har kisi ko bas ek naam yaad: apna bada. Do log ek hi parivar ke hain? Dono taraf upar tak poochho. Sabse bada same, toh parivar same. Do parivar jode? Bas ek teer: ek ka sabse bada, doosre ke sabse bade ke neeche.\n\nChhota parivar hamesha bade ke neeche jodo, toh 10 lakh logon mein bhi upar tak zyada se zyada 19 kadam.\n\nAb tum: 6 log, 6 alag parivar. Rishte jude: A-B, C-D, B-C, A-D. Ab kitne parivar bache? Number comment karo 👇\n\nUs dost ko bhejo jo har ladai mein yahi dialogue maarta hai.\n\nGraph Series #5. Yaad hai? Robot ke kapdon wala algorithm, jisme 0 hue bina line mein entry nahi thi, uska naam kya tha?\n\n#dsa #unionfind #graphs #codinginterview #leetcode",
+ "beats": [
+  "a1, frame 0: evening golgappa cart with bulbs. Two boys nose to nose, shouting, both gripping one leaf bowl with ONE golgappa in it. Huge speech bubble from Golu: TU JAANTA NAHI MERA BAAP KAUN HAI?! The bowl is tugged left and right in the first second.",
+  "a2: the same bubble flips over to Monu, who shouts the same line back; the bowl is tugged to his side.",
+  "a3: push in on the shining last golgappa; then the golgappa seller pops up between them, finger raised: CHALO, POOCHHTE HAIN! He is calm, the boys freeze.",
+  "b1: the camera climbs from Golu: an arrow shoots up at every name and a portrait lands on the word: PAPA (moustache), TAUJI (bald, white moustache), DADI (white bun, round glasses).",
+  "b2: the camera drops to Monu and climbs his side: MUMMY, NAANI. The Naani portrait has the very same face as the Dadi portrait.",
+  "b3: RUKO! Zoom out: both columns side by side, the two top portraits shake, fly together and become ONE portrait; now both arrows end at her. BHAI BHAI! The two boys' jaws drop.",
+  "b4: big close-up of Dadi: she takes the golgappa from between them and crunches it, the boys small and sheepish below.",
+  "c1: title UNION FIND slams in. The same family, now everybody holds one paper slip with only one name on it (Golu: PAPA, Papa: TAUJI, Tauji: DADI, Mummy: DADI, Dadi: MAIN HI).",
+  "c2: two lights climb from the two boys at the same time, slip by slip, and both arrive at Dadi: SABSE BADA EK = PARIVAR EK, the whole family turns green.",
+  "d1: a second family appears next to them, with another Dadi on top, about 30 people as small faces in two colours; a heart joins one person of each: SHAADI!",
+  "d2: DFS (the pink ball of wool from our maze reel) runs from house to house through BOTH families, one by one, a big counter GHAR 1, 2, 3 ... 30 / 30, the ball is sweating: SABSE DOBARA?!",
+  "d3: the wool is wiped away. ONE fat arrow shoots from the smaller family's Dadi to the bigger family's Dadi; a colour wave runs down and both families have one colour. Counter: 1 TEER.",
+  "e1: worry first: a family where each one stands on the next, a long wobbling chain, LINE LAMBI?! Then the rule: a small family (fewer people, also a step shorter) slides under the top of the big one and this tree gets no taller: CHHOTA, BADE KE NEECHE. The other way round is shown for a moment, one step taller, crossed out.",
+  "e2: a little person hops up a ladder to Dadi in the sky, step counter 1 to 19; beside each step the smallest family that can be this tall: 1, 2, 4, 8 ... 5,24,288. At the top: 10 LAKH LOG, MAX 19 KADAM, and above it a dim step 20 that needs 10,48,576.",
+  "g1, g2: yellow quiz board with six new faces A to F, a counter-free board; the four links A-B, C-D, B-C, A-D snap in one after the other with a sound; KITNE PARIVAR? stays until the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "Golu -> Papa -> Tauji -> Dadi and Monu -> Mummy -> Naani: Golu's dadi and Monu's naani are the same woman, so the boys are (cousin) brothers.",
+   "checked": "Papa and Tauji are her sons, Mummy her daughter: a father's mother is dadi, a mother's mother is naani, their children are cousins, called bhai in Hindi. A made-up story. vertical/cues.py follows both chains and ends at the same person."
+  },
+  {
+   "claim": "Union Find: everybody stores one name (the parent). Two people are in the same group exactly when the topmost person of both is the same.",
+   "checked": "Definition of the disjoint-set forest (CLRS chapter on data structures for disjoint sets; Tarjan 1975)."
+  },
+  {
+   "claim": "Joining two families changes one arrow, whatever their size.",
+   "checked": "vertical/cues.py: families of 18 and 12 joined, exactly one entry of the parent list changes (after asking up to both tops)."
+  },
+  {
+   "claim": "DFS would have to go to everybody again after the marriage.",
+   "checked": "DFS keeps no structure that can be joined: to answer again on the changed graph it runs again and visits every person of the group (30 of 30 in the picture)."
+  },
+  {
+   "claim": "If the smaller family always goes under the bigger one, 10 lakh people never need more than 19 steps to the top.",
+   "checked": "A person gets one step deeper only when the family at least doubles, so height <= floor(log2 n); log2(1,000,000) = 19.93, so 19. cues.py builds the worst case with 524,288 people: height exactly 19; 20 would need 1,048,576. Random joins for n = 1 to 399 never exceed the bound."
+  },
+  {
+   "claim": "Quiz: six people, links A-B, C-D, B-C, A-D: 3 families are left.",
+   "checked": "cues.py, with Union Find and separately with DFS: ABCD, E, F = 3. The fourth link joins nobody new, A and D already have the same elder."
+  }
+ ]
+}
