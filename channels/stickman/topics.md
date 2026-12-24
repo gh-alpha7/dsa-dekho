@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [story] Liliput Gang challenges Somwaar Singh; his chai is the size of their swimming pool
 - [story] Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line
 - [loop] Ek Dandi falls over like a domino, rolls round the edge of the screen and stands up where he began
 - [loop] Two stickmen chase each other through a round space station; the one in front is also the one behind
@@ -32,3 +31,4 @@
 - [silent] The sum 5 > 1: the 5 bursts into five fighters, Ek Dandi (the 1) turns sideways and is gone, they hit each other until it reads 5 < 1; then a dog finds him by nose and the five play fetch with him (013)
 - [story] Uncle Gyaani freezes a wedding sweet queue; a small boy only asks "phir kya hua?", each question melts a guest and freezes Uncle a bit more, until the story reaches this very wedding and he must say "pata nahi"; then the boy gives the same advice himself and eats alone (014; reviewer: leave Uncle Gyaani's ice alone for a while)
 - [loop] Picture inside a picture: Cap laughs at a tiny man in his magnifying glass and gets a flick from a giant finger; pull back to Moustache, then to a cook who wears a saucepan as a helmet, then to the giant who lifts it off: Cap himself; TAPLI KA KARMA (015)
+- [story] Liliput Gang challenges Somwaar Singh one day too late (Monday was yesterday), falls into his chai, takes it for a pool and drinks it empty; bina chai ke har din Somwaar hai; at the second glass eleven are full and the twelfth only drinks coffee (016)

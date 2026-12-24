@@ -1,0 +1,28 @@
+{
+ "title": "Oye Pehelwan! Dum Hai Toh Hum 12 Se Lad! | Somwaar Singh vs Liliput Gang",
+ "topic": "Twelve matchbox-size men challenge Somwaar Singh, one day too late: Monday was yesterday. They fall into his glass of tea, take it for a swimming pool and drink it empty, and without tea every day is Monday for him. Then the second glass comes",
+ "answer": "Hari topi wala",
+ "caption": "Oye pehelwan! Dum hai toh hum 12 se lad! 👊☕\n\nSomwaar Singh sirf Monday ko kamzor hota hai. Ya phir...? 😂\n\nIn 12 mein se ek ne chai ki ek boond bhi nahi pi. Uski topi ka rang kya tha? 👇\n\nUs dost ko bhejo jiska bina chai ke har din Monday hota hai.\n\n#stickman #animation #chai #monday #hindicomedy",
+ "beats": [
+  "Set: a bright morning at a tea stall. We are down on a yellow wooden table, at the height of a matchbox. On the table: a ribbed glass full of steaming tea, taller than four of the men, a steel spoon that lies across a sugar cube like a seesaw, one round biscuit. On the wall, outside the picture until b2, hangs a big tear-off calendar. The Liliput Gang: twelve tiny black stickmen, the leader with a yellow paper crown, the others in coloured caps, exactly one of them green. Behind the table, as high as a mountain: Somwaar Singh, huge moustache, cape, enormous arms",
+  "a1 Cover: twelve tiny men in fighting stance with toothpicks and one matchstick, in front of a glass that is taller than all of them, and over them the giant with his moustache, who looks for them in the wrong place, over their heads. Words: 12 vs 1. The leader stands on the sugar cube and roars. They are dead serious and have no idea how small they are",
+  "a2 The giant looks left, looks right, nobody there. Then he looks down. His face sinks to the edge of the table until his eyes fill the picture",
+  "b1 The leader explains to his men: on Mondays this man's power is zero. ATTACK! They run along the table: a matchstick as a battering ram against his little finger, TOK, it breaks; toothpicks, tik tik tik; two men box his fingernail. The giant watches it with his head on one side, touched",
+  "b2 'But Monday was yesterday!' He points at the calendar, all twelve heads turn: MANGALWAR (Tuesday). Silence, one drop of sweat. The gang has backed off onto the end of the spoon. He laughs and slaps the table: his hand hits the other end of the spoon, and it throws all twelve through the air in one high arc, plop, plop, plop, into the tea",
+  "c1 Inside the glass: they scream, splash... and stop. It is warm. It is a swimming pool! Music. Somersaults from the edge of the glass, backstroke, the biscuit, which the slap has thrown in as well, floats like a raft, and the one in the green cap climbs on it. Outside the giant has turned his back and looks for the tea seller",
+  "c2 The leader tastes it. Sweet too! They all drink, the tea sinks like in a bathtub, the bellies become balls. Only the one in the green cap sits on the biscuit raft with folded arms, mouth shut, and turns his head away. Outside the giant's big hand already feels its way back to the glass, nearer and nearer",
+  "d1 The giant turns back to his glass: empty. 'My tea?!' The moustache drops, the arms shrink like balloons with the air let out, the cape hangs, his head falls on the table, THUD, everything jumps",
+  "d2 With his cheek on the table: 'But today is Tuesday.' d3 The leader, round as a ball, in the empty glass: WITHOUT TEA EVERY DAY IS MONDAY! They have won, by accident. The round ones jump and cheer at the bottom of the glass, too fat to climb out",
+  "e1 A shadow falls over the glass. The tea seller: 'Here, wrestler, your second tea!' A brown waterfall comes down on them, they whirl up with the tea to the rim. The giant smells it: moustache up, arms up, bigger than ever. He takes the glass and lifts it to his mouth",
+  "e2 The leader: 'Quick, drink! Or he will drink US!' They try, but not one more drop goes in, the cheeks are full, one burps. All eleven round ones turn slowly to the only thin one, in the green cap, on his biscuit",
+  "e3 Green cap, shy: 'I only drink coffee.' Behind him the giant's lips come nearer, pointed for the first sip. The leader slaps his hand to his forehead. Picture out before the lips touch the glass"
+ ],
+ "facts": [
+  {"claim": "The twist follows from the known weaknesses in characters.md: Somwaar Singh is the strongest man alive except on Mondays; the Liliput Gang never notices how small it is and is beaten by everyday things", "check": "b1 states the Monday rule, b2 shows MANGALWAR on the calendar, d3 says that a day without tea counts as a Monday for him. A cartoon rule, not a claim about tea"},
+  {"claim": "Exactly one of the twelve does not drink, and he wears the only green cap (answer to the caption question)", "check": "One colour list with one green in scene.tsx; he is thin in every scene after c2 while the eleven others are round, and says himself in e3 that he only drinks coffee"},
+  {"claim": "There are twelve men", "check": "One list of twelve; all twelve are in the picture on the cover, in the air and in the glass"},
+  {"claim": "Different from episode 011, the last one with the Liliput Gang", "check": "There, without words, they tie up a sleeping giant and his sneeze ties them up. Here the giant is awake and friendly, there is dialogue, and they win by accident because they drink his tea"},
+  {"claim": "Different from episode 001 with Somwaar Singh", "check": "There the date changes to Monday and he falls asleep in the fight. Here Monday is over, the gang came on the wrong day, and tea is the reason he falls"},
+  {"claim": "Original characters, no brands, nobody is hurt or swallowed", "check": "All drawn in code; the picture ends before the lips touch the glass"}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after caption and beat edits: 12 men, one green, Monday/Tuesday right, one answer; build must show the biscuit fly in with the men and keep green cap's mouth shut",
+  "files": "1cf9c97034c799d8"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: creeping hand fixes the flat spot in c2, caption keeps the twist; build must make the hand big and let the coffee line land last",
+  "files": "1cf9c97034c799d8"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: calendar gone from the pour, head stays on the body, captions, spelling, 12 men and one green cap right; minor: faint band in the tea at 35.5 s",
+  "files": "02edc8e370b05c04"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover works, new shot on every line, lips come down to the last frame, -14.1 LUFS, no gaps; minor: failed drinking reads as bobbing, opening holds until the giant reacts",
+  "files": "02edc8e370b05c04"
+ }
+}
