@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "छोटू, मुँह खोल! मिट्टी खाई है ना?",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, bossy big sister playing detective, quick"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "संभलकर! ऐसे ही एक मुँह में, पूरा आसमान निकला था!",
+  "gap": 0.25,
+  "style": "old grandmother voice, amused, then a secret full of wonder, lively natural pace"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "दोस्त बोले, यशोदा मैया! कृष्ण ने मिट्टी खाई है!",
+  "gap": 0.2,
+  "style": "old grandmother voice, lively storyteller, playing children who tell on a friend"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "और कृष्ण बोले, मैंने नहीं खाई?",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, giggling, guessing the answer"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "हाँ! बोले, सब झूठे हैं। मेरा मुँह देख लो!",
+  "gap": 0.3,
+  "style": "old grandmother voice, laughing, playing an innocent child, natural pace"
+ },
+ {
+  "id": "c1",
+  "who": "mithi",
+  "say": "फिर? मुँह में मिट्टी थी?",
+  "gap": 0.45,
+  "style": "tiny high sweet childlike voice, hushed, holding her breath"
+ },
+ {
+  "id": "c2",
+  "who": "dadi",
+  "say": "मैया ने झाँका, तो चाँद, तारे, पहाड़, समंदर!",
+  "gap": 0.3,
+  "style": "old grandmother voice, quiet, growing wonder, not slow"
+ },
+ {
+  "id": "c3",
+  "who": "dadi",
+  "say": "और उसी में अपना गाँव। और वहाँ, खुद यशोदा मैया!",
+  "gap": 0.3,
+  "style": "old grandmother voice, whispering the biggest surprise"
+ },
+ {
+  "id": "c4",
+  "who": "mithi",
+  "say": "वो डर गईं?",
+  "gap": 0.4,
+  "style": "tiny high sweet childlike voice, small and worried"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "हाँ। फिर सब भूलकर, अपने लल्ला को गोद में उठा लिया।",
+  "gap": 0.5,
+  "style": "old grandmother voice, slow, very tender"
+ },
+ {
+  "id": "e1",
+  "who": "mithi",
+  "say": "छोटू, अब तू दिखा! <gasp> दादी! ये तो मेरा गुड़ है!",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, commanding, then a shocked discovery"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "<laugh> मुझे तो तुम दोनों में पूरी दुनिया दिखती है।",
+  "gap": 0.9,
+  "style": "old grandmother voice, warm laugh, then deeply loving"
+ }
+]
