@@ -1,0 +1,60 @@
+{
+ "title": "One Egg Is Chained. Who Falls Faster?",
+ "topic": "Two eggs over frying pans, one drags a chain that hangs from a roof beam: the chained one falls faster and is saved, a 10x heavier chain makes it faster still, and with the chain let go at the top it is a tie",
+ "answer": "Green",
+ "caption": "One egg falls free. One egg drags a chain that is hooked to a beam. Bet before you watch 🥚⛓️\n\nEach link that comes to rest passes its energy on to the part that is still falling. Less and less chain moves, so it gets faster and faster. A heavier chain has more to give. Let go of the hook and the trick is gone.\n\nBungee jumpers get this too: before the rope pulls tight, a heavy rope makes them speed up more than a plain fall would.\n\nA computer simulation in slow motion: 2 metre chain, 60 gram egg, no air, no friction in the links before the finish line. A real chain rubs a little, so its lead would be smaller. Don't try it with your breakfast 🍳\n\nLast round: 3 eggs, each on a chain. All 3 eggs drop at the same moment, but only one ends up in the pan. Which colour? Look closely at the beam and comment it 👇\n\n#physics #chain #simulation #satisfying #oddlysatisfying",
+ "beats": [
+  "look: a cosy kitchen, teal tiles, a thick wooden beam near the top, a stove with two hot frying pans and small blue flames at the bottom, a checkered finish line in the air between them. Eggs with little faces (big eyes, tiny mouth). A wooden clip on the beam holds each egg. The yellow egg is also tied to a steel chain: the chain hangs down in a long U and its other end sits on a hook in the beam. The pink egg has no chain",
+  "0-1.75 s: 1 EGG DRAGS A CHAIN / WHO FALLS FASTER? Both eggs are already falling in the first frame, side by side, slow motion, scared faces looking down at the pans. The chain rolls straight behind the yellow one, a soft rising note for every link that comes to rest",
+  "1.75-2.55 s: the picture freezes when the first one touches the line: it is the chained one. THE CHAINED ONE!? A bracket shows the lead: 17 CM AHEAD",
+  "2.55-4.1 s: it runs on. The chain pulls tight just below the line, the yellow egg flips over and dangles, dizzy but safe. The pink egg drops into the pan: splat, sizzle, a fried egg with a grumpy face. FASTER. AND NOT FRIED.",
+  "4.1-7.0 s: a swipe to the next kitchen, fresh eggs, a fat chain drops onto the hook: 10X HEAVIER CHAIN / SLOWER NOW? Clips tremble and open, both fall",
+  "7.0-7.9 s: freeze at the line: NO. EVEN FASTER! 38 CM AHEAD",
+  "7.9-9.0 s: it runs on: the chained egg is thrown back up by its chain, dizzy; the pink one is fried again",
+  "9.0-13.6 s: HOW? Close-up of one chain in extreme slow motion. The links glow by how fast they move, from grey over orange to yellow. On the hook side link after link comes to rest and turns grey, with a ring of light and a note each time; on the egg side fewer and fewer links move, brighter and brighter. A LINK THAT STOPS / SPEEDS UP THE REST. A big dotted ghost egg next to it, PLAIN FALL, starts level and is left behind more and more",
+  "13.6-16.8 s: the hook on the beam is swapped for a clip like the ones that hold the eggs: NOW LET GO OF / THE CHAIN TOO. The clips open together. The same fat chain now falls along with its egg, still in its U shape, all links glow alike. CHAIN FALLS TOO / STILL FASTER?",
+  "16.8-17.5 s: freeze at the line: exactly level. TIE! / NO HOOK, NO BOOST",
+  "17.5-18.6 s: chain and both eggs clatter into the pans. Two fried eggs, one with a heap of chain on top of it",
+  "18.6-23.2 s: three eggs, three chains, three hot pans: coral with a thin chain, green with the fattest chain of all, blue with the fat chain. 3 EGGS. 1 GETS FRIED. / WHICH COLOUR? The trap is on the beam: the green egg's chain is held by a clip, not by a hook. The clips tremble, then open, and for two seconds all fall in extreme slow motion, almost level; green's chain comes off the beam. The picture never shows who gets fried",
+  "23.2-23.5 s: a fast swipe to the side leads straight back to the two falling eggs of the first frame"
+ ],
+ "sound": "No voice. Soft warm pad, light kitchen groove. Each link that comes to rest plays a kalimba note, one step higher each time, closer and closer together, thinned where they get too fast. A bell at the line, a pan clang and a sizzle for each fried egg.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: a 2 m chain of 32 stiff links (point masses joined by rods that never stretch), one end on a hook, a 60 g egg on the other end, held at the same height 24 cm to the side, let go from rest. Gravity 9.81, no air, no friction in the joints before the line. The plain egg is an exact free fall.",
+   "checked": "vertical/sim.py (Runge-Kutta 4, step 1/20000 s, rod forces solved exactly each step). Half the step gives the same result to 0.02 cm, energy kept to better than 1 part in a billion until the line. vertical/cues.py stops the build if a result below is not so."
+  },
+  {
+   "claim": "The chained egg is faster. Finish line 1.86 m below the start. Light chain (130 g): it crosses after 0.586 s, the plain egg after 0.616 s; at the freeze it is 17 cm ahead.",
+   "checked": "python3 vertical/cues.py: 17.3 cm. With 24 or 48 links 16.2 and 18.0 cm, with the egg 12 or 40 cm from the hook 14.7 and 18.9 cm, with some friction in the joints (c0 = 0.0005) 11.4 cm. Always ahead."
+  },
+  {
+   "claim": "10X heavier chain (1.3 kg): even faster, 38 cm ahead.",
+   "checked": "python3 vertical/cues.py: crosses after 0.550 s, 37.7 cm ahead, falls with 42.4 km/h; the plain egg has 9.81 x 0.5498 = 5.39 m/s = 19.4 km/h at that moment. With 24 to 48 links 35.8 to 39.0 cm and 40.9 to 42.9 km/h; with the same friction 34.5 cm."
+  },
+  {
+   "claim": "A real effect: an object tied to a hanging folded chain falls faster than a free one.",
+   "checked": "Heck, Uylings, Kedzierska, Understanding the physics of bungee jumping, staff.fnwi.uva.nl/a.j.p.heck/Research/art/BungeeJumping.pdf: a wooden block on a chain, filmed at 300 frames a second, lands before the free block, accelerometer above g. Chain alone: Tomaszewski, Pieranski, Geminard, arxiv.org/abs/physics/0510060 (experiment and simulation); Wong and Yasui, arxiv.org/abs/physics/0508005 (Calkin and March: faster than free fall, energy is kept)."
+  },
+  {
+   "claim": "A link that stops speeds up the rest: links that come to rest on the hook side pass their energy on to the part still moving.",
+   "checked": "The hook does not move, so it does no work: the energy of chain and egg together stays the same (checked in sim.py). The part on the hook side has almost no motion energy (it only wobbles a little), so nearly all of it sits in the shorter and shorter moving part. In the close-up each link glows by its simulated speed, and rings when its speed drops to about a third of its highest (13 links)."
+  },
+  {
+   "claim": "Bungee jumpers get this too, before the rope pulls tight, with a heavy rope.",
+   "checked": "Same paper by Heck et al.: with the mass of the rope counted, the jumper's acceleration is greater than g before the rope is stretched; measured with models and an accelerometer."
+  },
+  {
+   "claim": "If the chain is let go at the top at the same moment it is a tie.",
+   "checked": "Chain and egg start at rest and only gravity acts, so every part falls the same way and the rods pull on nothing. sim.py with hook=False: line after 0.6158 s, the same as the plain egg, for the 1.3 kg and the 2.6 kg chain."
+  },
+  {
+   "claim": "Closing question: only green gets fried.",
+   "checked": "The pans are 2.9 m below the start, the chains are 2 m long. Coral and blue hang on hooks: in sim.py their eggs never get lower than 2.0 m (cues.py stops the build otherwise). Green's 2.6 kg chain is on a clip that opens too, so nothing holds it: it falls freely (sim.py: line after 0.6158 s, like a plain egg) and reaches the pan. The fattest chain is the trap, because in round 2 the heavier chain was the winner."
+  },
+  {
+   "claim": "Chosen or exaggerated",
+   "checked": "Slow motion, different in each round (about 3 to 4 times until the line, close-up about 6.5 times, last round about 10 times). Links may pass through each other and the eggs are drawn bigger than real ones. After the line friction is added in the joints so the egg calms down. The egg would break when the chain pulls tight; here it only gets dizzy. What happens in the pans, the faces, the clips and the ghost egg's outline are drawn."
+  }
+ ]
+}

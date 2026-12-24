@@ -1,0 +1,22 @@
+{
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "after the fixes: open bet in frame 0, new question each round, speed tags gone; HOW? at 9 s is the first place to leave",
+  "files": "5e1dfcabd8bd4b82"
+ },
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "after the one round of fixes: numbers, tie, 13 links and closing answer Green confirmed with an own simulation (an earlier re-ask failed only because the fix had not been saved)",
+  "files": "5e1dfcabd8bd4b82"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "text in the safe area, spelling and 17 / 38 cm right, no broken frames; small: PLAIN FALL close to the ghost egg",
+  "files": "b4080b7c6d9bb29b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "cover works, clear without sound, no dead stretch, -14.4 LUFS; small: faces flicker calm for a moment as the clips open",
+  "files": "b4080b7c6d9bb29b"
+ }
+}
