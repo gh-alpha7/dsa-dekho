@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [graph 7] Minimum Spanning Tree (Kruskal): light all villages with the least wire; take the cheapest wire unless both ends are already connected. Link: Union Find answers "already connected?"
 - Merge Sort: two sorted queues joining into one (dropped 2026-12-23 after two scene rounds: hook "shaadi ki photo mein Fufaji gayab" and all numbers passed, but the script ran 63.9 s with the real voice, limit 55, and sagged when explaining how the two lines got sorted. Next time: measure the voice before asking reviewers, about 640 characters in all, and go from the 6 naap straight to 1024 guests, 5 lakh against under 10 hazaar)
 - [graph 8] Prim: the same wires, but growing from one village. Link: Dijkstra's heap, with one change: distance to the TREE, not from the start
 - [graph 9] Number of Islands: puddles on the terrace after rain, count them. Link: a grid is a graph too, each new puddle is one BFS or DFS
@@ -34,3 +33,4 @@
 - 015 Topological Sort (robot wears chaddi over pant: 8 clothes with waiting numbers, only a 0 may join the line, coat last)
 - 016 Linked List cycle (groom on a scooter overtakes you in the fog twice, same shout: the road is a ring, the wedding is in the middle; gap 4-3-2-1-caught, slow and fast pointer)
 - 017 Union Find (two boys fight over the last golgappa, "tu jaanta nahi mera baap kaun hai", the seller asks upwards: Golu's dadi is Monu's naani; one arrow joins two families, max 19 steps for 10 lakh; caption says Graph Series #5, the next graph reel is #6)
+- 018 Minimum Spanning Tree, Kruskal (Kanjoos Kaka beats the computer: ten huts at night, shortest wire first, "FAALTU!" when both are already joined; a tie at 10 villages, 83 lakh years at 20; "light band karo, bill aayega!"; caption says Graph Series #6, the next graph reel is #7)

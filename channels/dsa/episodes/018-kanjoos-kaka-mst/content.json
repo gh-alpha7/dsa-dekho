@@ -1,0 +1,60 @@
+{
+ "title": "Kanjoos Kaka Ne Computer Ko Hara Diya | Kruskal (Minimum Spanning Tree)",
+ "topic": "Minimum Spanning Tree (Kruskal)",
+ "answer": "7",
+ "caption": "Kanjoos Kaka ne computer ko hara diya! 😂 10 gaon tak bijli, sabse kam taar mein. Taar seedhi, gaon se gaon. 9 taar se jodne ke tareeke? 10 crore. Kaka ne saari taarein chhoti se badi line mein rakhi aur bas 12 uthayi: 9 lagi, 3 FAALTU.\n\n10 gaon pe computer bhi wahi jawab de deta hai. Par 20 gaon pe, agar har tareeka check kare (100 crore har second), toh 83 lakh saal! Computer kamzor nahi, tareeka dheema hai. Kaka ka rule usi computer pe chalao, toh palak jhapakte hi jawab.\n\nYahi hai Kruskal. Sabse chhoti taar uthao. Dono gaon pehle se jude hain? Faaltu. Nahi? Laga do. \"Pehle se jude hain?\" ka jawab deta hai Union Find: dono ki dadi ek, toh taar faaltu.\n\nSabse chhoti hi kyun? Do alag hisson ko jodne ke liye ek taar toh lagegi hi, toh unke beech ki sabse chhoti hi lagao.\n\nAb tum: 4 gaon A B C D. Taarein: A-B 1 km, B-C 2 km, A-C 3 km, C-D 4 km, B-D 5 km. Kaka kul kitne km taar lagayenge? Comment karo 👇\n\nUs dost ko bhejo jo party ka bill bhi calculator se baant-ta hai.\n\nGraph Series #6. Yaad hai? Station se poora shehar hawa mein utha diya tha, ghar ka sabse tez rasta khud tan gaya. Wo kaunsa algorithm tha?\n\n#dsa #kruskal #graphs #codinginterview #leetcode",
+ "beats": [
+  "a1, frame 0: orange sunburst. Kanjoos Kaka (huge face, red turban, big white moustache, one gold tooth) grins and hugs a reel of wire; next to him an old computer with a crying face, smoke puffs and a small white flag. Big title KANJOOS KAKA VS COMPUTER. The computer shakes and Kaka laughs in the first second.",
+  "a2: night map from above, ten dark huts pop up one by one, each a different colour. Chip: 10 GAON.",
+  "a3: the computer in the middle tries complete networks: a different set of 9 wires flashes on the map many times a second, the counter runs up to 10,00,00,000 TAREEKE on the words 'das crore'.",
+  "a4: Kaka's big face slams in over the map and shouts CHHOTI TAAR DE!",
+  "b1: a tray at the top shows the wires sorted by length: 20, 21, 22, 25, 28, 31 ... (km). The first, 20, lights up and is laid between its two huts, which now share one colour.",
+  "b2: 21, 22, 25, 28 are laid one after another, the whole joined group takes one colour each time.",
+  "b3: camera zooms to three huts already joined in a chain; the 31 km wire tries to join two of them and closes a loop, question mark.",
+  "b4: Kaka close-up shouts FAALTU! and the wire is snipped and flies off.",
+  "c1: same three huts, one ring is drawn around the joined group: EK HI GROUP = FAALTU. Then the link to the Union Find reel: Dadi with the white bun pops up on top of the group and two arrows climb from the two huts to her; chip UNION FIND.",
+  "c2: fast forward: 33, 35, 36 are laid, colours melt together.",
+  "c3: 40 and 42 are thrown away, one on each FAALTU!, Kaka's face shakes.",
+  "c4: the last wire, 43, joins the last two parts: 9 TAAR. The switch is pressed and light runs along the wires from hut to hut until all ten glow.",
+  "d1: two small maps under each other, COMPUTER (10,00,00,000 checks) and KAKA (12 taar uthayi): the same nine wires, both 263 KM. Stamp: BARABAR. Score 0 - 0.",
+  "d2: 20 GAON. Left half Kaka: his 19 wires zip in on a real 20 village map, he puts his feet up, KAAM KHATAM. Right half: the computer checks every way, grows a long white beard and cobwebs while the counter runs to 83,00,000 SAAL (chip: 100 CRORE CHECK / SECOND). The scoreboard flips: KAKA 1, COMPUTER 0. This is the win the hook promised.",
+  "d4: the ten huts in two parts, blue and orange, all 16 possible wires between the parts shown dotted; the shortest one glows and stays, the others fall away.",
+  "d5: title KRUSKAL slams in over the glowing map, then MINIMUM (sabse kam) SPANNING (sab jude) TREE (koi gol chakkar nahi).",
+  "e1: Kaka runs to the switch: BAS BAS! Click, everything is black, only his eyes blink: BILL AAYEGA!",
+  "g1, g2: yellow quiz board, four huts A to D and the five wires A-B 1, B-C 2, A-C 3, C-D 4, B-D 5, popping in with a sound; KUL KITNE KM? stays until the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "Ten villages can be joined with nine wires in 10 crore ways (any two villages may be joined directly).",
+   "checked": "Cayley's formula n^(n-2) = 10^8 (Cayley 1889). A C program also went through all 100,000,000 Pruefer codes, one per tree."
+  },
+  {
+   "claim": "Kaka's nine wires (263 km) are the best of all 10 crore.",
+   "checked": "The same C program computed the length of every one of the 10 crore trees: minimum 263, reached by exactly one tree, the one Kruskal finds. Village coordinates and wire lengths are in vertical/cues.py."
+  },
+  {
+   "claim": "Kaka picks up 12 of the 45 possible wires in order of length; 9 are laid, 3 are thrown away (31, 40 and 42 km).",
+   "checked": "vertical/cues.py runs Kruskal with a real Union Find and asserts it. 45 = 10*9/2. Sorting all 45 lengths comes first."
+  },
+  {
+   "claim": "20 villages, 100 crore checks per second: about 83 lakh years.",
+   "checked": "20^18 = 2.62e23 trees / 1e9 per second = 2.62e14 s = 8.31 million years = 83 lakh. This is for checking every way one by one, which is what the engineer in the story does."
+  },
+  {
+   "claim": "With 20 villages Kaka's rule is finished at once.",
+   "checked": "vertical/cues.py runs the same Kruskal on 20 villages: 190 wires to sort, 19 laid, well under a second even in Python. The computer loses because it checks every way, not because it is a computer; the caption says so."
+  },
+  {
+   "claim": "For any two parts, the shortest wire between them belongs in the best network.",
+   "checked": "Cut property of minimum spanning trees (CLRS, chapter Minimum Spanning Trees; Sedgewick and Wayne, Algorithms 4.3). In the picture the parts are the ones left before the last wire: 2 and 8 villages, 16 wires between them, the shortest is 43 km."
+  },
+  {
+   "claim": "Two villages are already connected exactly when Union Find gives both the same topmost elder.",
+   "checked": "Definition of the disjoint-set structure (CLRS); shown in DSA 017 with Dadi."
+  },
+  {
+   "claim": "Quiz: A-B 1, B-C 2, A-C 3, C-D 4, B-D 5: total 7 km.",
+   "checked": "Kruskal takes 1, 2, skips 3 (loop A-B-C), takes 4, stops with three wires: 7. cues.py also tries every set of three wires: 7 is the minimum and it is unique."
+  }
+ ]
+}

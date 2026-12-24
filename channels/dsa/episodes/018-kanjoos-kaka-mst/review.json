@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS on the second round: tie at 10, win at 20 villages, 83 lakh years and quiz 7 all re-computed",
+  "files": "1682ad2d2f64ce1d"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS on the second round: win now visible at 20 villages, c1 works without the earlier reel",
+  "files": "1682ad2d2f64ce1d"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS on the rebuilt video: text inside the area, all numbers re-computed, captions on time; flag and strike lines fixed",
+  "files": "3cbb4c7cd2e71515"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS on the rebuilt video: frame 0 works as cover, picture changes on every line, -14.3 LUFS, no dead time",
+  "files": "3cbb4c7cd2e71515"
+ }
+}
