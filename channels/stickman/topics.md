@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [silent] Spaceship boarding fight; somebody leans on the gravity switch: floor, ceiling, floor
 - [story] Liliput Gang challenges Somwaar Singh; his chai is the size of their swimming pool
 - [story] Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line
 - [loop] Ek Dandi falls over like a domino, rolls round the edge of the screen and stands up where he began
@@ -16,6 +15,7 @@
 - [story] Shadow boxing: a hero's own shadow starts dodging, then asks for overtime
 - [story] Lights go out in the middle of a fight; when they come back everyone is holding the wrong thing
 - [story] A fight in a library where every sound costs a point, and the squeaky shoe decides it
+- [silent] Spaceship boarding fight; somebody leans on the gravity switch: floor, ceiling, floor (dropped at the scene review, facts. Idea passed the hook review: fight starts on the ceiling, everybody falls at each press of a pedal; a strapped-in passenger shakes the whole ship because no chutney comes out of his bottle, the cap was closed all along. The end broke its own rule: tipping the bottle in normal gravity failed, but bottle upright + gravity up worked, which is the same thing. Next time: no 'too thick' drop; after the cap comes off the bottle still stands upright, by habit he presses the pedal instead of tipping it, and the chutney falls up to the ceiling. Ask 'is video mein pedal kitni baar daba?')
 ## Done
 - Somwaar Singh beats ten villains, then the calendar turns to Monday (001)
 - Captain Jugaad fights with an umbrella, a pressure cooker lid and a chappal (002)
