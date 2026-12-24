@@ -1,0 +1,30 @@
+{
+ "title": "Robot Ne Chaddi Pant Ke Upar Pehen Li | Topological Sort",
+ "topic": "Topological Sort",
+ "answer": "3",
+ "caption": "Robot ko bola: tayyar ho ja! Usne chaddi pant ke UPAR pehen li, aur moze jooton ke upar. 🤖🩲\n\n8 kapde, 40,320 order, aur in 8 niyamon se sahi sirf 192. Tareeka: har kapde pe likho ki pehle kitne kapdon ka intezaar hai. Jiska 0, wahi line mein. Ek pehno, uske aage walon ka number ek kam karo. Yahi hai Topological Sort: BFS wali line, bas 0 hue bina entry nahi. College ke subjects ka order (pehle ye, phir wo) bhi aise hi nikal sakta hai.\n\nAb tum: sirf chaddi, pant, moze, joote. Niyam wahi: chaddi se pehle pant nahi, aur pant aur moze dono se pehle joote nahi. Pehenne ke kitne sahi order? Number comment karo 👇\n\nUs dost ko bhejo jo tayyar hone mein sabse zyada time lagata hai 😄\n\nGraph Series #4. Yaad hai? Jis algorithm mein jo sabse paas, wo pehle pakka hota tha, uska naam kya tha?\n\n#dsa #topologicalsort #graphs #codinginterview #leetcode",
+ "beats": [
+  "a1, frame 0: a big proud robot stands in a room, yellow chaddi with hearts worn OVER the blue suit pants and belt, green striped socks pulled OVER the shoes. Headline chip: ROBOT, TAYYAR HO JA! In the first second he strikes a hero pose and the chaddi is stretched and snaps.",
+  "a2: camera drops to the feet, the socks over the shoes wiggle, a red cross stamps.",
+  "a3: the robot's outfit changes about 14 times very fast (real orders out of the list, every later garment is drawn over the earlier ones), counter runs to 40,320 ORDER; then stamp SAHI: SIRF 192, small line '8 NIYAM KE HISAAB SE'; then the dizzy robot under a big SAHI ORDER KAISE?",
+  "b1: dress-up-game board: the robot stands bare in the middle, the eight clothes hang left and right of him, arrows between them (PEHLE YE -> PHIR WO), each gets an empty round badge.",
+  "b2: exactly on the words, badge 0 lands on CHADDI and badge 2 on BELT with its two arrows from PANT and SHIRT lit one after the other; at the end the other badges fill in too: SHIRT 0, MOZE 0, PANT 1, TIE 1, JOOTE 2, COAT 2.",
+  "b3: the three zeros (CHADDI, SHIRT, MOZE) hop into a line on the floor marked LINE.",
+  "c1: chaddi flies on to the robot, its arrow snaps, PANT turns 1 to 0 and jumps into the line.",
+  "c2: shirt goes on, TIE turns 0 and joins, BELT goes 2 to 1, tries to join and is stopped: RUKO, 1 BAAKI.",
+  "c3: moze (JOOTE 2 to 1), pant, then BELT and JOOTE both 0 and both join.",
+  "c4: tie, belt, joote, last the coat; confetti, the robot in a perfect suit, HERO!",
+  "d1: big name TOPOLOGICAL SORT, below it the eight clothes in their final order from left to right.",
+  "d2: the BFS picture (circles, a wave from one to the next, whoever is reached goes straight into the line), then a guard with a barrier marked '0 = ENTRY' drops in front of the same line, the circles become clothes with numbers; a 1 is sent back, a 0 passes.",
+  "g1, g2: quiz board with only CHADDI, PANT, MOZE, JOOTE and their three arrows (CHADDI -> PANT -> JOOTE, MOZE -> JOOTE), NIYAM WAHI, and KITNE SAHI ORDER? It stays on screen until the end."
+ ],
+ "facts": [
+  {"claim": "Eight clothes can be put on in 40,320 orders (spoken 'chaalees hazaar'); with the eight rules shown only 192 are right.", "checked": "python3 vertical/cues.py lists all 8! = 40,320 orders and keeps those that follow CHADDI before PANT, PANT before BELT, SHIRT before BELT, SHIRT before TIE, TIE before COAT, BELT before COAT, MOZE before JOOTE, PANT before JOOTE: 192. The rules are ours (shirt tucked in), therefore '8 niyam ke hisaab se' is on screen and in the caption."},
+  {"claim": "The robot in the hook broke the rules: chaddi after pant, moze after joote.", "checked": "A made-up scene. The picture draws each garment over those put on before it, order SHIRT, TIE, COAT, PANT, BELT, CHADDI, JOOTE, MOZE; vertical/cues.py: not a valid order."},
+  {"claim": "Waiting numbers at the start: chaddi, shirt, moze 0; pant 1 (chaddi); tie 1; belt 2 (pant and shirt); joote 2; coat 2.", "checked": "Number of arrows pointing at each garment (indegree), counted in vertical/cues.py."},
+  {"claim": "Only a garment with 0 enters the line; after each one worn the counts of those behind it drop by one. Order: chaddi, shirt, moze, pant, tie, belt, joote, coat.", "checked": "Kahn's algorithm run in vertical/cues.py; that log drives the picture. After chaddi: pant free. After shirt: tie free, belt still 1. After moze: joote still 1. After pant: belt and joote free. Coat last. Same method: University of Washington CSE 332 (https://courses.cs.washington.edu/courses/cse332/22wi/lectures/cse332-22wi-lec20-TopoSort-Handout.pdf: 'decrement the in-degree of w, if new degree is 0, enqueue it')."},
+  {"claim": "It is the line of BFS with one extra condition: no entry before zero.", "checked": "Oregon State University (https://web.engr.oregonstate.edu/~huanlian/algorithms_course/3-graph/topol.html): 'a simple variant of the BFS algorithm', 'The only change is that the queue should only contain 0-in-degree nodes'. The same page names prerequisites of university classes as a use (caption)."},
+  {"claim": "Quiz: chaddi, pant, moze, joote with the same rules have 3 right orders.", "checked": "vertical/cues.py lists all 24 orders: joote must be last, chaddi before pant, moze anywhere among the first three: MOZE-CHADDI-PANT, CHADDI-MOZE-PANT, CHADDI-PANT-MOZE, each followed by JOOTE."},
+  {"claim": "Caption recall question: the algorithm where the nearest one is fixed first is Dijkstra.", "checked": "Episode 013."}
+ ]
+}

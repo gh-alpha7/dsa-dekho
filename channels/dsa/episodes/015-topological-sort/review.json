@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "All numbers re-run (40,320 / 192 / quiz 3), Kahn steps and BFS link confirmed on two university pages",
+  "files": "89e41e3cfab7512e"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Visual joke in 2 seconds, open question in a3, sendable; build must land KAISE after the 192 stamp and make b3 lively",
+  "files": "89e41e3cfab7512e"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second look after fixes: headlines inside x +-490, arrows and badges clear, numbers and captions match; only minor notes",
+  "files": "e7810581111da3c4"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, every line changes the picture, no stretch over 3 s, clear without sound, -14.6 LUFS, clean ending",
+  "files": "e7810581111da3c4"
+ }
+}

@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [graph 4] Topological Sort: the order of getting dressed, why socks never come after shoes. Link: BFS again, but only those enter the queue who wait for nobody any more (indegree 0)
 - [graph 5] Cycle in a directed graph: "pehle experience lao, phir job milegi"; nobody ever reaches indegree 0. Link: topological sort that gets stuck shows the cycle
 - Linked List cycle: slow and fast runner (dropped 2026-12-23 after two video rounds: script passed with a scooter that overtakes a cycle in fog and comes back from behind; the on-screen turn counter ran one ahead of the moves, so counting along gave 13 instead of 12. Next time: a BAARI number stays up during its own move and the rest after it)
 - [graph 6] Union Find: which of the 1000 baraatis are from the same family, asked only "who is your eldest?" Link: DFS also finds groups, but must start again after every new handshake
@@ -34,3 +33,4 @@
 - 012 Trie (mummy presses P on your phone: a tree of names, every other branch is cut)
 - 013 Dijkstra (lift the whole city by the station: beads and threads, the tight chain is the quickest way home, Mamaji's one-turn route loses by 6 minutes)
 - 014 Big O (Raju presses RUN at 22 and gets the answer at 53, Pinky in 1 second: one row against a square, tallest of 100 crore people)
+- 015 Topological Sort (robot wears chaddi over pant: 8 clothes with waiting numbers, only a 0 may join the line, coat last)
