@@ -1,0 +1,37 @@
+{
+ "title": "Isko Tapli Kisne Maari? Upar Dekho... Aur Upar! | Tapli Ka Karma",
+ "topic": "Loop: a man laughs at a tiny man under his magnifying glass and gets a flick on the head from a giant finger; pull back: the giant laughs, and gets one too; the third giant puts a saucepan on his head as a helmet; pull back, and the giant who takes even that away is the tiny man from the first picture",
+ "answer": "Topi waale ne",
+ "caption": "Jisne maari, usi ko padi! 😂👆\n\nHar tapli ke upar ek aur tapli hai. Aur sabse upar kaun baitha hai? Dhyan se dekho, video khatam hi nahi hoti.\n\nPatila pehenne waale ko tapli kisne maari: moochh waale ne ya topi waale ne? 👇\n\nUs dost ko bhejo jo tapli maar ke bhaag jaata hai.\n\n#stickman #animation #loop #comedy #karma",
+ "beats": [
+  "Silent, 12 s, perfect loop, music at 120 beats a minute, every hit on a beat. Only words on screen: TAPLI KA KARMA (tapli: a playful smack on the head, here with one finger), at the cover and the end. The whole film is one single picture that contains itself: each man looks through a magnifying glass, and in the glass lives the next man, who looks through a magnifying glass, and so on. The camera only ever pulls back. Three men with big expressive heads: CAP (coral cap with a small propeller, a crossed plaster on his forehead, blue room), MOUSTACHE (thick black mop of hair, moustache, square glasses, coral room), COOK (bald on top, a tuft over each ear, yellow kitchen, a saucepan on a hook)",
+  "0.0 Cover: Cap, big, tears of laughter, shoulders shaking, bent over his magnifying glass with the tiny man in it. From the right a gigantic finger, as thick as his arm is long, has come in, bent back behind its thumb, trembling, ready to flick. He has not seen it. Words above: TAPLI KA KARMA. And why does he have a plaster already?",
+  "0.5 TOK! The giant finger flicks his head. Frozen frames, star, head squashed sideways, the propeller on his cap whirls like mad. The laugh is gone. 1.0 eyes right, 1.25 eyes left, 1.5 eyes slowly up...",
+  "1.75-2.6 The camera shoots back: the blue room is a picture inside a magnifying glass, held by a giant with a moustache, who is dying of laughter. It was his finger",
+  "2.6-4.5 Behind him a still bigger finger creeps in, ready. 3.25 He stops, looks up: the finger whips out of the picture like a mouse. Nobody there. He looks at us, shrugs, laughs on. The finger creeps back. 4.5 TOK! His glasses jump up, turn over in the air and land crooked on his nose",
+  "5.0-5.85 The camera shoots back again: a still bigger man, the cook in his yellow kitchen, laughing",
+  "6.25-7.5 But this one is clever: he has seen how this goes. He stops laughing, looks up, thinks, takes the saucepan from the hook, 7.0 CLANG, on the head. Helmet! He knocks on it twice, tink tink, smug",
+  "8.0 The next giant finger flicks: DONG! The pan rings, the cook only vibrates and laughs. The finger swells up red, shakes itself and pulls out",
+  "8.5-9.0 While he is still laughing with his eyes shut, the red finger and a thumb come back very quietly, take the pan by its handle and lift it off his head. He notices nothing. 9.5 TOK! The hardest one. 10.0 CLONK: the pan falls back down, over his eyes",
+  "10.0-10.75 The camera shoots back for the third time. Who is this giant? A coral cap, a propeller, a plaster on the forehead, his face quite free in the picture: it is the tiny man from the first picture. The biggest is also the smallest. He laughs, then blows on his red finger (11.0, below the plaster, which stays in sight), and laughs on",
+  "11.4-12.0 From the right a gigantic finger comes in, bent back behind its thumb. That is the first picture again: same pose, same speed, and his own finger is still a little red. The ending causes the beginning: he hits the cook, the cook hits the moustache, the moustache hits him. In the end he has flicked himself"
+ ],
+ "facts": [
+  {
+   "claim": "Cap flicked the cook, who wore the pan (answer to the caption question)",
+   "check": "One ring of three in the code: Moustache flicks Cap at 0.5 s, Cook flicks Moustache at 4.5 s, Cap flicks Cook at 9.5 s. The red finger from the pan is seen on Cap's own hand from 10.3 s on, over the cut, and has faded by 1.5 s. The pan is back on its hook before the cook is seen large again at 5.0 s"
+  },
+  {
+   "claim": "The loop closes exactly",
+   "check": "The picture contains itself: man number n is drawn in the glass of man n+1, man n+3 is man n. The camera pulls back exactly three men in 12 s, all poses have a period of 12 s"
+  },
+  {
+   "claim": "Original characters: three unnamed stickmen; nobody is hurt",
+   "check": "Drawn and synthesised in code. A picture inside a picture is an old idea in public use; no known character, logo or move, no film scene copied. A flick with a finger, stars, a swollen cartoon finger, no blood"
+  },
+  {
+   "claim": "Different from loops 005 and 012",
+   "check": "There a thing flies round and comes back to the same place. Here nothing flies and the camera never returns: it only pulls back, through three sizes of the same joke, each with a different ending (looks round, nearly catches him, helmet)"
+  }
+ ]
+}

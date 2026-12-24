@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after caption and look edits: one answer (Topi waale ne), ring of three and 12 s loop consistent, looks generic; build must show the red finger at 12.0 and 0.0 s, pan return unnoticed",
+  "files": "c4eee1780d212b62"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: strong cocked-finger cover, each pull-back a different joke, caption no longer gives the answer away; build must make cap, propeller and plaster readable by 10.5 s and keep 2.6-4.5 s quick",
+  "files": "c4eee1780d212b62"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Only TAPLI KA KARMA, inside the safe area, all beats at their times, no broken frames; minor: shrug at 3.75 s weak, title tiny for a frame or two while popping",
+  "files": "ced7e333dd6243cc"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new event all the time, clear without sound, no jump at the loop cut, -14.7 LUFS, no gaps; minor: Cap's own red finger mostly behind the rim at the cut",
+  "files": "ced7e333dd6243cc"
+ }
+}
