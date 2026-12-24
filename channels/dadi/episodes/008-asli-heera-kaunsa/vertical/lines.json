@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "dadi",
+  "say": "पाँच में असली हीरा कौन सा? पहचानो!",
+  "gap": 0.15,
+  "style": "old grandmother voice, a playful dare, quick, eyes shining"
+ },
+ {
+  "id": "a2",
+  "who": "mithi",
+  "say": "वो बड़ा वाला! सबसे ज़ोर से चिल्ला रहा है!",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, very sure of herself, quick, excited"
+ },
+ {
+  "id": "a3",
+  "who": "dadi",
+  "say": "अच्छा? फूँक मारकर देखो!",
+  "gap": 0.95,
+  "style": "old grandmother voice, amused, teasing, natural pace"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "काँच पर भाप जमी रही। हीरा झट से साफ़!",
+  "gap": 0.3,
+  "style": "old grandmother voice, lively storyteller, then a delighted surprise"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "ये वाला? ये तो चुप बैठा था!",
+  "gap": 0.25,
+  "style": "tiny high sweet childlike voice, astonished, cannot believe it"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "पता है, क्यों चुप था? रहीम बताते हैं!",
+  "gap": 0.2,
+  "style": "old grandmother voice, eyes shining, making her curious, quick"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "बड़े बड़ाई ना करैं, बड़ो न बोलैं बोल।",
+  "gap": 0.3,
+  "style": "old grandmother voice, reciting a couplet with rhythm, tender, not too slow"
+ },
+ {
+  "id": "c2",
+  "who": "dadi",
+  "say": "रहिमन हीरा कब कहै, लाख टका मेरो मोल।",
+  "gap": 0.35,
+  "style": "old grandmother voice, reciting a couplet with rhythm, tender, not too slow"
+ },
+ {
+  "id": "c3",
+  "who": "mithi",
+  "say": "अच्छा! हीरा अपना दाम खुद नहीं बताता!",
+  "gap": 0.25,
+  "style": "tiny high sweet childlike voice, sudden happy discovery"
+ },
+ {
+  "id": "c4",
+  "who": "dadi",
+  "say": "जो सच में बड़े हैं, वो अपनी तारीफ़ खुद नहीं करते।",
+  "gap": 4.3,
+  "style": "old grandmother voice, quiet, warm, deeply meant"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "अरे! छोटू को गुब्बारा किसने दिया?",
+  "gap": 0.3,
+  "style": "old grandmother voice, pretending not to know, a hidden smile"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "मैं नहीं बताऊँगी, कि मैंने दिया!",
+  "gap": 1.5,
+  "style": "tiny high sweet childlike voice, trying very hard to keep a secret, then it bursts out proudly"
+ }
+]
