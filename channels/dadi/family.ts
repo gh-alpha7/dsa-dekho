@@ -5,7 +5,7 @@ type C2=CanvasRenderingContext2D;type V=[number,number];
 const dot=(c:C2,x:number,y:number,r:number,f:string)=>{c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill();};
 const oval=(c:C2,x:number,y:number,a:number,b:number,f:string,r=0)=>{c.fillStyle=f;c.beginPath();c.ellipse(x,y,Math.max(0,a),Math.max(0,b),r,0,7);c.fill();};
 /** Dadaji sitting: bald top, white moustache, kurta, muffler. sleep 0..1 nods off (draw Z yourself), paper: newspaper in front of him. About 430 tall, foot at x,y */
-export function dadaji(c:C2,x:number,y:number,s:number,o:{t:number,sleep?:number,paper?:boolean,look?:V,smile?:number,kurta?:string,muffler?:string,L?:V,R?:V}){
+export function dadaji(c:C2,x:number,y:number,s:number,o:{t:number,sleep?:number,paper?:boolean,look?:V,smile?:number,kurta?:string,muffler?:string,L?:V,R?:V,open?:number,lift?:number,brow?:number}){/* open: mouth 0..1, lift: moustache rises when he is happy, brow: 1 raised and hopeful */
   const t=o.t,z=o.sleep??0,lk=o.look??[0,0],br=Math.sin(t*(z>.5?1.1:1.8))*(3+4*z),k=o.kurta??'#E8EEF4',mf=o.muffler,hy=-340+br+z*12;
   c.save();c.translate(x,y);c.scale(s,s);
   oval(c,0,-36,176,44,'#F7F2E6');for(const q of [-1,0,1]){c.strokeStyle='#DDD3BD';c.lineWidth=5;c.beginPath();c.moveTo(q*60-40,-60);c.quadraticCurveTo(q*50,-20,q*70+30,-30);c.stroke();}
@@ -14,10 +14,10 @@ export function dadaji(c:C2,x:number,y:number,s:number,o:{t:number,sleep?:number
   c.save();c.translate(0,-262);c.rotate(z*.22+Math.sin(t*1.1)*.03*z);c.translate(0,262);
   c.fillStyle=SKIN2;c.fillRect(-22,hy+48,44,40);for(const d of [-1,1]){dot(c,d*71,hy+4,15,SKIN2);dot(c,d*66,hy-22,20,SILVER);}
   dot(c,0,hy,73,SKIN);c.globalAlpha=.35;oval(c,-22,hy-48,20,9,'#FFFFFF',-.4);c.globalAlpha=1;
-  for(const d of [-1,1]){ln(c,[[d*44,hy-24],[d*18,hy-22-(1-z)*4]],11,SILVER);if(z>.5||((t+1.1)%4.1)<.13){c.strokeStyle=HAIR;c.lineWidth=5;c.beginPath();c.arc(d*28,hy+2,11,.3,Math.PI-.3);c.stroke();}else{oval(c,d*28+lk[0]*7,hy+4+lk[1]*7,9,11,HAIR);dot(c,d*28+lk[0]*7+3,hy+lk[1]*7,3,'#FFFFFF');}
+  for(const d of [-1,1]){ln(c,[[d*44,hy-24],[d*18,hy-22-(1-z)*4-(o.brow??0)*13]],11,SILVER);if(z>.5||((t+1.1)%4.1)<.13){c.strokeStyle=HAIR;c.lineWidth=5;c.beginPath();c.arc(d*28,hy+2,11,.3,Math.PI-.3);c.stroke();}else{oval(c,d*28+lk[0]*7,hy+4+lk[1]*7,9,11,HAIR);dot(c,d*28+lk[0]*7+3,hy+lk[1]*7,3,'#FFFFFF');}
     c.globalAlpha=.3;oval(c,d*48,hy+28,14,9,COL.coral);c.globalAlpha=1;}
-  oval(c,lk[0]*6,hy+20,11,9,SKIN2);const pf=z>.5?Math.sin(t*2.2)*4:0;c.fillStyle='#FFFFFF';c.beginPath();c.moveTo(0,hy+32);c.quadraticCurveTo(26,hy+24-pf,58,hy+42-pf);c.quadraticCurveTo(28,hy+54,0,hy+44);c.quadraticCurveTo(-28,hy+54,-58,hy+42-pf);c.quadraticCurveTo(-26,hy+24-pf,0,hy+32);c.fill();
-  if(z>.5)oval(c,4,hy+54,9,7+pf*.8,'#6A1524');else{c.strokeStyle='#6A1524';c.lineWidth=5;c.beginPath();c.arc(0,hy+44,14,.5,Math.PI-.5);c.stroke();}
+  oval(c,lk[0]*6,hy+20,11,9,SKIN2);const pf=z>.5?Math.sin(t*2.2)*4:(o.lift??0)*15;c.fillStyle='#FFFFFF';c.beginPath();c.moveTo(0,hy+32);c.quadraticCurveTo(26,hy+24-pf,58,hy+42-pf);c.quadraticCurveTo(28,hy+54,0,hy+44);c.quadraticCurveTo(-28,hy+54,-58,hy+42-pf);c.quadraticCurveTo(-26,hy+24-pf,0,hy+32);c.fill();
+  if(z>.5)oval(c,4,hy+54,9,7+pf*.8,'#6A1524');else if((o.open??0)>.1)oval(c,0,hy+52,10+6*o.open!,3+13*o.open!,'#6A1524');else{c.strokeStyle='#6A1524';c.lineWidth=5;c.beginPath();c.arc(0,hy+44,14,.5,Math.PI-.5);c.stroke();}
   c.restore();
   if(mf){c.strokeStyle=mf;c.lineWidth=36;c.lineCap='round';c.beginPath();c.moveTo(-54,-262+br);c.quadraticCurveTo(0,-228+br,54,-262+br);c.stroke();ln(c,[[34,-246+br],[44,-150]],32,mf);for(let i=0;i<3;i++)ln(c,[[32+i*12,-140],[32+i*12,-122]],4,mf);}
   const L=o.L??[-62,-128] as V,R=o.R??[62,-128] as V;
