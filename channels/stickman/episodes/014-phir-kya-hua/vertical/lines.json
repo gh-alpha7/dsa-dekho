@@ -1,0 +1,18 @@
+[
+{"id": "a1", "say": "इस अंकल को हराने के लिए, बस तीन शब्द काफ़ी हैं!", "gap": 0.25, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.12},
+{"id": "u1", "say": "बेटा, मीठा, खाने के बाद खाते हैं!", "gap": 0.95, "voice": "hm_psi", "speed": 1.1},
+{"id": "a2", "say": "इनकी सलाह से, सब जम जाते हैं।", "gap": 0.25, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.15},
+{"id": "u2", "say": "एक लड़के ने, मीठा पहले खा लिया था!", "gap": 0.2, "voice": "hm_psi", "speed": 1.1},
+{"id": "k1", "say": "फिर क्या हुआ?", "gap": 0.3, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.0},
+{"id": "u3", "say": "फिर, उसका पेट दुखा!", "gap": 0.4, "voice": "hm_psi", "speed": 1.08},
+{"id": "a3", "say": "पूछ लो, तो बर्फ़ पिघलती है!", "gap": 0.2, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.15},
+{"id": "k2", "say": "फिर क्या हुआ?", "gap": 0.25, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.0},
+{"id": "u4", "say": "फिर, डॉक्टर आया!", "gap": 0.35, "voice": "hm_psi", "speed": 1.08},
+{"id": "k3", "say": "फिर क्या हुआ?", "gap": 0.25, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.0},
+{"id": "u5", "say": "फिर, उसी डॉक्टर की शादी हुई। आज! यहीं!", "gap": 0.6, "voice": "hm_psi", "speed": 1.08},
+{"id": "k4", "say": "फिर क्या हुआ?", "gap": 0.45, "voice": "hf_alpha", "pitch": 1.22, "speed": 0.95},
+{"id": "u6", "say": "आगे तो, अभी हुआ ही नहीं! पता नहीं!", "gap": 1.05, "voice": "hm_psi", "speed": 1.05},
+{"id": "g1", "say": "शाबाश बेटा! अब गुलाब जामुन मेरा!", "gap": 0.2, "voice": "hm_omega", "speed": 1.15},
+{"id": "k5", "say": "बेटा, मीठा, खाने के बाद खाते हैं!", "gap": 1.5, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.08},
+{"id": "a4", "say": "अंकल से ही सीखा है!", "gap": 1.1, "voice": "hf_alpha", "pitch": 1.22, "speed": 1.05}
+]

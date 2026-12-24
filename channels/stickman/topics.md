@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [story] Uncle Gyaani freezes a whole wedding queue; a small kid asks him "phir kya hua?" until he freezes himself
 - [loop] A giant looks down at a tiny stickman through a lens; pull back, and a bigger giant is looking at him through a lens; pull back to the first picture
 - [silent] Spaceship boarding fight; somebody leans on the gravity switch: floor, ceiling, floor
 - [story] Liliput Gang challenges Somwaar Singh; his chai is the size of their swimming pool
@@ -32,3 +31,4 @@
 - [silent] Liliput Gang ties a sleeping giant down with 14 threads; the leader plants a feather as victory flag on his nose; the sneeze winds all twelve into a ball of thread, and a cat has seen it (011)
 - [loop] A toy sucker dart flies a hair above a man who bends for a coin and never notices it; pan, bell and lamp send it back, and the bell is what drops the coin again; BAAL BAAL BACHA (012; reviewer: the next [loop] must not be a returning projectile)
 - [silent] The sum 5 > 1: the 5 bursts into five fighters, Ek Dandi (the 1) turns sideways and is gone, they hit each other until it reads 5 < 1; then a dog finds him by nose and the five play fetch with him (013)
+- [story] Uncle Gyaani freezes a wedding sweet queue; a small boy only asks "phir kya hua?", each question melts a guest and freezes Uncle a bit more, until the story reaches this very wedding and he must say "pata nahi"; then the boy gives the same advice himself and eats alone (014; reviewer: leave Uncle Gyaani's ice alone for a while)

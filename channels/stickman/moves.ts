@@ -590,3 +590,43 @@ export function scribble(c:C2,x:number,y:number,r:number,t:number,k:number,cols:
   for(let j=0;j<11;j++){c.strokeStyle=j%2?COL.ink:cols[(j/2)%cols.length];c.lineWidth=j%2?12:15;c.beginPath();const pt=(i:number)=>{const a=h(j*31+i)*6.28,R=r*Math.sqrt(h(j*17+i+300))*.98;return [Math.cos(a)*R*1.08,Math.sin(a)*R*.9];};let u=pt(0);c.moveTo(u[0],u[1]);for(let i=1;i<17;i++){const v=pt(i),n=pt(i+1);c.quadraticCurveTo(v[0],v[1],(v[0]+n[0])/2,(v[1]+n[1])/2);}c.stroke();}
   for(let i=0;i<6;i++){const u=(t*1.9+i/6)%1,a=i*2.3+Math.floor(t*1.9+i/6)*1.1,R=r*(.8+u*.9),z=48*Math.sin(Math.PI*u);c.save();c.translate(Math.cos(a)*R,Math.sin(a)*R*.85);c.rotate(t*6+i);c.beginPath();for(let n=0;n<10;n++){const b=n*Math.PI/5,q=n%2?z*.45:z;c.lineTo(Math.cos(b)*q,Math.sin(b)*q);}c.closePath();c.lineWidth=12;c.strokeStyle=COL.ink;c.stroke();c.fillStyle=COL.yellow;c.fill();c.restore();}
   c.restore();}
+
+// ---- added with 014: a small boy, the groom, a board of light bulbs, sweets, plates
+export type KidFace='grin'|'what'|'sly'|'talk'|'chew'|'happy';
+/** the small boy (use figure with s about .58): big round head, tuft of hair, green kurta. front = looks at the viewer, puff 0..1 = full cheeks, frost 0..1 = ice on the tuft */
+export const kid14=(t:number,o:{face?:KidFace,front?:boolean,puff?:number,frost?:number}&Omit<Partial<Skin>,'face'>={}):Skin=>{const {face='grin',front=false,puff=0,frost=0,...r}=o;return {body:COL.cream,edge:COL.ink,E:15,m:.28,
+  vest:c=>{c.fillStyle='#2FC79A';c.fillRect(-60,-130,120,134);c.fillStyle=COL.yellow;c.fillRect(-4,-130,9,78);c.fillRect(-60,-12,120,14);},
+  hat:c=>{const X=front?0:15;c.lineCap='round';c.lineJoin='round';
+    for(const s of front?[-1,1]:[-1]){c.beginPath();c.arc(s*66,-8,17,0,7);ol(c,COL.cream,13);}
+    c.beginPath();c.arc(0,-18,70,0,7);ol(c,COL.cream,15);
+    if(puff>0)for(const s of[-1,1]){c.beginPath();c.arc(X+s*46,16,31*puff,0,7);ol(c,COL.cream,9);c.beginPath();c.arc(X+s*38,12,27*puff,0,7);c.fillStyle=COL.cream;c.fill();}
+    c.fillStyle=COL.ink;c.beginPath();c.arc(0,-18,74,Math.PI*1.03,Math.PI*1.97);c.quadraticCurveTo(40,-62,X-2,-58);c.quadraticCurveTo(-40,-56,-73,-24);c.closePath();c.fill();
+    c.strokeStyle=COL.ink;c.lineWidth=13;for(const [a,b] of [[-20,-26],[2,-34],[24,-24]]){c.beginPath();c.moveTo(a*.4,-86);c.quadraticCurveTo(a*.8,-86+b*.8,a+Math.sin(t*6+a)*4,-90+b);c.stroke();}
+    if(frost>0){c.save();c.translate(2,-104);c.scale(frost,frost);c.beginPath();c.moveTo(-40,18);c.lineTo(-30,-14);c.lineTo(-12,2);c.lineTo(2,-34);c.lineTo(16,2);c.lineTo(34,-12);c.lineTo(42,18);c.closePath();ol(c,ICE,9);c.restore();}
+    c.fillStyle='rgba(255,91,61,.45)';for(const s of[-1,1]){c.beginPath();c.arc(X+s*41,10,12,0,7);c.fill();}
+    c.fillStyle=c.strokeStyle=COL.ink;c.lineWidth=8;const w=face==='what';
+    for(const s of[-1,1]){const x=X+s*24;if(face==='happy'||face==='chew'){c.beginPath();c.arc(x,-10,12,Math.PI*1.08,-.08*Math.PI);c.stroke();}
+      else{c.beginPath();c.ellipse(x,-16,w?13:11,w?17:face==='sly'?9:14,0,0,7);c.fill();c.fillStyle='#FFFFFF';c.beginPath();c.arc(x+4,-21,4.5,0,7);c.fill();c.fillStyle=COL.ink;}
+      if(face==='sly'){c.beginPath();c.moveTo(x-14,-36+s*5);c.lineTo(x+14,-36-s*5);c.stroke();}}
+    c.beginPath();if(face==='talk'){c.ellipse(X,22,15,7+9*Math.abs(Math.sin(t*13)),0,0,7);c.fill();}
+    else if(face==='what'){c.arc(X,24,8,0,7);c.fill();}else if(face==='chew'){c.ellipse(X+Math.sin(t*16)*4,22,11,4+3*Math.sin(t*16),0,0,7);c.fill();}
+    else if(face==='happy'){c.arc(X,14,20,0,Math.PI);c.closePath();c.fill();}else{c.arc(X+(face==='sly'?8:0),10,17,.15,Math.PI-(face==='sly'?1.1:.15));c.stroke();}},...r};};
+/** n fingers held up, for `held` */
+export const fingers14=(n:number)=>(c:C2)=>{c.lineCap='round';for(const [w,k] of [[34,COL.ink],[14,COL.cream]] as [number,string][])for(let i=0;i<n;i++){const a=(i-(n-1)/2)*.42;c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(Math.sin(a)*14,-Math.cos(a)*10);c.lineTo(Math.sin(a)*66,-Math.cos(a)*66);c.stroke();}};
+/** wedding plate, held flat. food 0..1 */
+export function thali14(c:C2){c.save();c.beginPath();c.ellipse(18,-12,58,13,0,0,7);ol(c,'#FFFFFF',8);c.beginPath();c.ellipse(18,-14,34,6,0,0,7);c.lineWidth=4;c.strokeStyle='#B9C2E8';c.stroke();c.restore();}
+/** the groom: gold coat, flower garland, and a stethoscope between the flowers. Always drawn with it */
+export const dulha14=(o:Partial<Skin>={}):Skin=>({body:COL.cream,edge:COL.ink,E:11,m:.85,
+  vest:c=>{c.fillStyle='#E8A91C';c.fillRect(-60,-130,120,134);c.fillStyle='#C27F0A';c.fillRect(-3,-130,6,134);
+    const U=(k:number)=>{const a=Math.PI*k;return [Math.cos(a)*37,-120+Math.sin(a)*66];};
+    c.lineCap='round';for(const [w,k] of [[15,COL.ink],[7,'#DCE6FF']] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-16,-124);c.quadraticCurveTo(-15,-84,0,-70);c.quadraticCurveTo(15,-84,16,-124);c.moveTo(0,-70);c.lineTo(0,-30);c.stroke();}
+    for(let i=0;i<=12;i++){const [x,y]=U(i/12);c.beginPath();c.arc(x,y,9.5,0,7);c.lineWidth=4;c.strokeStyle=COL.ink;c.stroke();c.fillStyle=i%2?COL.coral:'#FFE46B';c.fill();}
+    c.beginPath();c.arc(0,-24,17,0,7);ol(c,'#DCE6FF',7);c.beginPath();c.arc(0,-24,7,0,7);c.fillStyle=COL.blue;c.fill();},
+  hat:c=>{c.fillStyle=COL.ink;c.beginPath();c.arc(0,-6,50,Math.PI*.95,Math.PI*1.93);c.quadraticCurveTo(28,-44,6,-32);c.quadraticCurveTo(-22,-24,-32,-6);c.quadraticCurveTo(-34,8,-49,8);c.closePath();c.fill();
+    c.beginPath();c.moveTo(16,10);c.quadraticCurveTo(0,8,-6,18);c.quadraticCurveTo(8,20,16,15);c.quadraticCurveTo(26,20,38,18);c.quadraticCurveTo(32,8,16,10);c.fill();},...o});
+/** one gulab jamun, centre 0,0 */
+export function gulab14(c:C2,r=24){c.beginPath();c.arc(0,0,r,0,7);ol(c,'#8A3B12',7);c.fillStyle='#C9662A';c.beginPath();c.arc(-r*.12,-r*.15,r*.68,0,7);c.fill();c.fillStyle='rgba(255,255,255,.8)';c.beginPath();c.ellipse(-r*.34,-r*.42,r*.24,r*.13,-.6,0,7);c.fill();}
+/** line art out of light bulbs. path builds the whole path once */
+export function led14(c:C2,col:string,t:number,path:()=>void,w=15,gap=25){c.save();c.lineCap='round';c.lineJoin='round';path();
+  c.setLineDash([.1,gap]);c.globalAlpha=.22;c.strokeStyle=col;c.lineWidth=w*2.5;c.stroke();c.globalAlpha=1;c.lineWidth=w;c.stroke();
+  c.setLineDash([.1,gap*3-.1]);c.lineDashOffset=-Math.floor(t*7)*gap;c.strokeStyle='#FFFFFF';c.lineWidth=w*.7;c.stroke();c.restore();}

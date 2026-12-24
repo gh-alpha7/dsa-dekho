@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second round: 38.9 s with the real voice, k5 word for word like u1, one clue answer; build must show the stethoscope from the groom's first appearance",
+  "files": "9dcea4028fcdd56a"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second round: honest dare, every question changes something visible, story catches up with now; wish: each 'phir kya hua' must sound and look bigger than the last",
+  "files": "9dcea4028fcdd56a"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: 3 SHABD tag inside the safe area, all three fingers clear, captions, spelling and the only number right; minor: yellow card edge below y 600, letters inside",
+  "files": "4b3b62084dd38a56"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, new event on every line, sound-off clear, ending on the frozen tear, -14.4 LUFS, no gaps; minor: 3.9-5.8 s is the slowest stretch",
+  "files": "4b3b62084dd38a56"
+ }
+}
