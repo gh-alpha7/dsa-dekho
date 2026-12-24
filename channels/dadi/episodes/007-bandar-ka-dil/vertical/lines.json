@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "dadi",
+  "say": "बीच नदी, मगर की पीठ पर! बचोगे कैसे?",
+  "gap": 0.15,
+  "style": "old grandmother voice, a playful dare, quick, eyes shining"
+ },
+ {
+  "id": "a2",
+  "who": "mithi",
+  "say": "मैं तो कूद जाऊँगी!",
+  "gap": 0.15,
+  "style": "tiny high sweet childlike voice, brave and quick, very sure of herself"
+ },
+ {
+  "id": "a3",
+  "who": "dadi",
+  "say": "<laugh> पानी में? मगर के साथ?",
+  "gap": 0.25,
+  "style": "old grandmother voice, amused, teasing"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "एक बंदर ऐसे ही फँसा! रोज़ अपने दोस्त मगर को, जामुन खिलाता था।",
+  "gap": 0.2,
+  "style": "old grandmother voice, lively storyteller, warm, natural pace"
+ },
+ {
+  "id": "b2",
+  "who": "dadi",
+  "say": "एक दिन मगर बोला, चलो, आज खाना मेरे घर!",
+  "gap": 0.25,
+  "style": "old grandmother voice, playing a crocodile who is a little too friendly"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "बीच नदी में बोला, मेरी पत्नी को तेरा दिल खाना है!",
+  "gap": 0.35,
+  "style": "old grandmother voice, hushed, then a low sly voice, a shock"
+ },
+ {
+  "id": "c2",
+  "who": "mithi",
+  "say": "दिल? पर वो तो दोस्त था!",
+  "gap": 0.35,
+  "style": "tiny high sweet childlike voice, shocked and hurt"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "बंदर बोला, पहले बताते! दिल तो मैं पेड़ पर भूल आया!",
+  "gap": 0.25,
+  "style": "old grandmother voice, playing a clever monkey, perfectly calm and innocent"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "<laugh> दिल भी कोई भूलता है?",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, giggling, cannot believe it"
+ },
+ {
+  "id": "d3",
+  "who": "dadi",
+  "say": "मगर मान गया! वापस मुड़ा, और बंदर, सीधा पेड़ पर!",
+  "gap": 0.45,
+  "style": "old grandmother voice, excited, fast, triumphant"
+ },
+ {
+  "id": "e1",
+  "who": "dadi",
+  "say": "ऊपर से बोला, दिल तो यहीं था। तूने दोस्त खो दिया।",
+  "gap": 0.6,
+  "style": "old grandmother voice, quiet, slow, a little sad, tender"
+ },
+ {
+  "id": "f1",
+  "who": "mithi",
+  "say": "केले? वो तो हम घर भूल आए!",
+  "gap": 2.0,
+  "style": "tiny high sweet childlike voice, playing innocent, sweet and sly, holding back a giggle"
+ }
+]
