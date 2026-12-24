@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Exactly 4 disappearances, true sum at start and end, original hero with his own weakness; build must keep him visible elsewhere and the dog right of the sign at the end",
+  "files": "49a78d9c50985572"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Strong hook with the 1 as hero, six-in-a-row best gag, dog's nose is the real twist; keep 8.6-12.2 tight, silence before the bite, all four TINGs clear",
+  "files": "49a78d9c50985572"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: notes clean, ! clear of the mallet, exactly 4 disappearances, sums right and in the safe area; minor: landing dust hides the tip of the sign for 3 frames",
+  "files": "6f51dbe897cd6091"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: cover, pace, sound-off, ending fine, -14.2 LUFS, silence before the bite is deliberate; minor: ZZZ small against the scribble",
+  "files": "6f51dbe897cd6091"
+ }
+}

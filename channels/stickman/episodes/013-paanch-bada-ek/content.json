@@ -1,0 +1,44 @@
+{
+ "title": "5 > 1? Is Ek Dandi Ne Maths Palat Di | Ek Dandi",
+ "topic": "The sum 5 > 1 stands in a school notebook; the 5 bursts into five fighters, the 1 is Ek Dandi. They swing, he turns sideways and is gone, they hit each other until the sum reads 5 < 1. Then comes the only one who needs no eyes to find him: a dog who wants to play fetch",
+ "answer": "4 baar",
+ "caption": "5 bada hai 1 se... kisne bola? 😎\n\nYeh ek seedhi line hai. Bas side se ghoomi, aur gayab! Paanch gunde ek doosre ko hi maarte reh gaye. Par ek naak se bachna mushkil hai. 🐕\n\nDhyaan se gino: Ek Dandi kul kitni baar gayab hua? 👇\n\nUs patle dost ko bhejo jo kaam ke time side se nikal leta hai.\n\n#stickman #animation #comedy #hindicomedy #ekdandi",
+ "beats": [
+  "Silent, 21 s. The world is a page of a school maths notebook: cream squared paper, a thick ink line as ground. Hero: Ek Dandi, one straight coral-red line with two dots for eyes, no arms, no legs, no head. Against him five black stickmen with headbands in five colours; the fifth has a big wooden mallet. No words on screen in the whole video, only the sum: 5 > 1",
+  "0.0 Cover: the sum 5 > 1, huge, fills the picture. The 1 is Ek Dandi himself, looking straight at the viewer. From behind the fat 5 peep fists, a mallet and angry eyes. At 0.3 the 5 begins to shake, the 1 slowly looks round at it",
+  "0.75 CRACK: the 5 bursts and five fighters jump out of it, the > sign is kicked high up out of the picture. 1.25 They land round him, two on one side, three on the other",
+  "1.75-3.3 One by one, each on a beat. A punch: he only leans, like the hand of a clock. A low kick: he hops over it. The mallet swings across at head height: he drops flat on the ground, it whistles over him, and the mallet man is spun round three times by his own swing. BOING, he stands up again and wobbles, eyes half closed, bored",
+  "3.5 The five look at each other and nod: all together",
+  "4.0-5.4 Slow motion, the paper turns deep blue with rays. All five fly at him from every side: fists, a foot, the mallet, closing in like a flower. He looks left. He looks right. He looks at us. Then he turns sideways: the line gets thinner, thinner, a thread, TING, nothing. (Gone, number 1.) The empty spot in the middle for a moment, all ten eyes on it get big",
+  "5.45 BONK! All five hit each other in the middle. Frozen frames, a star as wide as the picture, back to the bright paper",
+  "6.3-8.2 The five stand in a row, hand over the eyes, and search: all heads left, all heads right, all heads left, in time. A huge drawn question mark over them. But there are six in the row: Ek Dandi stands between number four and the mallet man and leans left, right, left with them, as if he were searching too. The mallet man looks at him, looks away again... looks at him again. !",
+  "8.6 The mallet comes down on him. TING, sideways, gone (number 2): it lands on number four's head. BONK. Number four turns round slowly and sees only one man with a mallet, who shrugs",
+  "9.4 At the other end of the row Ek Dandi pops up behind number one, taps him twice on the back of the head by leaning, tok tok, TING, gone (number 3). Number one turns round and sees number two. Punch",
+  "10.3-12.2 Everybody against everybody: a wild scribble, like a child's pen on paper, with fists, feet, stars and the mallet in it. In front of it lies Ek Dandi, flat, asleep, Z Z Z. One fighter crawls out of the scribble, sees him, nearly reaches him, and is pulled back in by the foot",
+  "12.2 POP, the scribble is gone. Four fighters stand stiff side by side like four strokes, dizzy; the fifth topples slantwise across them: exactly the tally mark for five. THUNK",
+  "13.0 The > sign finally falls down from the sky and lands in its old place. The picture is the sum again: tally five > Ek Dandi. He looks at it, shakes himself: no. He leans on it, tok: it flips round. 5 < 1. Fanfare, he stands very straight",
+  "14.6 Sniff, sniff. From behind comes a small brown dog, sees a STICK, ears up, tail like a propeller. Ek Dandi's eyes turn round slowly and get big. 15.5 He turns sideways, TING, gone (number 4)",
+  "15.7-16.8 The dog puts his head on one side: where? Then closes his eyes and uses the nose, sniff, sniff, sniff, nearer and nearer, stops in front of nothing. CHOMP, into the empty air. Pop: Ek Dandi is there again, lying across the dog's mouth, eyes wide open. You can cheat eyes, not a nose",
+  "17.2-18.8 The proud dog carries him to the five heaped fighters and wags: throw! Five dizzy pairs of eyes look down at the stick, at each other, and five slow big grins grow",
+  "18.9 They throw him as far as they can. Whirling away he hits the < sign, it spins and falls back: 5 > ... The dog shoots after him",
+  "19.7-21 And at once the happy dog is back at the same place with Ek Dandi in his mouth, whose eyes roll to us. The sum is complete again, 5 > 1, and all five jump with their hands up: me next! End"
+ ],
+ "facts": [
+  {
+   "claim": "Original characters: Ek Dandi is the channel's own (characters.md: one straight line, two dots for eyes, invisible when turned sideways, weakness: anybody can pick him up and use him as a stick), five unnamed stickmen, an unnamed street dog",
+   "check": "Drawn and synthesised in code. The twist is his known weakness; no known character, costume, logo or move"
+  },
+  {
+   "claim": "Ek Dandi disappears exactly 4 times: the blow of all five, the mallet, after tapping number one, in front of the dog",
+   "check": "vertical/cues.py holds exactly four times in the list GONE; picture and the TING sound both use only that list. At every other moment he is in the picture or the camera shows somewhere else: 5.6-6.3, 9.0-9.4 and 10.0-10.3 belong to disappearances 1, 2 and 3"
+  },
+  {
+   "claim": "5 < 1 is a joke about who wins the fight, not maths; the true sum 5 > 1 stands at the beginning and at the end",
+   "check": "beats 0.0, 13.0 and 19.7"
+  },
+  {
+   "claim": "Nobody is hurt: stars and dizzy eyes only; the dog carries him as a stick and does not hurt him",
+   "check": "beats 5.45, 12.2, 16.8"
+  }
+ ]
+}

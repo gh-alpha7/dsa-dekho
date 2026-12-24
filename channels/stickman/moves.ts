@@ -544,3 +544,49 @@ export function stall10(c:C2,x:number,g:number,part:'back'|'front',t:number){c.s
   else{c.beginPath();c.rect(-265,-170,530,170);ol(c,COL.yellow,11);c.fillStyle=COL.coral;for(let i=0;i<5;i++)c.fillRect(-250+i*108,-140,54,132);c.beginPath();c.rect(-285,-200,570,34);ol(c,COL.cream,11);
     for(let i=0;i<6;i++){c.beginPath();c.moveTo(-300+i*100,-640);c.lineTo(-200+i*100,-640);c.lineTo(-200+i*100,-540);c.arc(-250+i*100,-540,50,0,Math.PI);c.closePath();ol(c,i%2?COL.cream:COL.coral,9);}}
   c.restore();}
+
+// ---- added with 013: Ek Dandi, a stick-loving dog, headband fighters, scribble brawl
+/** Ek Dandi: one straight line, foot at x,y. ang in degrees, 0 = upright, + = leaning right. turn 0..1 = how much of his flat side we see, 0 = gone. look = [x,y] -1..1, lid 0 open..1 shut, big = size of the eyes */
+export function dandi(c:C2,x:number,y:number,ang:number,o:{len?:number,turn?:number,look?:number[],lid?:number,big?:number,wd?:number}={}){
+  const L=o.len??380,k=o.turn??1,W=(o.wd??38)*Math.max(0,k);if(k<=.004)return;const lk=o.look??[0,0],lid=o.lid??0,b=o.big??1;
+  c.save();c.translate(x,y);c.rotate(ang*D);const e=Math.min(9,2+W*.2);
+  c.fillStyle=COL.ink;c.beginPath();c.roundRect(-W/2-e,-L-e,W+2*e,L+2*e,Math.min(13,W/2+e));c.fill();c.fillStyle=COL.coral;c.beginPath();c.roundRect(-W/2,-L,W,L,Math.min(7,W/2));c.fill();
+  if(k>.5){c.fillStyle='rgba(255,255,255,.28)';c.fillRect(-W/2+4,-L*.72,5,L*.66);}
+  c.save();c.translate(0,-L+52);c.scale(Math.max(.02,k),1);for(const s of[-1,1]){c.save();c.translate(s*12.5*Math.max(1,b*.92),0);c.beginPath();c.ellipse(0,0,12*b,Math.max(2.5,15*b*(1-lid)),0,0,7);c.lineWidth=6;c.strokeStyle=COL.ink;c.stroke();c.fillStyle='#FFFFFF';c.fill();
+    if(lid<.8){c.beginPath();c.ellipse(lk[0]*5*b,lk[1]*6*b+lid*3,6.4,6.4*Math.min(1,1.5*(1-lid)),0,0,7);c.fillStyle=COL.ink;c.fill();}c.restore();}c.restore();c.restore();}
+/** glint that runs along the edge when he turns away. u = seconds since he was gone */
+export function ting(c:C2,x:number,y:number,ang:number,u:number,len=380){if(u<-.02||u>.4)return;const k=cl((u+.02)/.42),r=(1-k)*135;c.save();c.translate(x,y);c.rotate(ang*D);c.translate(0,-len*.5-len*.35*k);c.rotate(k*1.5);
+  for(const [q,f] of [[1.35,COL.ink],[1,COL.yellow]] as [number,string][]){c.fillStyle=f;c.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,R=(i%2?.26:1)*r*q;c.lineTo(Math.cos(a)*R,Math.sin(a)*R);}c.closePath();c.fill();}c.restore();}
+/** black fighter with a coloured headband and belt */
+export const bandGoon=(t:number,col:string,o:Partial<Skin>={}):Skin=>({body:COL.ink,edge:COL.cream,ink:COL.cream,E:7,m:.42,
+  behind:(c,n)=>{},vest:c=>{c.fillStyle=col;c.fillRect(-60,-20,120,22);},
+  hat:c=>{const w=Math.sin(t*11)*8;c.fillStyle=col;c.save();c.beginPath();c.arc(0,0,47,0,7);c.clip();c.fillRect(-50,-39,100,19);c.restore();
+    for(const d of[0,18]){c.beginPath();c.moveTo(-40,-32);c.quadraticCurveTo(-66,-44+d+w,-92+d*.4,-30+d*1.6-w);c.lineTo(-84+d*.4,-14+d*1.6-w);c.quadraticCurveTo(-62,-26+d+w,-40,-20);c.closePath();c.fill();}},...o});
+/** small brown street dog, feet at x,g, faces dir. step = run phase, tail = wag phase, tilt = head in radians, mouth 0..1 open, shut = eyes closed. inMouth draws in the mouth, origin = mouth. Returns the mouth position */
+export function dog13(c:C2,x:number,g:number,s:number,dir:number,o:{step?:number,tail?:number,tilt?:number,mouth?:number,shut?:boolean,happy?:boolean,ear?:number,low?:number,sit?:number,inMouth?:(c:C2)=>void}={}){
+  const F='#D98A45',F2='#A85F25',b=o.step!==undefined?Math.abs(Math.sin(o.step))*14:0,low=o.low??0,si=o.sit??0,line=(p:number[][],w:number,k:string)=>{c.strokeStyle=k;c.lineWidth=w;c.beginPath();p.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.stroke();};
+  c.save();c.translate(x,g-b);c.scale(s*dir,s);c.lineCap=c.lineJoin='round';
+  const tw=Math.sin(o.tail??0)*.75;for(const [w,k] of [[34,COL.ink],[18,F]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-92,-100+si*50);c.quadraticCurveTo(-130,-130+si*50,-128+Math.sin(tw)*62,-190+si*46+Math.abs(tw)*16);c.stroke();}
+  const lg=(px:number,ph:number,k:string)=>{const a=o.step!==undefined?Math.sin(o.step+ph)*34:0,l=[[px,-66],[px+a*.5+(si&&px<0?20:0),-34],[px+a+(si&&px<0?34:0),-10+(o.step!==undefined?b*.7:0)]];line(l,38,COL.ink);line(l,22,k);};
+  lg(-58,0,F2);lg(44,2.4,F2);
+  const body=()=>{c.beginPath();c.moveTo(-92,-92+si*44);c.quadraticCurveTo(-90,-134+si*44,-40,-130+si*20);c.lineTo(40,-140+low*14);c.quadraticCurveTo(84,-130,72,-80);c.quadraticCurveTo(40,-48,-40,-54);c.quadraticCurveTo(-96,-50,-92,-92+si*44);c.closePath();};
+  body();c.lineWidth=18;c.strokeStyle=COL.ink;c.stroke();c.fillStyle=F;c.fill();c.save();body();c.clip();c.fillStyle='#FFFFFF';c.beginPath();c.ellipse(70,-78,34,40,0,0,7);c.fill();c.fillStyle=F2;c.beginPath();c.ellipse(-46,-126+si*30,34,20,.2,0,7);c.fill();c.restore();
+  lg(-78,3,F);lg(62,.4,F);
+  const hx=70,hy=-172+low*62;c.save();c.translate(hx,hy);c.rotate(o.tilt??0);const e=o.ear??0,m=o.mouth??0;
+  // jaw, then the thing in the mouth, then the snout
+  c.save();c.translate(20,18);c.rotate(m*.62);c.beginPath();c.roundRect(-10,-4,66,24,12);c.lineWidth=16;c.strokeStyle=COL.ink;c.stroke();c.fillStyle='#FFFFFF';c.fill();if(m>.2||o.happy){c.fillStyle='#FF7C9C';c.beginPath();c.ellipse(34,4,20,8,0,0,7);c.fill();}c.restore();
+  if(o.inMouth){c.save();c.translate(62,20);c.scale(dir,1);c.rotate(-(o.tilt??0)*dir);c.scale(1/s,1/s);o.inMouth(c);c.restore();}
+  c.beginPath();c.arc(0,-8,52,0,7);c.lineWidth=16;c.strokeStyle=COL.ink;c.stroke();c.beginPath();c.roundRect(4,-20,88,38,19);c.stroke();c.fillStyle=F;c.beginPath();c.arc(0,-8,52,0,7);c.fill();c.fillStyle='#FFFFFF';c.beginPath();c.roundRect(4,-20,88,38,19);c.fill();
+  c.fillStyle=COL.ink;c.beginPath();c.ellipse(86,-18,16,13,0,0,7);c.fill();
+  if(o.shut||o.happy){c.strokeStyle=COL.ink;c.lineWidth=7;c.beginPath();if(o.happy)c.arc(18,-32,11,Math.PI,0);else c.arc(18,-38,11,0,Math.PI);c.stroke();}else{c.fillStyle='#FFFFFF';c.beginPath();c.ellipse(18,-36,14,17,0,0,7);c.lineWidth=5;c.strokeStyle=COL.ink;c.stroke();c.fill();c.fillStyle=COL.ink;c.beginPath();c.arc(22,-34,8.5,0,7);c.fill();}
+  c.save();c.translate(-26,-44);c.rotate(-.25-e*1.1);c.beginPath();c.moveTo(-20,0);c.quadraticCurveTo(-44,40,-26,66);c.quadraticCurveTo(4,62,18,6);c.closePath();c.lineWidth=14;c.strokeStyle=COL.ink;c.stroke();c.fillStyle=F2;c.fill();c.restore();
+  c.restore();c.restore();
+  const ti=o.tilt??0,X=hx+62*Math.cos(ti)-20*Math.sin(ti),Y=hy+62*Math.sin(ti)+20*Math.cos(ti);return [x+X*s*dir,g-b+Y*s];}
+/** a brawl as a child's scribble: k 0..1 grows. Fists, feet and stars look out of it */
+export function scribble(c:C2,x:number,y:number,r:number,t:number,k:number,cols:string[]){const f=Math.floor(t*14),h=(i:number)=>{const q=Math.sin(i*127.1+f*31.7+3)*43758.5453;return q-Math.floor(q);};
+  c.save();c.translate(x,y);c.scale(k,k);c.lineCap=c.lineJoin='round';
+  for(let i=0;i<9;i++){const a=i*.7+Math.sin(t*9+i*2)*.4,R=r*(1.02+.22*Math.sin(t*15+i*1.9)),p=[Math.cos(a)*R*1.08,Math.sin(a)*R*.9],q=[Math.cos(a)*r*.5,Math.sin(a)*r*.5];for(const [w,kc] of [[44,COL.cream],[28,COL.ink]] as [number,string][]){c.strokeStyle=c.fillStyle=kc;c.lineWidth=w;c.beginPath();c.moveTo(q[0],q[1]);c.lineTo(p[0],p[1]);c.stroke();if(i%3===2){c.beginPath();c.moveTo(p[0],p[1]);c.lineTo(p[0]-Math.sin(a)*34,p[1]+Math.cos(a)*34);c.stroke();}else{c.beginPath();c.arc(p[0],p[1],w*.72,0,7);c.fill();}}}
+  c.fillStyle='#FFFFFF';c.beginPath();for(let i=0;i<=40;i++){const a=i/40*Math.PI*2,R=r*(.93+.1*Math.sin(a*7+f));c.lineTo(Math.cos(a)*R*1.08,Math.sin(a)*R*.88);}c.fill();
+  for(let j=0;j<11;j++){c.strokeStyle=j%2?COL.ink:cols[(j/2)%cols.length];c.lineWidth=j%2?12:15;c.beginPath();const pt=(i:number)=>{const a=h(j*31+i)*6.28,R=r*Math.sqrt(h(j*17+i+300))*.98;return [Math.cos(a)*R*1.08,Math.sin(a)*R*.9];};let u=pt(0);c.moveTo(u[0],u[1]);for(let i=1;i<17;i++){const v=pt(i),n=pt(i+1);c.quadraticCurveTo(v[0],v[1],(v[0]+n[0])/2,(v[1]+n[1])/2);}c.stroke();}
+  for(let i=0;i<6;i++){const u=(t*1.9+i/6)%1,a=i*2.3+Math.floor(t*1.9+i/6)*1.1,R=r*(.8+u*.9),z=48*Math.sin(Math.PI*u);c.save();c.translate(Math.cos(a)*R,Math.sin(a)*R*.85);c.rotate(t*6+i);c.beginPath();for(let n=0;n<10;n++){const b=n*Math.PI/5,q=n%2?z*.45:z;c.lineTo(Math.cos(b)*q,Math.sin(b)*q);}c.closePath();c.lineWidth=12;c.strokeStyle=COL.ink;c.stroke();c.fillStyle=COL.yellow;c.fill();c.restore();}
+  c.restore();}

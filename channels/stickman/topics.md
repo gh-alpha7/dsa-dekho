@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [silent] Ek Dandi against five fighters: they swing, he turns sideways and is gone; they hit each other
 - [story] Uncle Gyaani freezes a whole wedding queue; a small kid asks him "phir kya hua?" until he freezes himself
 - [loop] A giant looks down at a tiny stickman through a lens; pull back, and a bigger giant is looking at him through a lens; pull back to the first picture
 - [silent] Spaceship boarding fight; somebody leans on the gravity switch: floor, ceiling, floor
@@ -7,7 +6,7 @@
 - [story] Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line
 - [loop] Ek Dandi falls over like a domino, rolls round the edge of the screen and stands up where he began
 - [loop] Two stickmen chase each other through a round space station; the one in front is also the one behind
-- [silent] Ek Dandi wins every fight, then a grandfather takes him along as a walking stick
+- [silent] Ek Dandi wins every fight, then a grandfather takes him along as a walking stick (013 already ends with a dog using him as a stick: needs a new twist)
 - [story] Captain Jugaad repairs the villain's robot by mistake, one second before it hits him
 - [silent] Liliput space fight inside a glass of cold drink: the bubbles are the planets
 - [silent] Archer against a hundred arrows: he steps aside once, and they draw his own outline on the wall
@@ -32,3 +31,4 @@
 - [story] Network Nari borrows the thief's hotspot for the race to the last samosa; he presses aeroplane mode and she turns into an aeroplane, lands on the samosa and flies off with it; "samosa kisne udaaya?" (010; reviewer: no more 'signal gone' Nari for a while)
 - [silent] Liliput Gang ties a sleeping giant down with 14 threads; the leader plants a feather as victory flag on his nose; the sneeze winds all twelve into a ball of thread, and a cat has seen it (011)
 - [loop] A toy sucker dart flies a hair above a man who bends for a coin and never notices it; pan, bell and lamp send it back, and the bell is what drops the coin again; BAAL BAAL BACHA (012; reviewer: the next [loop] must not be a returning projectile)
+- [silent] The sum 5 > 1: the 5 bursts into five fighters, Ek Dandi (the 1) turns sideways and is gone, they hit each other until it reads 5 < 1; then a dog finds him by nose and the five play fetch with him (013)
