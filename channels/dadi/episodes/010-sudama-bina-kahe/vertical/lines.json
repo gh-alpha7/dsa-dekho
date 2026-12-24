@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "दादी! कृष्ण महल छोड़कर कहाँ भागे?",
+  "gap": 0.12,
+  "style": "tiny high sweet childlike voice, thrilled and out of breath, as if she sees it happen right now, quick"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "उससे मिलने, जिसके पैरों में चप्पल भी नहीं!",
+  "gap": 0.15,
+  "style": "old grandmother voice, joyful, quick, making a secret of it"
+ },
+ {
+  "id": "a3",
+  "who": "mithi",
+  "say": "ऐसा कौन है वो?",
+  "gap": 0.12,
+  "style": "tiny high sweet childlike voice, very curious, quick"
+ },
+ {
+  "id": "a4",
+  "who": "dadi",
+  "say": "बचपन का दोस्त, सुदामा!",
+  "gap": 0.35,
+  "style": "old grandmother voice, full of love and joy at the name"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "घर में खाना नहीं था। पत्नी ने मदद माँगने भेजा।",
+  "gap": 0.15,
+  "style": "old grandmother voice, lowering her voice, caring, natural pace"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "तो मदद माँग ली?",
+  "gap": 0.15,
+  "style": "tiny high sweet childlike voice, hopeful, quick"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "शरमा गए! बस एक पोटली छिपाते रहे।",
+  "gap": 0.25,
+  "style": "old grandmother voice, playful, telling a little secret, natural pace"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "कृष्ण ने छीन ली! मुट्ठी भर पोहा, बड़े प्यार से खाया।",
+  "gap": 0.4,
+  "style": "old grandmother voice, sudden and lively, then very tender"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "सुदामा बिना माँगे लौट गए। पर घर पहुँचे, तो झोपड़ी की जगह महल!",
+  "gap": 0.25,
+  "style": "old grandmother voice, quiet and a little sad, then astonished wonder"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "पर कृष्ण को कैसे पता चला?",
+  "gap": 3.7,
+  "style": "tiny high sweet childlike voice, puzzled, amazed"
+ },
+ {
+  "id": "e1",
+  "who": "mithi",
+  "say": "अरे! दादाजी ने भी तो कुछ नहीं माँगा!",
+  "gap": 0.45,
+  "style": "tiny high sweet childlike voice, sudden happy discovery"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "सच्चा दोस्त, बिना कहे समझ जाता है।",
+  "gap": 1.0,
+  "style": "old grandmother voice, quiet, warm, deeply meant, smiling"
+ }
+]
