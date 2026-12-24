@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [graph 5] Cycle in a directed graph: "pehle experience lao, phir job milegi"; nobody ever reaches indegree 0. Link: topological sort that gets stuck shows the cycle
 - Linked List cycle: slow and fast runner (dropped 2026-12-23 after two video rounds: script passed with a scooter that overtakes a cycle in fog and comes back from behind; the on-screen turn counter ran one ahead of the moves, so counting along gave 13 instead of 12. Next time: a BAARI number stays up during its own move and the rest after it)
 - [graph 6] Union Find: which of the 1000 baraatis are from the same family, asked only "who is your eldest?" Link: DFS also finds groups, but must start again after every new handshake
 - [graph 7] Minimum Spanning Tree (Kruskal): light all villages with the least wire; take the cheapest wire unless both ends are already connected. Link: Union Find answers "already connected?"
@@ -18,6 +17,7 @@
 - Bit manipulation (XOR): 1 lakh pairs of slippers, one without a partner, found without any list
 - Knapsack: 7 kg cabin bag, which sweets from home go in
 - LRU Cache: the phone keeps only 3 apps open, which one goes out
+- [graph 5] Cycle in a directed graph: "pehle experience lao, phir job milegi"; nobody ever reaches indegree 0. Link: topological sort that gets stuck shows the cycle (dropped 2026-12-24 after two video-look rounds, only for text placement: a speech bubble tail over a name plate, headings about 15 px above y -760. Both scene reviews and both video-watch reviews passed, so reuse the idea: talking doors JOB and EXPERIENCE, each holding the key of the other; 7 doors SCHOOL, DSA, COLLEGE, INTERVIEW, SHAADI, JOB, EXPERIENCE with one padlock per key needed, 4 of 7 open; ask "teri chaabi kahan?" SHAADI -> JOB -> EXPERIENCE -> JOB, shaadi is only stuck behind the loop; an INTERNSHIP hammer breaks one lock and all 7 open; quiz A free, B[A] C[B,E] D[C] E[D] F[D], answer 4. Say "chakkar", not "phanda" (also means noose). Next time: draw the safe area and every bubble tail on the stills before the full build)
 ## Done
 - 001 Binary Search
 - 002 Two Pointers
