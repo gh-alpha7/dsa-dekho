@@ -1,0 +1,54 @@
+{
+ "title": "Dulha Phir Peeche Se Aa Gaya?! | Linked List Cycle",
+ "topic": "Linked List cycle: slow and fast pointer",
+ "answer": "5",
+ "caption": "Kohre mein ek dulha scooter pe tumhe overtake karta hai. Do minute baad... wahi dulha, PHIR peeche se! 👻🛵 Bhoot nahi hai, sadak gol hai (aur shaadi beech mein).\n\nLinked list mein loop bhi aise hi pakdte hain: do pointer chhodo, ek 1 dibba chale, doosra 2. List seedhi hai, toh tez wala end pe pahunch jaayega. Loop hai, toh dono ke loop mein aate hi har baari faasla 1 kam hoga, aur dono ek hi dibbe pe milenge. Extra memory? Bas 2 pointer.\n\nAb tum: 8 dibbe, gol. Dulha cycle se 3 dibbe AAGE. Har baari cycle 1, dulha 2. Kitni baari mein pehli baar dono ek hi dibbe pe? Number comment karo 👇\n\nUs dost ko bhejo jo apni shaadi mein bhi late pahunchega 😂\n\n#dsa #linkedlist #codinginterview #leetcode #coding",
+ "beats": [
+  "a1, frame 0: thick fog, a road. A groom (turban, flower veil, garland, sherwani) on a yellow scooter, big, already half past you, headlight beam cutting the fog, speech bubble HATO HATO! MERI SHAADI HAI! You are the slow cyclist in a monkey cap beside him. In the first second the scooter bounces, garland and veil fly.",
+  "a2: he pulls ahead and the fog swallows him; the cyclist pedals alone, shrugs.",
+  "a3: 2 MINUTE BAAD card; behind the cyclist a glow grows in the fog; the cyclist's eyes go wide.",
+  "a4: the very same groom bursts through from behind, same shout, same bubble; stamp PHIR SE?!",
+  "a5: three facts slam in: SADAK EK, NA RUKA, NA U-TURN; on BHOOT? the groom turns pale, see-through and floats.",
+  "b1: the fog is blown away and we look from above: the road is a ring, cycle and scooter going round; in the middle the mandap with the bride looking at her watch and a dhol player. SADAK GOL HAI! SHAADI BEECH MEIN!",
+  "c1: the groom's yellow trail runs all the way round the ring and comes up behind the cycle: PHIR PEECHE SE = GOL.",
+  "c2: the ring is cut and straightens into a line; the groom shoots off to the far end and is gone: SEEDHA = PHIR KABHI NAHI MILTA.",
+  "d1: the straight road curls up again, now as 10 boxes joined by arrows, 3 leading in and 7 in a loop. A small light (the program) runs round and round and never gets out, a STEPS counter flies up, red stamp KABHI NAHI RUKEGA!",
+  "d2: tag SINGLY LINKED LIST; the light walks box by box and each box's one arrow lights up (AGLA -> only), then the last arrow, from box 10 back to box 4, turns red and shakes: GALTI!",
+  "e1: headline PAKDENGE KAISE?; cycle and groom both on box 1; tags CYCLE: 1 DIBBA, DULHA: 2 DIBBE; they make real turns.",
+  "e2: the cycle enters the loop (turn 3), the groom is 4 boxes behind it; those 4 steps light up and a huge 4 stands in the middle of the loop.",
+  "e3, n3, n2, n1, n0: one real turn per word, on the word: the groom moves 2, the cycle 1, the huge number falls 3, 2, 1, and both land on the same box: PAKDA GAYA!",
+  "f1: camera pulls out, the loop is now made of a huge number of dots, 10 LAKH DIBBE; only two small cards stay: YAAD: SIRF 2.",
+  "f2: name SLOW-FAST POINTER; the groom has at last arrived in the mandap beside the bride, the cyclist cheers.",
+  "g1, g2: yellow quiz board: 8 boxes in a ring, direction arrow, the cycle, and the groom 3 boxes ahead; CYCLE 1, DULHA 2; KITNI BAARI? stays until the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "Same single road, he neither stops nor turns back, yet comes from behind again: the road is a loop. On a straight road the faster one is never seen again.",
+   "checked": "A made-up scene (stated on screen: one road, no stop, no U-turn; the cyclist keeps going too). Logic: on a line the lead of the faster one only grows; to be behind again without stopping or turning back the road must return to itself."
+  },
+  {
+   "claim": "'Do minute baad' is possible.",
+   "checked": "Scooter 30 km/h, cycle 15 km/h: relative 250 m a minute, so a 500 m ring road gives a second overtaking after 2 minutes."
+  },
+  {
+   "claim": "In a singly linked list each box only knows the next; if the last one points back, a program that walks to the end of the list never stops.",
+   "checked": "Definition of a singly linked list; a walk 'until next is None' has no None to reach. LeetCode 141 (Linked List Cycle) describes the same case."
+  },
+  {
+   "claim": "10 boxes, last one joined back to box 4 (loop of 7): with 1 and 2 steps from box 1, the cycle enters the loop after 3 turns, the groom is then 4 boxes behind it, and the gap goes 4, 3, 2, 1, 0.",
+   "checked": "vertical/cues.py runs the two pointers on real nodes; that log drives the picture."
+  },
+  {
+   "claim": "Once both are in the loop, every turn the gap falls by exactly one, so they always meet if there is a loop, and never if the list is straight.",
+   "checked": "Groom +2, cycle +1, so the gap behind falls by 1. vertical/cues.py checks every list of 1 to 59 boxes with every possible back arrow: they meet exactly when there is a loop, in at most n turns."
+  },
+  {
+   "claim": "With 10 lakh boxes only two things must be remembered.",
+   "checked": "Floyd's method keeps two pointers whatever the length: O(1) extra memory."
+  },
+  {
+   "claim": "Quiz: ring of 8, the groom 3 ahead of the cycle, steps 2 and 1: they are first on the same box after 5 turns.",
+   "checked": "vertical/cues.py: 3 ahead = 5 behind on a ring of 8, minus one each turn; run gives (0,3)(1,5)(2,7)(3,1)(4,3)(5,5): 5 turns."
+  }
+ ]
+}

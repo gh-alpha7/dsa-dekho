@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Both corrections made; run and quiz (5 turns) confirmed with own code",
+  "files": "a99bb009611c300c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "d1 now a danger, not a lesson; no repeat of the last 10; d2 needs the picture moving from its first word",
+  "files": "a99bb009611c300c"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Captions, numbers and spelling correct; minor: GALTI! pulse 15 px above the limit, groom's face covers boxes 1-2 at 28.6 s",
+  "files": "72c986c9bacdd663"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, every line changes the picture, countdown in step with the voice, -14.3 LUFS, no gaps; minor: 10 lakh ring looks like a spring",
+  "files": "72c986c9bacdd663"
+ }
+}
