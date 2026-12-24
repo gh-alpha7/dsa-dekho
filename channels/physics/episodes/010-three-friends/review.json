@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "round 2: 1,466 of 2,000 reproduced and none turned back, closing question has one right answer (yellow), 2.3x closer and the energy sum confirmed with an own integrator",
+  "files": "28be3bc1ba1588c1"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "round 2: unfair little drama, very sendable, words now plain; the replay at 13.4-17.5 s is the first place to leave",
+  "files": "28be3bc1ba1588c1"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "round 2: all settled text and boxes inside the safe area, figure-8 line closed, ribbon stubs gone, bars and numbers right",
+  "files": "96db0421b6b00027"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "round 2: cover works, clear without sound, white rings break up the question stretch, -14.4 LUFS, no gaps",
+  "files": "96db0421b6b00027"
+ }
+}

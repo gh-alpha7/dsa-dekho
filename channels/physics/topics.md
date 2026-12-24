@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Three planets pull on each other: which one gets thrown out?
 - Ball drop with 12 rows of pegs: 500 balls, where does the pile peak, which slot stays empty?
 - Hanging chain cut loose at the top: which link lands first?
 - Coin rolling into a funnel: how many turns before it drops?
@@ -18,3 +17,4 @@
 - Four wires between the same two points: the straight, shortest one comes last, the cycloid wins; then five beads from five heights reach the bottom together, a round bowl can't; which colour wins on the Moon (007-shortest-is-last)
 - Stacked ball drop from 1 m: each ball a third of the weight of the one below, the tiny top one flies 47 m past a 15-floor house, the flipped stack only 1.1 m; which floor had the cat? (008-stacked-drop)
 - Five metronomes with five speeds on one board: two cans under it and they tick as one, at 207, faster than the fastest alone (190); cans away, they fall apart; two rounds in the dark, which one had no cans? (009-two-cans)
+- Three equal planets with faces, only gravity: yellow is flung out, blue and coral pair up, yellow comes back and coral is thrown out for good; the new pair hugs 2x closer and that kicks coral out; then the figure-8 dance where all three stay; who is right behind blue? (010-three-friends)
