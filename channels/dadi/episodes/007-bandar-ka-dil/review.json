@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Round 2: caption fixed (his wife wants the heart); all beats of the tale match Ryder, a retelling and a scholarly summary; draw the banana as a snatch, not feeding",
+  "files": "cacaff2b80dc055a"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Round 2: a real dare with a full answer, b1 now continues it; keep b1-b2 fast, hint of danger in b2, banana thief big in a3 and d2; next episode: do not end with the children replaying the tale",
+  "files": "cacaff2b80dc055a"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Captions, spelling and positions right, no broken frame; for next time: Mithi's raised hands vanish against her face in the last shot, monkey half covers the chai sign",
+  "files": "0a0a2f6b5a88bcea"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new picture on every line, clear with the sound off, about 30 cuts, -14.1 LUFS, no gaps; 'kele?' stands over the monkey, reads either way",
+  "files": "0a0a2f6b5a88bcea"
+ }
+}

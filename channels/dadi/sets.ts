@@ -105,4 +105,26 @@ export function khilona(c:C2,t:number,p=0){c.fillStyle=vg(c,-960,560,[[0,'#E9A86
   c.restore();c.fillStyle=vg(c,300,960,[[0,'#B8703F'],[1,'#7A4024']]);c.fillRect(-900,300,1800,1200);for(let i=0;i<18;i++)oval(c,-540+rnd(i,6)*1080,330+rnd(i,7)*400,20+rnd(i,8)*40,5+rnd(i,9)*7,'rgba(90,45,25,.16)');}
 /** low work table in front of the figures: top edge at y; keep the middle free for hands and things */
 export function mez(c:C2,t:number,y=400){box(c,-900,y,1800,44,'#C98A4E');box(c,-900,y,1800,9,'#EDB87A');box(c,-900,y+40,1800,1000,'#8A4F2A');box(c,-900,y+58,1800,900,'#9E2F3C');box(c,-900,y+66,1800,16,'#FFC531');for(let j=0;j<6;j++)for(let i=-6;i<7;i++){const X=i*110+(j%2)*55,Y=y+146+j*86;for(let q=0;q<6;q++)oval(c,X+Math.cos(q*1.047)*15,Y+Math.sin(q*1.047)*15,8,8,'#F0A65A');oval(c,X,Y,6,6,'#FFF3DC');}for(const [X,f] of [[-465,'#D6336C'],[-385,'#2F8F8A']] as [number,string][]){c.fillStyle='#B85A34';c.beginPath();c.moveTo(X-34,y-30);c.lineTo(X+34,y-30);c.quadraticCurveTo(X+26,y+6,X,y+6);c.quadraticCurveTo(X-26,y+6,X-34,y-30);c.fill();oval(c,X,y-30,34,10,f);}ln(c,[[-390,y-34],[-350,y-120+Math.sin(t*1.5)*2]],8,'#7A3B22');oval(c,-392,y-36,7,12,'#2F8F8A',.4);}
+// ---- 9 sleeper train standing at a small station on a foggy winter morning. out() draws what is outside, behind the window bars
+export function station(c:C2,t:number,p=0,out?:()=>void){c.fillStyle=vg(c,-960,600,[[0,'#2F6A70'],[1,'#3F8A8C']]);c.fillRect(-900,-1300,1800,2300);c.save();c.translate(-p*12,0);
+  box(c,-900,-1300,1800,430,'#EADFC6');for(let i=0;i<13;i++)oval(c,-600+i*100,-890,8,8,'#B9A987');box(c,-900,-874,1800,16,'#C9B894');
+  // window
+  box(c,-500,-742,1000,640,'#1F4A50',44);c.save();c.beginPath();c.roundRect(-464,-706,928,568,26);c.clip();c.fillStyle=vg(c,-706,-138,[[0,'#BFD6E2'],[.6,'#F6DDB8'],[1,'#F3C99A']]);c.fillRect(-464,-706,928,568);
+  c.save();c.translate(-p*46,0);glow(c,-190,-520,330,'#FFD79A',.95);oval(c,-190,-520,54,54,'#FFF1C9');for(let i=0;i<8;i++)oval(c,-520+i*150,-250,120,90+rnd(i,3)*50,'#A9C2B4');
+  ln(c,[[330,-130],[322,-420]],30,'#7A6A5A');for(let i=0;i<11;i++){const a=i*.57;oval(c,320+Math.cos(a)*120,-500+Math.sin(a)*80,80,62,i%2?'#7FA38A':'#8FB296');}
+  // platform roof, lamp, chai stall
+  box(c,-620,-706,520,34,'#8A5A4A');for(let i=0;i<9;i++){c.fillStyle='#9E6A56';c.beginPath();c.moveTo(-620+i*60,-672);c.lineTo(-590+i*60,-640);c.lineTo(-560+i*60,-672);c.fill();}box(c,-420,-672,22,520,'#8A5A4A');
+  box(c,-330,-330,210,200,'#C8553D',8);for(let i=0;i<6;i++){c.fillStyle=i%2?'#FFF3DC':'#C9202B';c.beginPath();c.moveTo(-350+i*42,-372);c.lineTo(-308+i*42,-372);c.lineTo(-308+i*42,-322);c.arc(-329+i*42,-322,21,0,Math.PI);c.fill();}box(c,-312,-282,174,60,'#5A2C1A',6);c.fillStyle='#FFE27A';c.font='800 50px Baloo';c.textAlign='center';c.textBaseline='middle';c.fillText('चाय',-225,-246);oval(c,-180,-306,30,20,'#9AA6B0');for(let i=0;i<4;i++){const u=(t*.4+i/4)%1;c.globalAlpha=.5*Math.sin(u*Math.PI);oval(c,-180+Math.sin(u*6+i)*14,-330-u*110,14+u*20,16+u*24,'#FFFFFF');}c.globalAlpha=1;
+  box(c,-620,-176,1300,60,'#B79A80');box(c,-620,-180,1300,10,'#F0D25A');c.restore();
+  for(let i=0;i<7;i++){const X=((i*260+t*(12+i*2))%1500)-750;c.globalAlpha=.34;oval(c,X,-250-rnd(i,6)*260,210,38+rnd(i,7)*24,'#FFFFFF');}c.globalAlpha=1;if(out)out();c.restore();
+  for(const Y of [-560,-420,-280]){ln(c,[[-466,Y],[466,Y]],13,'#5F7780');ln(c,[[-466,Y-3],[466,Y-3]],4,'#A9BEC6');}box(c,-484,-146,968,26,'#C9D2DA',8);
+  // rack with luggage
+  box(c,-900,-770,1800,18,'#8FA6B0',6);for(let i=0;i<18;i++)ln(c,[[-890+i*100,-770],[-890+i*100,-752]],6,'#5F7780');box(c,-440,-866,250,98,'#A8322F',12);box(c,-440,-830,250,12,'#7A1F22');for(const X of [-400,-240])box(c,X-9,-840,18,30,'#E0A02A',4);box(c,-150,-846,260,76,'#5E7F4A',38);for(const X of [-90,40])ln(c,[[X,-846],[X,-770]],11,'#7A3B22');oval(c,-128,-808,20,34,'#8FB06A');oval(c,-128,-808,9,17,'#5E7F4A');box(c,170,-858,210,90,'#E0A02A',10);for(let i=0;i<5;i++)ln(c,[[190+i*42,-856],[176+i*42,-770]],4,'#B5761A');
+  // seat back
+  box(c,-900,-70,1800,900,'#7A2F4A',30);box(c,-900,-70,1800,22,'#9A4562',12);for(let i=0;i<11;i++){ln(c,[[-800+i*160,-50],[-800+i*160,600]],6,'#5E2138');for(let j=0;j<3;j++)oval(c,-720+i*160,40+j*140,8,8,'#C98A9C');}
+  c.restore();}
+/** checked wool blanket over the laps in the train: draw after the figures. Top edge at y */
+export function kambal(c:C2,t:number,y=400){const w=(X:number)=>y+Math.sin(X*.009+2)*22+Math.sin(t*1.4+X*.01)*3;c.save();c.beginPath();c.moveTo(-900,w(-900));for(let X=-900;X<=900;X+=20)c.lineTo(X,w(X));c.lineTo(900,1300);c.lineTo(-900,1300);c.closePath();c.fillStyle='#23457A';c.fill();c.clip();
+  for(let j=0;j<8;j++){c.lineWidth=j%2?12:34;c.strokeStyle=j%2?'#F0B35A':'#1A3560';c.beginPath();for(let X=-900;X<=900;X+=30)c.lineTo(X,w(X)+78+j*74);c.stroke();}for(let i=-9;i<10;i++){c.globalAlpha=.75;c.lineWidth=i%2?12:34;c.strokeStyle=i%2?'#C9503A':'#1A3560';c.beginPath();c.moveTo(i*100,w(i*100));c.quadraticCurveTo(i*104+16,y+260,i*108-10,1300);c.stroke();}c.globalAlpha=1;
+  c.strokeStyle='#FFF3DC';c.lineWidth=30;c.beginPath();for(let X=-900;X<=900;X+=20)c.lineTo(X,w(X)+13);c.stroke();c.strokeStyle='#C9503A';c.lineWidth=6;c.beginPath();for(let X=-900;X<=900;X+=20)c.lineTo(X,w(X)+13+(X/20%2?5:-5));c.stroke();c.restore();}
 export {bricks,glow,moon,stars,leaf,SILVER,COL,cl};

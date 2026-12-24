@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [kahani] "Bandar apna dil ghar bhool aaya?": Panchatantra, the monkey and the crocodile; train by the window; Dadaji asleep on the crocodile side
 - [doha] "Bade log chup kyun rehte hain?": Rahim, "Bade badai na karein"; mela, Mithi boasts about the big wheel
 - [katha] "Gilehri ki peeth par lakeerein kisne banayi?": the squirrel and the bridge (folk version); verandah in the rain
 - [katha] "Teen mutthi poha, itna keemti?": Krishna and Sudama; kitchen
@@ -20,3 +19,4 @@
 - 003 [doha] Kabir: "Dheere dheere re mana", Mithi sowed a mango in the morning and wants the fruit by evening; rangoli couplet with 100 pots, the seed under the soil, the tree Dadi planted as a child
 - 005 [katha] Valmiki Ramayan, Uttarkand 35: little Hanuman takes the sun for a fruit, the sun sees "ye toh bachcha hai" and does not burn him; a sewn cloth world inside the quilt; Malai jumps on the ball lamp and Mithi forgives her with the same words (002 and 005 both end on "meetha": not again soon) [look: bedroom, sardi, sardi, Malai]
 - 006 [katha] Bhagavat 10.8: "maine nahi khayi", Yashoda looks into Krishna's mouth and one endless zoom goes moon, stars, mountains, ocean, village, Yashoda herself; clay toys moved in jerks; Chhotu's shut mouth holds Mithi's gud, the ants knew it from the start (next episode: no dive into an object, no divine child, no last line where Dadi says the children are like the story) [look: toy maker's corner, dhoop, dhoop, Chhotu and ants]
+- 007 [kahani] Panchatantra, tantra 4: "Beech nadi, magar ki peeth par! Bachoge kaise?", the monkey who "forgot" his heart on the tree; a living Mithila line painting; a real station monkey wants Dadaji's bananas, Mithi tries the same trick, Dadaji wakes and holds them up. The recording ran 58 s: pauses inside lines were shortened and it plays 7% faster, so keep the next script under 90 words (next episode: no ending where the children replay the tale) [look: train at a station, safar, safar, Dadaji and a monkey]
