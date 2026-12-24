@@ -1,0 +1,79 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "दादी! गिलहरी की पीठ पर किसकी उँगलियाँ?",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, amazed discovery, a loud excited whisper, quick"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "लोक कथा में कहते हैं, समंदर पर एक पुल बन रहा था।",
+  "gap": 0.2,
+  "style": "old grandmother voice, eyes shining, lively storyteller, making her curious, quick"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "बड़े-बड़े वानर, पहाड़ जैसे पत्थर ला रहे थे।",
+  "gap": 0.2,
+  "style": "old grandmother voice, big and grand, lively storyteller"
+ },
+ {
+  "id": "b2",
+  "who": "dadi",
+  "say": "और एक नन्ही गिलहरी, रेत में लोटती, और पुल पर झाड़ देती।",
+  "gap": 0.25,
+  "style": "old grandmother voice, suddenly small and tender, a smile, quick and lively"
+ },
+ {
+  "id": "b3",
+  "who": "mithi",
+  "say": "बस? इतनी सी रेत?",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, surprised, a little disappointed"
+ },
+ {
+  "id": "b4",
+  "who": "dadi",
+  "say": "वानर भी यही बोलकर हँस पड़े!",
+  "gap": 2.7,
+  "style": "old grandmother voice, amused, lively"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "पर राम ने, उसे हथेली पर उठा लिया।",
+  "gap": 0.45,
+  "style": "old grandmother voice, quiet, warm, tender, almost a whisper"
+ },
+ {
+  "id": "c2",
+  "who": "mithi",
+  "say": "फिर? क्या बोले?",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, holding her breath, soft and curious"
+ },
+ {
+  "id": "c3",
+  "who": "dadi",
+  "say": "बोले, मदद कोई छोटी नहीं होती।",
+  "gap": 0.5,
+  "style": "old grandmother voice, calm, deeply meant, warm"
+ },
+ {
+  "id": "c4",
+  "who": "dadi",
+  "say": "और प्यार से पीठ पर उँगलियाँ फेरीं। बस, निशान रह गए!",
+  "gap": 2.7,
+  "style": "old grandmother voice, tender, slow at first, then a delighted little surprise"
+ },
+ {
+  "id": "d1",
+  "who": "mithi",
+  "say": "दादाजी, हिलना मत!",
+  "gap": 2.6,
+  "style": "tiny high sweet childlike voice, mischievous loud whisper, holding back a giggle"
+ }
+]
