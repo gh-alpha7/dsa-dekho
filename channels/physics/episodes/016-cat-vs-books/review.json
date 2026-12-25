@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "round 2: caption now gives the rule at every joint; own runs agree with all numbers, sources opened; check book 5 and 6 at the line in the video",
+  "files": "62fd0c165ac35f28"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "round 2: short impossible claim proved at 0.6 s, very sendable; optional: shorter sum, lighter caption sentence; check books 5 and 6 at phone size",
+  "files": "62fd0c165ac35f28"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "round 2 on the rebuilt video: text, numbers, safe area correct; counter, cover and crash framing fixed; minor: right end of the 40-book fan leaves the picture",
+  "files": "4f25f5ae1c50c8c6"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "round 2 on the rebuilt video: loop seam clean, frame 0 works as cover, clear without sound, -14.5 LUFS, no gaps",
+  "files": "4f25f5ae1c50c8c6"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "title": "She Pushed It Off The Table. It Just Stayed.",
+ "topic": "A cat pushes the top book of a pile completely past the table edge and it does not fall. Equal steps crash before the top book is fully out, steps that shrink from the top down hold: 11, 6, 4, 3 and 2 cm with five 25 cm books. Forty books reach two whole book lengths out. How many of them are fully past the edge?",
+ "answer": "5",
+ "caption": "Her hobby: pushing things off tables. This one just… stays there. 🐈‍⬛📚\n\nThe top book is completely past the edge, with no glue. The trick: the MIDDLE of the pile must stay above the table. And at every level, the middle of all the books above must still have a book under it.\n\nTry it with 5 books of the same size, 25 cm long. Start with a neat pile at the edge and push: top book 11 cm, top two 6, top three 4, top four 3, all five 2. (Other size? 44%, 24%, 16%, 12%, 8% of the length.)\n\nAnd there is no limit: on paper, 1,674 books get a whole metre out. A physics simulation with perfectly flat, stiff books. The cat is just drawn 😅\n\nPause at the 40 books: how many are FULLY past the edge? 👇 Send this to someone who'll bet you it can't work.\n\n#physics #cat #books #balance #simulation",
+ "beats": [
+  "look: a lilac living room wall with big round paper shapes and a framed picture, a low wooden table that ends in the middle of the picture. On it a pile of five thick books in five colours (top one yellow), left of it a black paper-cut cat with white paws, a pink nose and huge yellow eyes. A dashed white line goes straight up from the table edge",
+  "0-1.3 s: PUSHED OFF THE TABLE. / IT STAYS. In the first frame the cat's long black arm is already shoving the top yellow book outwards. At 0.6 s the back end of the book passes the dashed line with a bright note, the line flashes green: the whole book is now over nothing. The arm goes back",
+  "1.3-3.6 s: the book just stays. A tag NO TABLE UNDER IT with an arrow points to the air below. Second line changes to NO GLUE. The cat stares, tilts her head, blinks, her tail beats: a question mark pops up over her head",
+  "3.6-5.4 s: quick cut. CAN ANY PILE DO THIS? / TRY EQUAL STEPS. Five books in a neat even staircase. A big round dot marks the MIDDLE OF THE PILE, still over the table, green. The cat pushes the lowest book, everything moves one more step, the dot creeps to the dashed line",
+  "5.4-7.6 s: the dot crosses the line and turns red: DOT PAST THE EDGE = CRASH. The whole pile tips over slowly, then thunders to the floor, the camera pulls back to show it. The cat looks down over the edge, very pleased",
+  "7.6-11.9 s: TOP BOOK FIRST. / THEN SMALLER STEPS. A neat pile again. Five pushes, faster and faster, the paw goes one book lower each time, each with a note one step higher and a label that stays: 11 CM, 6 CM, 4 CM, 3 CM, 2 CM. The dot moves too, but stops before the line and stays green",
+  "11.9-14.0 s: 11+6+4+3+2 = 26 CM / BOOK = 25 CM. The top book is past the edge again and the pile stands. The cat is proud of herself, eyes closed",
+  "14.0-16.5 s: GO FURTHER? / ADD BOOKS BELOW. The camera pulls back while the tower grows, each new book goes in at the bottom with a step a bit smaller than the last one, notes run up, a counter runs from 5 to 40. It becomes a huge curved tower that hangs over the edge like a wave, the tiny cat beside it looks up with her mouth open",
+  "16.5-18.9 s: 40 BOOKS. NO GLUE. / 2 WHOLE BOOKS OUT. Two white outlines of a book, 1 and 2, are laid end to end from the dashed line to the tip of the tower: they fit. The green dot is still over the table",
+  "18.9-23.5 s: the camera flies close to the top of the tower. HOW MANY BOOKS ARE / FULLY PAST THE EDGE? The dashed line cuts clearly through the staircase, so you can count. A tag counts down: SHE PUSHES IN 4, 3, 2, 1. The camera drifts slowly, notes tick. Traps: most people will say 1, or count a book that is still 1 cm over the table",
+  "23.5-26.5 s: back to the whole tower. ONE MORE PUSH. The cat pushes the lowest book a tiny bit, the dot crosses the line and turns red, and the whole tower goes over in one long slow curve like a falling tree, then lands as a long fan of 40 books, a rattle of soft notes, the camera follows. The cat enjoys it",
+  "26.5-27.0 s: a big book cover flies across the picture, behind it the first scene, the arm already pushing: perfect loop"
+ ],
+ "sound": "No voice. A soft tiptoe groove of plucked notes and a quiet kick. Each push is a gentle slide sound and one kalimba note in one major pentatonic scale, higher each time. The moment the book is fully past the line: a clear bell-like note, then the groove stops for a breath while nothing happens. Crashes: soft wooden thuds and kalimba notes on the real hit times of the simulation, thinned to at most 12 a second.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: every book in the pushes, the standing and both crashes.",
+   "checked": "vertical/sim.py: rigid flat books seen from the side, gravity 9.81 m/s2, friction 0.2 between all surfaces, no bounce, no air, fixed time step 1/480 s, contacts solved by sequential impulses. Books 25 cm long and 3.75 cm thick, all the same, perfectly stiff and flat; table 55 cm high, real time. Forces: gravity, contacts with table, floor and books, and the paw, which pushes one book sideways from behind (no friction on the paw). vertical/cues.py saves each film frame and stops the build if a claim is not so. Not simulated: the cat (drawn, her arm follows the simulated paw), and the growing of the tower from 5 to 40 books (each stage uses the same balanced recipe; it is a fast build-up, not a real way of building)."
+  },
+  {
+   "claim": "PUSHED OFF THE TABLE, IT STAYS: the top book is completely past the table edge.",
+   "checked": "Books stick out 2, 5, 9, 15 and 26 cm (lowest to top). The top one is 25 cm long, so its back end is 1 cm past the edge: 0.040 book lengths in the simulation. It rests on the book below it, so the tag on screen says NO TABLE UNDER IT, not that it floats. It stands without moving until the scene ends."
+  },
+  {
+   "claim": "TRY EQUAL STEPS crashes, because the middle of the pile passes the edge.",
+   "checked": "Steps of 4.75 cm. Four steps stand (the middle is 3 cm inside the edge); in the fifth, when all five books are pushed one step out, the middle (the average place of the five equal books) crosses the edge and a tenth of a second later the pile tilts visibly. A pile that is not held falls when the centre of mass of all that lies above the edge is past the edge: the three sources in the next entry. Not only this step size: with equal steps, n books can never reach further than n/(n+1) of a book, so the top one never gets fully past (checked by code up to 40 books, and by hand: the middle of n books is (n+1)/2 steps out, which may be at most half a book)."
+  },
+  {
+   "claim": "TOP BOOK FIRST, THEN SMALLER STEPS: 11, 6, 4, 3, 2 cm hold with five 25 cm books, 26 cm in all.",
+   "checked": "At every joint the middle of all books above is at least 0.75 cm inside the edge of the book (or table) below. The same pushes in the simulation, one after the other, stand. With each push wrong by up to 3 mm all of 10,000 random piles still stand, up to 5 mm 97%. The most possible is 1/2, 1/4, 1/6, 1/8, 1/10 of a book; on paper 4 books are enough (25/24 of a book), the fifth gives room for mistakes. Each group of books must have its middle over the one below, at every joint: sites.pitt.edu/~jdnorton/Goodies/block_stacking/block_stacking.html, arxiv.org/pdf/0710.2357, web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/24.36.html. Percentages in the caption: 11/25 = 44%, 24%, 16%, 12%, 8%."
+  },
+  {
+   "claim": "40 BOOKS, 2 WHOLE BOOKS OUT.",
+   "checked": "Each step is 95% of the most possible (book k from the top is 0.95/(2k) of a length past the one below). Reach 0.95 x 2.1393 = 2.03 book lengths = 50.8 cm. In the simulation the tower stands by itself for 7 seconds and no book moves more than 0.3 mm. On paper 31 books are enough for 2 lengths."
+  },
+  {
+   "claim": "No limit; 1,674 books reach a whole metre (caption).",
+   "checked": "A metre is 4 lengths of 25 cm. The sum 1/2 + 1/4 + 1/6 + ... passes 1, 2, 3, 4 at 4, 31, 227 and 1,674 books (own code). The sum grows without end (Pitt and arXiv pages above). 'On paper' = equal, stiff, perfectly flat books."
+  },
+  {
+   "claim": "Closing question: 5 of the 40 books are fully past the edge.",
+   "checked": "Back ends of the seven highest books, measured from the edge in the simulation, in book lengths: +1.03, +0.56, +0.32, +0.16, +0.04, then -0.05, -0.13. So five are past it; the fifth by 1 cm, the sixth is still 1.3 cm over the table. The close-up is large enough (420 pixels per book) that these gaps are 18 and 22 pixels, on both sides of a thin bright line, and the air past the line is tinted."
+  },
+  {
+   "claim": "One more push and all of it falls.",
+   "checked": "The spare room is 0.6 cm. The paw pushes the lowest book by up to 2.5 cm; the middle is over the edge after 0.27 s, then gravity does the rest. The camera pulls back; real time."
+  }
+ ]
+}
