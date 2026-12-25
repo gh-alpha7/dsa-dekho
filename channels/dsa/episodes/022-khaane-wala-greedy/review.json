@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS first round: 11 weddings max 4, first-start 1, shortest 2, quiz 3 re-computed over all subsets, exchange proof checked in two university sources; optional: show EK TIME PE EK on screen",
+  "files": "65bb8fa5e83322e7"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS first round: strong opening joke, no repeat of the last ten; b3 is the densest line, so the picture must show each short tent knocking out two neighbours; no wedding setting in the next episodes",
+  "files": "65bb8fa5e83322e7"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS second round: face clean, finger on the lips, 4 PM label over its tent, Bunty inside the frame, quiz tents in five colours; captions, numbers and spelling right",
+  "files": "bdcbd3a36bc8b498"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS both rounds: frame 0 works as cover, change on all 21 lines, clear without sound, -14.4 LUFS, no gaps; minor: 2-3-4 run is fast",
+  "files": "bdcbd3a36bc8b498"
+ }
+}

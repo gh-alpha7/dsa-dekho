@@ -1,0 +1,37 @@
+{
+ "title": "Ladke Wale Ho Ya Ladki Wale? Khaane Wala! | Greedy (Activity Selection)",
+ "topic": "Greedy algorithm: activity selection (interval scheduling)",
+ "answer": "3",
+ "caption": "\"Beta, ladke wale ho ya ladki wale?\" Aunty... KHAANE WALA! 😂🍽️\n\nBunty ke paas nyota ek bhi nahi, par aaj shehar mein 11 shaadiyan hain. Niyam: starter se gulab jamun tak, poori shaadi. Ek time pe ek hi. (Aane-jaane ka time yahan zero maana hai.)\n\n❌ Jo sabse pehle SHURU: sirf 1\n❌ Jo sabse CHHOTI: sirf 2\n✅ Jo sabse pehle KHATAM: 4!\n\nTareeka: khatam hone ke time se sort karo. Pehli pakdo, jo usse takraye woh cut, phir bachi hui mein se sabse pehle khatam wali. Yahi hai Greedy: har baari abhi ka sabse accha option lo, peeche mudke mat dekho. Sort mein O(n log n), phir bas ek chakkar.\n\nDhyan rahe: greedy har sawaal pe sahi nahi hota. Yahan hota hai, kyunki jo sabse pehle khatam ho, usse aage ke liye sabse zyada time bachta hai. Interview mein yahi sawaal aata hai: ek meeting room, sabse zyada kitni meetings?\n\nAb tum. 5 shaadiyan: 9 se 18, 10 se 14, 13 se 16, 15 se 19, 20 se 23 baje. Bunty zyada se zyada kitni poori khaayega? Number comment karo 👇\n\nUs dost ko bhejo jo shaadi mein sirf khaane jaata hai 😄\n\n#dsa #greedy #algorithms #codinginterview #leetcode",
+ "beats": [
+  "New look for the channel: wedding night market colours (rani pink, marigold, deep plum), one whole day as a wide board from 8 in the morning to 12 at night; every wedding is a striped tent whose WIDTH is its real time, with a gulab jamun on the end pole. Bunty is a thin boy in a borrowed safa; his belly grows with every wedding he finishes.",
+  "a1, frame 0: close-up at a buffet: Bunty, cheeks full, holds a plate with a huge swaying tower of puri, paneer and gulab jamun; an aunty with big glasses and jhumkas leans in with narrow eyes. Big title BIN BULAYE! Her speech bubble LADKE WALE? / LADKI WALE? points left, then right.",
+  "a2: Bunty looks left, right, swallows (lump goes down), KHAANE WALA! slams over the screen, aunty's glasses jump off her nose, one gulab jamun rolls off the tower.",
+  "a3: an empty invitation card NYOTA: 0 is stamped; then the day board: eleven tents pop up one after the other, counter to 11 SHAADIYAN.",
+  "a4: 1 DIN = ? SHAADI over the board, Bunty at the left edge with a spoon and fork, drooling.",
+  "b1: one tent big: Bunty is carried through it on a belt, STARTER, MAIN COURSE, GULAB JAMUN; a clock hand goes round; stamp POORI SHAADI.",
+  "b2: PEHLE SHURU?: the longest tent lights up (8 to 23), Bunty creeps through it while the sun goes down and the moon comes up; the ten other tents fall over one by one: MISS. TOTAL 1.",
+  "b3: SABSE CHHOTI?: the two smallest tents (one and a half hours) light up; each one kicks its two good neighbours away with an elbow, those get red crosses. TOTAL 2.",
+  "c1: SHURU is crossed out on all start poles; flags pop up on all end poles; a glowing line sweeps in from the left and stops at the very first flag: 12 BAJE.",
+  "c2: that tent hops down to the red carpet at the bottom; Bunty goes in thin, comes out with a small belly, at 12 on the dot, thumbs up: FREE!",
+  "c3: a pair of scissors cuts the three tents that overlap with it: they collapse. The line moves on to the next flag.",
+  "c4, c5, c6: 2, 3, 4: each time the line stops at the next end flag, the tent drops onto the carpet, the overlapping ones are cut, Bunty's belly grows; at 4 a shirt button flies at the camera.",
+  "c7: the carpet with four tents in a row, very round Bunty: 11 MEIN SE 4, stamp ISSE ZYADA? NAHI!",
+  "d1: two day bars above each other: one first wedding ends at 12, the other at 16; the green rest BACHA HUA DIN is long above and short below.",
+  "d2: title GREEDY with golden light, Bunty in the middle hugging a mountain of gulab jamun: LAALCHI.",
+  "d3: the same tents turn into blocks of an office calendar, MEETING ROOM 1; the four chosen ones stay green.",
+  "e1: wedding number four at night: Bunty, round as a ball, bumps into the same aunty; she is filling steel tiffin boxes from the buffet.",
+  "e2: she turns round, cheeks full, finger on her lips: MAIN BHI KHAANE WALI! Tiffin tower wobbles.",
+  "g1, g2: quiz board, new layout: five tents with their times written on them: 9-18, 10-14, 13-16, 15-19, 20-23. ZYADA SE ZYADA KITNI? stays to the end. The answer is not shown."
+ ],
+ "facts": [
+  {"claim": "Eleven weddings in a day; at most 4 can be attended completely, one at a time.", "checked": "vertical/cues.py goes through all 2,048 subsets of the eleven intervals: the largest without overlap has 4. No wedding ends at the exact time another one starts, so touching does not matter. Travel time is taken as zero (caption says so)."},
+  {"claim": "First to start: total 1 (it runs from 8 to 23). Shortest first: total 2.", "checked": "cues.py runs both rules: earliest start gives 1. The two shortest (11:30-13:00 and 18:00-19:30, 1.5 h each, every other wedding is longer) leave room for none of the rest: 2."},
+  {"claim": "Each of the two short ones made him miss two good ones.", "checked": "cues.py asserts it: 11:30-13:00 overlaps 9-12 and 12:30-15; 18:00-19:30 overlaps 15:30-18:30 and 19-22:30. These four are the best plan."},
+  {"claim": "First to end: 9-12, 12:30-15, 15:30-18:30, 19-22:30 = 4, the maximum.", "checked": "cues.py runs it and compares with the brute force. In general it is always the best for this question: exchange argument, CLRS chapter Greedy Algorithms (activity selection problem); Kleinberg and Tardos, Algorithm Design 4.1 (interval scheduling: earliest start and shortest interval fail, earliest finish is optimal)."},
+  {"claim": "The earlier he is free, the more of the day is left.", "checked": "The wedding that ends first leaves the largest part of the day, so any plan can swap its first wedding for this one without losing any."},
+  {"claim": "The method is called greedy, which means laalchi.", "checked": "Dictionary meaning of greedy; standard name of the method. The caption says that greedy is not right for every problem."},
+  {"claim": "In interviews the same problem comes as a meeting room.", "checked": "Known as 'maximum meetings in one room' / LeetCode 435 Non-overlapping Intervals (same earliest-end rule)."},
+  {"claim": "Quiz: 9-18, 10-14, 13-16, 15-19, 20-23: at most 3.", "checked": "cues.py: brute force 3, only by 10-14, 15-19, 20-23. First to start and shortest first both give 2, so the question separates the methods."}
+ ]
+}
