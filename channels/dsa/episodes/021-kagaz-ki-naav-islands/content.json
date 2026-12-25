@@ -1,0 +1,53 @@
+{
+ "title": "Is Chhat Pe Kitne Taalab? 3 Second! | Number of Islands (BFS on a grid)",
+ "topic": "Number of Islands (BFS / flood fill on a grid)",
+ "answer": "4",
+ "caption": "Is chhat pe kitne taalab? 3 second mein gino! 🌧️ Paanch bola? Phans gaye 😄 (Jawab: 6)\n\nDo taalab sirf KONE se chhoo rahe the. Aankh ne unhe ek gin liya, par kagaz ki naav kone se nikal hi nahi payi.\n\nTareeka: tile ek ek karke, line se dekho. Sookhi ya rangi hui? Aage. Bina rang ka paani? Nayi naav, count +1, aur jahan tak side se side paani juda hai, sab rang do. Jitni naav, utne taalab.\n\nYahi hai interview ka \"Number of Islands\". (Wahan paani ki jagah zameen ke tukde ginte hain, tareeka wahi.) Rang BFS se failao ya DFS se, ginti same. Aur har tile ka kaam bas gine-chune baar: 10 lakh tile, toh kaam bhi 10 lakh ke hisaab se, O(rows x columns).\n\nAb tum: reel ke end wali 5x5 chhat, kona chhue toh alag. Kitni naavein lagengi? Number comment karo 👇\n\nUs bhai ya behen ko bhejo jisne tumhari copy ke panne phaade the 😂\n\nGraph Series #8. Yaad hai? Zombie wale reel mein har baari sabse paas wala bahar ka banda pakda jaata tha. Us algorithm ka naam?\n\n#dsa #bfs #graphs #codinginterview #leetcode",
+ "beats": [
+  "Terrace maps (# water, . dry, 8x8 main): .##.##.# / .#...#.# / .#####.. / .......# / .##...## / .##..... / ...##.#. / ...##.##. Quiz 5x5: ##..# / .#.## / ..#.. / ##.## / #####. New look for the channel: bright morning after rain, terracotta tiles from above, blue puddles that mirror the sky, real paper boats folded out of a squared maths page.",
+  "a1, frame 0: the whole wet terrace with its blue puddles fills the screen, last drops splash rings into them, a cat sits on a dry tile. Giant title KITNE TAALAB?",
+  "a2: 3, 2, 1 as huge numbers stamped over the terrace, each with a splash; the puddles stay visible so the viewer can really count.",
+  "a3: a stamp 5? slams in, then a red cross and PHANS GAYE!",
+  "a4: two cartoon eyes over the terrace go dizzy and cross-eyed; a paper boat sails in and pushes them away.",
+  "b1: Chhotu (small boy, raincoat, missing tooth) rips a page out of a notebook with DIDI KI MATHS COPY on it; the page (with sums on it) folds in three steps into a boat.",
+  "b2: back on the terrace; a yellow frame checks the tiles one after the other. Tile 1 dry: hop. Tile 2 water: the boat drops in with a splash. Counter NAAV: 1.",
+  "b3: pink colour runs out from the boat, tile by tile, in the order of a real BFS: down the left arm, along the bottom, and up the right arm, the boat rides in front. The whole U-shaped pond is pink. 1 TAALAB = 1 NAAV.",
+  "c1: the yellow frame goes on: coloured tile, dry tile, then the right arm which looks like a new pond, but it is pink already: stamp GIN CHUKE. A dotted line shows how the boat came round.",
+  "c2: the frame meets plain blue water top right: second page, second boat, yellow colour. Then a third boat, green, on the right.",
+  "c3: camera flies close to the pond at the left that looks like a figure of eight. Boat 4 colours the upper half orange and bumps its nose against the corner again and again; a magnifier shows the two water tiles meet in one point only. KONA = RAASTA NAHI.",
+  "c4: boat 5 drops into the lower half and colours it purple. ALAG TAALAB! The 5 of the start is crossed out.",
+  "c5: boat 6; camera back to the whole terrace in six colours, six boats bob and are counted 1 to 6. 6 NAAV = 6 TAALAB.",
+  "d1: Didi stomps in from the right with an empty notebook cover: pages missing. MERI COPY?!",
+  "d2: Chhotu, sheepish grin, points down: six boats with sums on their sails float by.",
+  "e1: title NUMBER OF ISLANDS like an exam sheet, stamped INTERVIEW.",
+  "e2: the wave of the first graph reel: colour runs through the U pond again with the step numbers 0, 1, 2, ... on its tiles, near ones first. On CHHAT BHI GRAPH HAI every wet tile shrinks to a dot, a line grows wherever two sides touch, the grid turns into six separate small graphs. At the corner no line grows.",
+  "e3: a paint app window: a bucket tips over a drawing of a kite, colour fills exactly the area up to its outline.",
+  "g1, g2: quiz terrace 5x5 with corner traps in the middle and two ponds that are secretly one along the bottom row, rule chip KONA CHHUE = ALAG and KITNI NAAVEIN? stay until the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "Main terrace: 6 ponds when only sides join, 5 if you count a corner touch as joined.",
+   "checked": "vertical/cues.py runs the scan with BFS on the grid, 4 neighbours: 6; 8 neighbours: 5. Asserted. So whoever says 5 counted the corner pair as one."
+  },
+  {
+   "claim": "The boat of the first pond also reaches the right arm, so the scan finds it coloured.",
+   "checked": "cues.py: BFS from row 0 column 1 reaches row 0 column 4 last, on the longest shortest path; asserted."
+  },
+  {
+   "claim": "One boat per connected area, number of boats = number of ponds. Works with BFS or DFS, time O(rows x columns).",
+   "checked": "Standard connected components: every tile is scanned once and entered at most once, each entry looks at 4 neighbours."
+  },
+  {
+   "claim": "It is the interview question 'Number of Islands' (LeetCode 200).",
+   "checked": "https://leetcode.com/problems/number-of-islands/ : land cells joined horizontally or vertically. The caption says that there land is counted instead of water."
+  },
+  {
+   "claim": "The bucket tool of a paint app fills this way (flood fill).",
+   "checked": "https://en.wikipedia.org/wiki/Flood_fill : flood fill is used in the bucket fill tool of paint programs to fill connected, similarly coloured areas."
+  },
+  {
+   "claim": "Quiz 5x5: 4 boats.",
+   "checked": "cues.py: 4 neighbours 4 ponds, 8 neighbours 1 pond. Asserted."
+  }
+ ]
+}

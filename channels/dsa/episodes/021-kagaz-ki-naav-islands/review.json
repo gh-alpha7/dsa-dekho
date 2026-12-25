@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS, asked twice (quiz grid and e2 changed after the first pass): 6 ponds by sides, 5 with corners, quiz 4, BFS order re-computed; e3 picture must not show step numbers",
+  "files": "aef3eb1c96687733"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS, asked twice: first round advised another quiz answer than the trap answer 5 and a simpler e2, both done; optional: e3 is the first line to cut",
+  "files": "aef3eb1c96687733"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS second round: heading clear of the counter, sums on the boats complete, captions and numbers right; minor: ring crosses one small sum at 26.9 s",
+  "files": "be24ba4a02880b69"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS both rounds: frame 0 works as cover, change on all 19 lines, clear without sound, -14.5 LUFS; minor: calm moment at 10.8 s",
+  "files": "be24ba4a02880b69"
+ }
+}
