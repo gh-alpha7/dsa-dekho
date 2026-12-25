@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [loop] Ek Dandi falls over like a domino, rolls round the edge of the screen and stands up where he began
 - [loop] Two stickmen chase each other through a round space station; the one in front is also the one behind
 - [silent] Ek Dandi wins every fight, then a grandfather takes him along as a walking stick (013 already ends with a dog using him as a stick: needs a new twist)
 - [story] Captain Jugaad repairs the villain's robot by mistake, one second before it hits him
@@ -32,3 +31,4 @@
 - [story] Uncle Gyaani freezes a wedding sweet queue; a small boy only asks "phir kya hua?", each question melts a guest and freezes Uncle a bit more, until the story reaches this very wedding and he must say "pata nahi"; then the boy gives the same advice himself and eats alone (014; reviewer: leave Uncle Gyaani's ice alone for a while)
 - [loop] Picture inside a picture: Cap laughs at a tiny man in his magnifying glass and gets a flick from a giant finger; pull back to Moustache, then to a cook who wears a saucepan as a helmet, then to the giant who lifts it off: Cap himself; TAPLI KA KARMA (015)
 - [story] Liliput Gang challenges Somwaar Singh one day too late (Monday was yesterday), falls into his chai, takes it for a pool and drinks it empty; bina chai ke har din Somwaar hai; at the second glass eleven are full and the twelfth only drinks coffee (016)
+- [loop] Ek Dandi is the minute hand of an alarm clock: a sleeper pushes him back five minutes, then kicks him, he topples like a domino three times round the dial and it is 10; the sleeper winds the whole morning back to just before 7 and, not late any more, goes to sleep again; 5 MINUTE AUR (017)

@@ -1,0 +1,45 @@
+{
+ "title": "Time Peeche Karne Ki Power... Aur Ye Kya Kiya! | 5 Minute Aur",
+ "topic": "Loop: Ek Dandi is the minute hand of an alarm clock at 7:00. A sleeper pushes him back five minutes, then kicks him: he topples like a domino three times round the dial and it is 10. The sleeper wakes up, winds him and the whole morning back to just before 7, is not late any more, and so goes to sleep again; the alarm rings",
+ "answer": "10 baje",
+ "caption": "Time peeche karne ki power mil jaaye, tab bhi hum yahi karenge. 😂⏰\n\nAur ye video khatam hi nahi hoti, kyunki ye banda phir so jaata hai.\n\nDhyan se dekho: jab uski aankh khuli, ghadi mein kitne baje the? 👇\n\nUs dost ko bhejo jo roz bolta hai \"bas 5 minute aur\".\n\n#stickman #animation #loop #comedy #neend",
+ "beats": [
+  "Silent, 12 s, perfect loop, music at 120 beats a minute, hits on a beat or half-beat. An Indian house roof at dawn, the whole picture is sky: pink and violet at 7, blazing yellow at 10. A man sleeps on a charpai (rope bed) under a striped sheet, head on the right, feet on the left. Behind the bed stands an alarm clock as big as he is, with two bells and all twelve numbers. Its short black hour hand is an ordinary hand; its long minute hand is Ek Dandi, the channel's coral-red line with two dots for eyes. The rule of this world: the clock makes the time, not the other way round. Turn the hand, and the sun and the sky have to follow. Only words on screen, at the cover and the end: 5 MINUTE AUR (five more minutes)",
+  "0.0 Cover: it is 7:00, the clock rings like mad, bells and hammer a blur. From under the sheet a long rubbery arm has come up, the man's eyes are shut, and one finger pushes Ek Dandi away from the 12, backwards. Ek Dandi pushes against it, trembling, eyes wide open on the finger. Words above: 5 MINUTE AUR",
+  "0.5 TOK! He is flipped back to the 11: five to seven. The ringing stops dead. Silence. The hand pats the clock, tap tap, and slides back under the sheet like a snake. Snore",
+  "1.0 Ek Dandi looks at the 12, looks down at the sleeper, his eyes get narrow. You wait",
+  "1.25-2.25 Five ticks, five minutes, one after the other, tick, tick, tick, tick, he climbs back, each one a bit prouder. At 2.25 he is at the 12: TRRRING! The bed hops, the man is shaken like a mobile phone on a table, eyes still shut",
+  "2.75 This time a foot comes out at the other end of the sheet. It feels about in the air, draws back... 3.25 BAM! A kick from the left. Frozen frames, star, the ringing breaks off",
+  "3.35-4.0 Ek Dandi hangs over to the right, like a domino that cannot make up its mind. He looks down. He looks at us. Oh no",
+  "4.0-5.75 And he topples: past 1, 2, 3, down, up again on the left, over the top, faster and faster, three times round. Every number he passes hops out of his way. The black hour hand creeps 7, 8, 9, 10. And the morning has to run along: the sun shoots up on the right, the sky goes from pink to blue to blazing yellow, washing pops up on the line, clouds race",
+  "5.75 He comes to a stop upright at the 12, a little dizzy, and settles exactly on it before 6.25: it is 10:00. Silence and heat. The sheet steams, the sleeper is red like a tomato and glistens with sweat, and still smiles",
+  "6.25 His eyes open, both together, and squint at the sun. 6.5 They go to the clock and get as big as plates, his tuft of hair stands up: LATE! 6.75 He shoots up in bed, hands on his head",
+  "7.25 He looks at Ek Dandi. Ek Dandi looks at him. 7.5 The man gets a slow, sly grin. Ek Dandi: no no no",
+  "8.0-9.5 He grabs him and cranks him backwards like a handle, three times round. Everything runs in reverse: the sun is sucked down, the washing jumps off the line, clouds race back, the sky is pink again, the hour hand goes 10, 9, 8, 7. The music is played backwards too",
+  "9.5 Stop, one tick before the 12: one minute to seven. He has done it: he can turn back time, he is not late, he has the whole morning again. He beams at us, thumb up. This picture stands alone for more than half a second",
+  "10.1 And with this gift he does... a great big yawn, 10.6 and falls back on the pillow, WHUMP at 10.75. The sheet comes up over him by itself. Asleep. Ek Dandi's eyes turn slowly to us, half shut: seriously?",
+  "11.25 One tick, seven o'clock, TRRRING. The words come back: 5 MINUTE AUR. The arm comes up from under the sheet, a finger reaches for Ek Dandi. That is the first picture again: same pose, same speed, same sound. The ending causes the beginning: because he turned it back to seven, it rings; because he has time again, he sleeps"
+ ],
+ "facts": [
+  {
+   "claim": "When his eyes open it is 10:00 (answer to the caption question)",
+   "check": "vertical/cues.py has one list with the minutes since 7:00 for every moment; both hands, the sun and the sky are drawn from this number only: 0 at the start, -5 after the push, 0 after five ticks of one minute, +180 after three full turns (hour hand on 10, Ek Dandi on 12) from 5.75 s to 8.0 s, -1 after the rewind (9.5 s, three turns and one tick back), 0 at 11.25 s and until the end. Eyes shut in every scene before 6.25 s; this is the only time in the film that they open"
+  },
+  {
+   "claim": "The clock is right: pushing the minute hand one number back is 5 minutes, one full turn moves the hour hand by one number",
+   "check": "Angles from the same number: minute hand 6 degrees a minute, hour hand 210 + 0.5 degrees a minute; 180 minutes = 3 turns and 90 degrees of the hour hand, 7 to 10"
+  },
+  {
+   "claim": "The loop closes",
+   "check": "0 minutes at 0.0 s and at 12.0 s; the arm comes up in the last half second and is at the same place with the same speed at the cut"
+  },
+  {
+   "claim": "Original characters, nobody is hurt",
+   "check": "Ek Dandi is the channel's own (characters.md: one straight line, two dots for eyes, fights by leaning, spinning and falling, weakness: anybody can grab him and use him). An unnamed sleeper and a plain two-bell alarm clock without a face or a brand, drawn in code. The kick hits a clock hand, stars only"
+  },
+  {
+   "claim": "Different from loops 005, 012 and 015 and from Ek Dandi's first film 013",
+   "check": "005 and 012: a thing flies round and comes back. 015: the camera pulls back through giants. Here nothing flies away: time itself is pushed back, run over and wound back. 013 was a fight against five by becoming invisible; here he does not vanish once"
+  }
+ ]
+}

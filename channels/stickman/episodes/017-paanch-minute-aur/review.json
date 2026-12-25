@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after timing edits: clock 7:00/6:55/10:00/6:59/7:00 consistent, one answer (10 baje), eyes open only once; build must keep eyes shut from the yawn on",
+  "files": "3766bf758ba6d08e"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: relatable hook, turning back time only to sleep again; punchline now has room; build must keep the ticks rising and the 6:59 pink morning readable",
+  "files": "3766bf758ba6d08e"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Text, clock numbers and hands right at every time, no broken frames; minor: leg stump over the sheet for 4 frames at 3.3 s, dizzy stars cross the 11 and 12",
+  "files": "f528ef7abe4decc1"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new event all the time, clear without sound, no jump at the loop cut, -14.1 LUFS, no gaps; minor: title tiny for a moment as it leaves at 1.0 s",
+  "files": "f528ef7abe4decc1"
+ }
+}
