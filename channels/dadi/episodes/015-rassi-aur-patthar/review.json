@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after line c2 changed: doha, Vrind, Varadaraj, tale and rope wear all confirmed; video must show 3 marks at the start, exactly 6 at the end, one throw in f1",
+  "files": "526c1446dbbfb8b3"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look after line c2 changed: hook works, no repeat; possibly long (101 words), Chhotu's sixth fall before the doha must stay, make each coal mark readable",
+  "files": "526c1446dbbfb8b3"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Text, spelling, captions and the 6 marks right, no broken frame. Minor: at 26.6-27.3 s the running boy's far eye sticks out of his face and his fist covers the goat; at 44.75 s Chhotu's hand looks loose for 2-3 frames; the top's string crosses his forehead",
+  "files": "1274325e1f8aaa4b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new picture on every line, understandable without sound, ending lands, bed about 20 dB under the voice. Minor: Mithi's brows look more worried than amazed, end of the writing arm shows at 32.3 s",
+  "files": "1274325e1f8aaa4b"
+ }
+}
