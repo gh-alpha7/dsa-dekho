@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "round 2 on final text: own simulation agrees (19 bumps, stuck 3.84 s; big bowl 0 of 1000; alarm; yellow only), sources opened; optional: mention the 2x zoom in the sea scene",
+  "files": "4b67df3f2b59086f"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "round 2 on final text: strong first 2 s, very sendable; optional: clock tremble visible early at 7.4-9.5 s, coral must look like the sure loser",
+  "files": "4b67df3f2b59086f"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "all text, numbers and safe area correct; small notes only: 10 SECONDS visible briefly, 4x speed not labelled, snail passes behind label",
+  "files": "4df1757365cc83bc"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "frame 0 works as cover, clear without sound, loop without jump, -14.5 LUFS, no gaps; calmest stretch 18.6-22.6 s",
+  "files": "4df1757365cc83bc"
+ }
+}

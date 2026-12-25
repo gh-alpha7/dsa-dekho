@@ -1,0 +1,56 @@
+{
+ "title": "Bumps Scare Him. Fear Makes Him Bigger.",
+ "topic": "A pufferfish gets 10% wider each time he bumps into the glass, and calms down again in half a second. In a small bowl the bumps come too fast and he blows up until he is stuck; in a bowl twice as wide he stays fine, until one alarm clock is enough. Of three fish in three bowls, who gets stuck?",
+ "answer": "Yellow, the smallest one",
+ "caption": "Bumps scare him. Scared makes him bigger. Bigger means more bumps. 🐡😱\n\nThat is a loop that feeds itself, like a microphone too close to its speaker: the squeal goes round and round and gets louder. The fix is not more courage, it is more room.\n\nA simulation with three simple rules, not a real fish. (Real puffers do gulp water and puff up when threatened, and it can take them hours to recover. Please never scare one.)\n\nThree fish, same speed, same rules. Who gets stuck? 👇 The answer swims past you in the first 5 seconds. Send this to the friend who overthinks at 2 AM.\n\n#physics #simulation #pufferfish #feedbackloop #overthinking",
+ "beats": [
+  "look: a soft coral-pink wall with big round paper shapes, a wooden shelf. On it a round glass bowl full of turquoise water, closed with a cork. On the cork sits a tiny purple snail who watches everything with eyes on stalks. Beside the bowl an old alarm clock with two bells. In the bowl a round yellow pufferfish with huge eyes and little spikes. Everything is drawn like cut paper",
+  "0-2.0 s: BUMPS SCARE HIM. / SCARED = BIGGER. In the first frame the fish is already racing through a small bowl, eyes wide. First bump after 0.1 s: a flash on the glass, his spikes jump out, he is visibly wider and turns back in panic. Then the next one, and the next, about 4 a second, each one a kalimba note, one step higher",
+  "2.0-3.8 s: BIGGER = LESS ROOM. / LESS ROOM = MORE BUMPS. He fills half of the bowl, then nearly all of it, the bumps run together into a trill",
+  "3.8-5.0 s: a rubber squeak: STUCK. He fills the bowl from glass to glass, cheeks flat, only his eyes still move, up to the snail. The snail looks down at him",
+  "5.0-7.4 s: the small bowl slides away, a bowl twice as wide comes in, the same fish small again. BOWL 2X WIDER. / NOW WATCH. Bump, he puffs up; but this time a bar under the words runs full before the next bump, turns green, and he is small again with a sigh and a tiny bubble",
+  "7.4-9.5 s: HALF A SECOND / AND HE'S FINE. Bump, bar full, small again. He even smiles. Low calm notes. But from 7.6 s on the clock on the shelf trembles, more and more, and the snail stares at it: something is coming",
+  "9.5-9.9 s: silence, one tick",
+  "9.9-11.6 s: RIIING! The clock jumps, everything shakes, the snail hides in its shell, the fish is suddenly huge: 1 BIG SCARE",
+  "11.6-13.5 s: SAME BIG BOWL. / NO TIME TO CALM DOWN. The bar never gets full any more, each bump cuts it off red, earlier and earlier, the notes climb faster and faster",
+  "13.5-14.8 s: squeak, now even the big bowl is full to the glass: STUCK AGAIN. His eye looks out at us, enormous",
+  "14.8-18.2 s: the snail pulls the cork: PLOP, a curtain of bubbles, the open sea in deep blue with sun rays. NO WALLS. / NO BUMPS. The fish lets the water out in a long pffff and shrinks, a counter runs from 0 to 10 SECONDS (shown 4 times as fast), the snail rides on his back. At the end he is small, eyes closed, smiling",
+  "18.2-22.7 s: back on the wall, two shelves, three bowls, three fish: a big, puffy, grumpy coral one in front in the biggest bowl, a blue one in the middle bowl, a small cheerful yellow one in the smallest. Slow motion (written on the screen). 3 FISH. SAME SPEED. / WHO GETS STUCK? The trap: the big coral fish looks as if he will fill his bowl first. The clue: listen and look who bumps most often",
+  "22.7-23.3 s: the other two slide out, the yellow bowl grows to the middle of the picture, time picks up speed, and the fish swims straight on into the first frame, where we see what happens to him (loop: the simulation of the last scene simply goes on in the first scene)"
+ ],
+ "sound": "No voice. Every bump is one soft kalimba note in one major pentatonic scale, one step higher each time he gets bigger without having calmed down; when the bar runs full the ladder starts again at the bottom. Below it a light plucked groove. Stuck: a rubber squeak on glass. Alarm: two short synthetic bell rings, not loud. Cork: a soft pop. Sea: a warm pad, bubbles, a long breath out. Last scene: three notes, one for each fish, in slow motion, so you can hear who bumps most often.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand. Three rules: he swims straight at 40 cm/s; each bump makes him 10% wider at once; without bumps he shrinks, half a second undoes one bump, but never below his resting size. When he is as wide as the bowl he is stuck.",
+   "checked": "vertical/sim.py finds every bump by bisection, vertical/cues.py saves each film frame and stops the build if a claim is not so. The scene draws the fish as a circle of exactly that size (spikes, fins and tail are decoration and bend at the glass). After a bump he turns and swims towards the far side, 5 to 20 degrees off the line through the middle, left or right by a fixed random seed. Flat picture, no gravity, no water drag, he turns at once."
+  },
+  {
+   "claim": "BIGGER = LESS ROOM, LESS ROOM = MORE BUMPS: in the small bowl he gets stuck after 3.8 seconds.",
+   "checked": "Small bowl 20 cm wide, fish 6 cm wide at rest, 7 cm in the first frame. 19 bumps, the time between them falls from 0.32 to 0.03 s, always under half a second, so each bump comes before the last one is undone. 1,000 other random runs of this bowl: stuck every time. Same speed all the time."
+  },
+  {
+   "claim": "In a bowl twice as wide, half a second and he's fine: he stays small.",
+   "checked": "40 cm wide. Between bumps there are 0.80 to 0.85 s, more than half a second, so he is back at his resting size each time (asserted in cues.py). 1,000 random runs of 2 minutes: never stuck. It is real time; the bar fills in exactly half a second after each bump."
+  },
+  {
+   "claim": "One big scare is enough: in the same big bowl he now has no time to calm down and gets stuck.",
+   "checked": "The alarm makes him 3.7 times wider at once (6 to 22 cm, chosen) and pushes him off the glass; he touches it again at once, then the bumps are always less than 0.42 s apart, down to 0.04 s; stuck 3.6 s after the alarm. The size decides: above about 19 to 20 cm the bumps come faster than he calms down. In random runs an alarm of 3 times never does it (0 of 300), 3.4 times always does (300 of 300)."
+  },
+  {
+   "claim": "No walls, no bumps: 10 seconds in the open sea and he is small again.",
+   "checked": "From 40 to 6 cm at 10% per half second: ln(40/6) / ln(1.1) x 0.5 = 9.95 s. Shown about 4 times as fast, with a running counter of the simulated seconds."
+  },
+  {
+   "claim": "Closing question: yellow, the smallest fish in the smallest bowl, gets stuck; the other two never do.",
+   "checked": "Same speed, same rules, sizes and bowls drawn to one scale: yellow 6 cm in 20 cm, blue 6.8 cm in 32 cm, coral 16 cm in 40 cm. What counts is the room, not the size of the fish. Even on the shortest way, 20 degrees off the middle, just after a bump, blue and coral have more than 0.52 s until the next one, longer than half a second, so they always calm down completely. Random runs, 1,000 of 2 minutes each: blue 0, coral 0 stuck; yellow, 1,000 runs of 30 seconds: all stuck within 6 s. The scene runs in slow motion (0.27 times), all three at the same rate. The yellow run is the same run that continues in the first scene, with the same bowl."
+  },
+  {
+   "claim": "Real pufferfish puff up when threatened by gulping water, and recovery can take hours (caption).",
+   "checked": "McGee and Clark 2014, Biology Letters, pmc.ncbi.nlm.nih.gov/articles/PMC4298192: 'rapid gulping of water into a distensible stomach', 'three- to four-times the resting volume of the fish', recovery of oxygen use after deflating 'took an average of 5.6 h'. sciencenews.org/blog/wild-things/puffed-pufferfish-isnt-holding-its-breath. So our fish is hugely exaggerated: real ones do not grow 6 times as wide, not from one bump, and do not calm down in seconds."
+  },
+  {
+   "claim": "Like a microphone too close to its speaker (caption).",
+   "checked": "en.wikipedia.org/wiki/Audio_feedback: the sound from the loudspeaker is received by the microphone again, amplified further and passed out again; it grows when the gain of the loop is greater than 1, and distance between them helps. scientificamerican.com/article/what-causes-feedback-in-a: 'Feedback occurs when a loop between an input and output is closed.'"
+  }
+ ]
+}
