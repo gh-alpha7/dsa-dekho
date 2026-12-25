@@ -1,4 +1,5 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
+- [kahani] "Ekta mein bal hai": the father and the bundle of sticks (asked for by the owner on 2026-12-25 as the NEXT dadi episode, take it first). An old farmer has four sons who work hard but quarrel all day; he falls ill and asks each to bring one stick: each snaps easily. Four more sticks tied tightly together: none of the four can break the bundle. Alone anyone can break you, together nobody can. Lok katha
 - [kahani] "Sankranti par til-gud kyun khaate hain?": for 10-14 January, kitchen; sweet words, only what sources support
 - [doha] Kabir: "Bura jo dekhan main chala"
 - [katha] Mahabharat: Karna gives away his armour
