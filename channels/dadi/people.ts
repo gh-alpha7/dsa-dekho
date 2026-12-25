@@ -151,7 +151,8 @@ export const SAREES:Record<string,Saree>={
   mela:{saree:'#A81F3F',border:'#FFC23C',blouse:'#6E1230',fold:'#861530',motif:'buti',ink:'#F0A03C',shawl:'#1F8A8F',gajra:true},
   rasoi:{saree:'#5A3E96',border:'#FFC531',blouse:'#D6488A',fold:'#47307A',motif:'buti',ink:'#A98BE0',shawl:'#F08FA6'},
   alaav:{saree:'#E3A72F',border:'#9E1F3F',blouse:'#9E1F3F',fold:'#C48A1E',motif:'buti',ink:'#B8741A',shawl:'#27497A'},
-  naav:{saree:'#F6EEDD',border:'#17806F',blouse:'#17806F',fold:'#DCCFB2',motif:'buti',ink:'#6FB8A6',shawl:'#8E2F4E'}};
+  naav:{saree:'#F6EEDD',border:'#17806F',blouse:'#17806F',fold:'#DCCFB2',motif:'buti',ink:'#6FB8A6',shawl:'#8E2F4E'},
+  kuan:{saree:'#CFE6D6',border:'#C2362B',blouse:'#C2362B',fold:'#A9CDB6',motif:'buti',ink:'#E07A5F',shawl:'#23584C'}};
 export type Wear=Partial<Pick<Girl,'frock'|'trim'|'hair'|'wear'|'ribbon'|'legs'|'motif'|'flower'>>;
 export const MITHI:Record<string,Wear>={
   roz:{},
@@ -166,9 +167,17 @@ export const MITHI:Record<string,Wear>={
   mela:{wear:'sweater',frock:'#FFB31F',trim:'#D6336C',motif:'#FFFFFF',legs:'#2F6FA8',hair:'buns',ribbon:'#D6336C'},
   rasoi:{wear:'sweater',frock:'#159A9C',trim:'#FFF3DC',motif:'#FFD21F',legs:'#8A1F3D',hair:'pony',ribbon:'#FFD21F'},
   alaav:{wear:'sweater',frock:'#7DB93C',trim:'#FFF3DC',motif:'#B3203A',legs:'#5C2A5E',hair:'plaits',ribbon:'#FF5B3D'},
-  naav:{wear:'sweater',frock:'#2F66CF',trim:'#FFF3DC',motif:'#FF8A3C',legs:'#C9862A',hair:'buns',ribbon:'#FF8A3C'}};
+  naav:{wear:'sweater',frock:'#2F66CF',trim:'#FFF3DC',motif:'#FF8A3C',legs:'#C9862A',hair:'buns',ribbon:'#FF8A3C'},
+  kuan:{wear:'sweater',frock:'#7A3E9E',trim:'#FFF3DC',motif:'#FFC531',legs:'#23457A',hair:'pony',ribbon:'#FF6A3C'}};
 /** friends and family who are children: draw with girl(). Chhotu is about three (scale 0.7 of Mithi) */
 export const CHHOTU:Wear={hair:'boy',wear:'kurta',frock:'#F08A3C',trim:'#FFF3DC',motif:'#FFFFFF',legs:'#FFF3DC'};
 /** Chhotu in winter */
 export const CHHOTU_SARDI:Wear={hair:'boy',wear:'sweater',frock:'#E4572E',trim:'#FFF3DC',motif:'#FFD21F',legs:'#2F6FA8'};
 export const PINKI:Wear={hair:'bob',frock:'#1FA588',trim:'#FFF3DC'};
+
+/** Chhotu at the well, sky blue sweater */
+export const CHHOTU_KUAN:Wear={hair:'boy',wear:'sweater',frock:'#2F8FD0',trim:'#FFF3DC',motif:'#FFFFFF',legs:'#8A4B2A'};
+/** a hand with the first finger stretched out, its tip at x,y, pointing down at rot 0. ink: outline colour for drawn story worlds */
+export function ungli(c:C2,x:number,y:number,s:number,rot:number,skin=SKIN,ink?:string,sleeve?:string,trim='#FFF3DC'){c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);
+  for(const ps of ink?[0,1]:[1]){const g=ps?0:9,f=ps?skin:ink!;ln(c,[[-34,-168],[-56,-128],[-50,-96]],25+g,f);ln(c,[[70,-460],[22,-205]],74+g,f);oval(c,12,-172,55+g/2,56+g/2,f,-.2);for(const [X,Y] of [[62,-140],[42,-124],[18,-120]])oval(c,X,Y,20+g/2,27+g/2,f,.2);ln(c,[[-14,-160],[-8,-70],[0,-15]],30+g,f);}
+  const d=ink??SKIN2;ln(c,[[52,-150],[53,-118]],4,d);ln(c,[[30,-146],[31,-106]],4,d);ln(c,[[-20,-78],[4,-81]],3.5,d);oval(c,2,-13,8.5,11,mc(skin,'#FFFFFF',.38),-.1);if(sleeve){ln(c,[[84,-520],[50,-335]],112,sleeve);ln(c,[[49,-338],[42,-306]],104,trim);}c.restore();}
