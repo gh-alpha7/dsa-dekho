@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "ये लड़का दोस्तों से छिप क्यों रहा है?",
+  "gap": 0.15,
+  "style": "tiny high sweet childlike voice, whispering loudly, very curious, quick"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "नाव के पैसे नहीं! और घर, गंगा पार!",
+  "gap": 0.2,
+  "style": "old grandmother voice, sharing a secret, lively, quick"
+ },
+ {
+  "id": "b1",
+  "who": "mithi",
+  "say": "तो दोस्तों से माँग लेता!",
+  "gap": 0.15,
+  "style": "tiny childlike voice, as if it were the easiest thing"
+ },
+ {
+  "id": "b2",
+  "who": "dadi",
+  "say": "माँगना मंज़ूर नहीं था। चुपके से पीछे रह गया।",
+  "gap": 0.25,
+  "style": "old grandmother voice, soft, a little proud of him"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "नाव दूर निकली, तो वो गंगा में कूद पड़ा!",
+  "gap": 2.3,
+  "style": "old grandmother voice, suspense, then a burst of excitement on the last words"
+ },
+ {
+  "id": "c1",
+  "who": "mithi",
+  "say": "<gasp> इतनी बड़ी नदी में?",
+  "gap": 0.2,
+  "style": "tiny childlike voice, shocked, breathless"
+ },
+ {
+  "id": "c2",
+  "who": "dadi",
+  "say": "दोस्त साँस रोके देखते रहे। और वो, पार!",
+  "gap": 0.55,
+  "style": "old grandmother voice, hushed at first, then happy and relieved"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "तुम कभी मत कूदना! पैसे, मुझसे माँग लेना।",
+  "gap": 0.35,
+  "style": "old grandmother voice, firm for a moment, then very loving"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "पर दादी, वो था कौन?",
+  "gap": 0.4,
+  "style": "tiny childlike voice, soft and curious"
+ },
+ {
+  "id": "e1",
+  "who": "dadi",
+  "say": "लाल बहादुर शास्त्री। बड़े होकर, प्रधानमंत्री बने।",
+  "gap": 0.5,
+  "style": "old grandmother voice, slow, warm, full of respect"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "होनहार बिरवान के होत चीकने पात। यानी, होनहार बचपन से ही दिख जाते हैं।",
+  "gap": 0.5,
+  "style": "old grandmother voice, the first sentence with rhythm like a saying, the second simply explaining"
+ },
+ {
+  "id": "e3",
+  "who": "mithi",
+  "say": "दादाजी! नाव तो बँधी हुई है!",
+  "gap": 1.5,
+  "style": "tiny childlike voice, bursting with laughter, loud"
+ }
+]
