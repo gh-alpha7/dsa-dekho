@@ -1,0 +1,51 @@
+{
+ "title": "Shaadi Ki Photo Mein Fufaji Gayab! | Merge Sort",
+ "topic": "Merge Sort",
+ "answer": "3",
+ "caption": "Shaadi ki photo mein Fufaji gayab! 😂 1024 mehmaan, sabko height se line mein lagana hai. Sabko sabse naapo toh 5,23,776 naap. Merge Sort? 10 hazaar se bhi kam.\n\nTrick: do sahi lines lo (chhota aage). Bas aage wale do ko naapo, jo chhota wo photo mein. Ek line khatam? Baaki bina naape andar.\n\nAur wo do lines sahi kaise bani? Isi trick se. Akela banda khud ek sahi line hai: 1 aur 1 = 2, 2 aur 2 = 4... 10 round mein poori line. Har round mein zyada se zyada 1024 naap (n), aur round sirf 10 (log n): yahi hai O(n log n).\n\nAb tum: ek line mein 1, 2, 3. Doosri mein 7, 8, 9. Isi trick se jodo, toh kitni baar naapna padega? Comment karo 👇\n\nUs rishtedaar ko bhejo jo har shaadi mein naraaz hota hai.\n\n#dsa #mergesort #sorting #codinginterview #leetcode",
+ "beats": [
+  "a1, frame 0: a framed wedding photo fills the screen: bride and groom, relatives, and right in the front a very tall man (Lambu) grinning. Behind him only a pink turban tip and two waving hands stick out. Title FUFAJI GAYAB!, a red marker circle draws itself round the turban tip. White camera flash in the first half second.",
+  "a2: Fufaji (short, round, pink safa, huge moustache) bursts out through the front of the photo, steaming with anger, suitcase in hand, and starts to walk out. MAIN JA RAHA HOON!",
+  "a3: a rope lasso pulls him back; the lawn fills with a messy crowd of tiny guests, big counter 1024 MEHMAAN.",
+  "a4: SABKO SABSE NAAPO: measuring lines shoot between all guests at once until the screen is a red tangle, counter runs to 5,23,776. Then a green stamp: 10,000 SE KAM, with a question mark.",
+  "b1: eight guests on the lawn, a green line coming from the left and an orange line from the right, both with the shortest in front, facing each other in the middle. In each line the heads climb like stairs. Their heights in cm are under their feet. The empty PHOTO row with 8 marked places is below.",
+  "b2: the two in front (150 and 154) stand at the measuring pole, a bar drops on their heads, counter NAAP 1. The shorter one (Fufaji) jumps down into the first place of the photo row.",
+  "b3: the lines step forward, 158 against 154, then 158 against 162; each time the shorter one jumps down. NAAP 2, NAAP 3.",
+  "b4: freeze. A dashed line runs at head height from the person in front to the back of each line: everyone behind sticks out above it. LAMBE HI HAIN!",
+  "b5: naap 4, 5, 6 on the counted words, the green line is empty: KHATAM! The last two (183, 190) stroll into the photo row without the pole: BINA NAAPE.",
+  "c1: the two original lines come back with a big question mark: KAISE BANI?, then rewind.",
+  "c2: Fufaji alone in a spotlight, very proud, a yellow platform under him: 1 BANDA = SAHI LINE.",
+  "c3: eight guests in random order on eight single platforms; platforms join 1+1=2, then 2+2=4, on the words. At the end the very same two lines as in b1 stand there. ROUND 1, ROUND 2.",
+  "c4: camera pulls back to 1024 thin bars in random heights; a real merge sort runs, round 3 ... 10, small ramps melt into bigger ramps until one smooth hill stands. A pink marker shows Fufaji moving to the front. Round counter and naap counter (real count of this run, 8,958). On 'aur naap?' the two numbers stand against each other, big: 5,23,776 crossed out, 8,958 with 10,000 SE KAM.",
+  "d1: title MERGE SORT slams in; green and orange ribbons zip into one two-coloured ribbon. MERGE = JODNA.",
+  "d2: the new photo from the front: shortest first, every face behind peeks out above the one before, Fufaji huge and proud in front. Countdown and flash.",
+  "d3: the photo drops out as a print: everyone smiles, but Fufaji's eyes are shut, mouth half open. Fufaji pushes in from the side shouting MERI AANKH BAND THI!, all 1024 groan.",
+  "g1, g2: quiz board: a left line of kids with shirts 1 2 3 and a right line with shirts 7 8 9, sized by number, and the empty photo row. KITNI BAAR NAAPNA PADEGA? stays to the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "1024 guests, everyone measured against everyone: more than 5 lakh measurements.",
+   "checked": "1024*1023/2 = 523,776 pairs (cues.py)."
+  },
+  {
+   "claim": "With this trick it is always fewer than 10,000.",
+   "checked": "Joining lines of a and b people needs at most a+b-1 comparisons, so the worst case over 10 rounds is 10*1024 - 1023 = 9217. cues.py asserts it, and checks the same formula for 8 people against all 40,320 orders. The run shown needs fewer than that."
+  },
+  {
+   "claim": "Eight people, two sorted lines of four: 6 comparisons, the last two walk in unmeasured.",
+   "checked": "cues.py merges [150,158,166,175] and [154,162,183,190]: 6 comparisons, 183 and 190 are left over."
+  },
+  {
+   "claim": "Only the two in front need to be measured.",
+   "checked": "In a sorted line everyone behind is at least as tall as the one in front, so the shortest person left is one of the two in front (Princeton COS 226 slides, https://www.cs.princeton.edu/courses/archive/fall25/cos226/lectures/22Mergesort.pdf)."
+  },
+  {
+   "claim": "One person alone is already a sorted line; lines double every round; 10 rounds for 1024.",
+   "checked": "Bottom-up merge sort (same Princeton slides); 2^10 = 1024; cues.py runs it and counts 10 rounds."
+  },
+  {
+   "claim": "Quiz: lines 1,2,3 and 7,8,9 need 3 measurements.",
+   "checked": "1-7, 2-7, 3-7, then the first line is empty and 7, 8, 9 walk in. cues.py runs it both ways round: 3."
+  }
+ ]
+}

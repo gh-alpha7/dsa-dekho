@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS on the second round: caption now n per round x log n rounds; 5,23,776, 9,217 worst case, 8,958 in this run, 6 naap and quiz 3 re-computed",
+  "files": "7dbd99a2ea52d925"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS on the second round: c4 closes the 10,000 dare aloud; keep c1-c3 moving, hold 5,23,776 against 8,958 big",
+  "files": "7dbd99a2ea52d925"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS first round: text inside the area, numbers, spelling and captions right; cosmetic: BINA NAAPE label covers Lambu as he jumps, half of Fufaji's face visible under GAYAB",
+  "files": "7c594a1e41ee9644"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS first round: frame 0 works as cover, change on all 18 lines, clear without sound, -14.7 LUFS, no gaps; minor: round label restarts from 3 to 1 at the 1024 bars",
+  "files": "7c594a1e41ee9644"
+ }
+}
