@@ -1,6 +1,5 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
 - [kahani] "Sankranti par til-gud kyun khaate hain?": for 10-14 January, kitchen; sweet words, only what sources support
-- [aarti] Om Jai Jagdish Hare: what the first verse asks for
 - [doha] Kabir: "Bura jo dekhan main chala"
 - [katha] Mahabharat: Karna gives away his armour
 - [kahani] Panchatantra: the tortoise who could not stop talking
@@ -11,6 +10,7 @@
 - [katha] Mahabharat: Yudhishthir and the dog at the gate
 - [katha] Mahabharat: Arjun and the bird, the head and not the eye (dropped 2026-12-23, voice failed twice: recording 1 had line e1 at 0.69, limit 0.7, and ran 80.3 s; recording 2 left out Yudhishthir's whole line b3. The script passed both scene reviews: a lemon on a spoon, Vyas writes 'sir', storytellers say 'aankh'. Script, sources and an untested scene are on branch draft/dadi-004. Next time: split b3 into two shorter lines, review the words again, then record)
 - [katha] "Gilehri ki peeth par kiski ungliyan?": the squirrel and the bridge (folk version); verandah in the rain (dropped 2026-12-24 at the second video review: at 6.93 s one far vaanar vanishes between two frames in the wide bridge shot, the `%640` wrap in `parda()`. Script passed both scene reviews, the recording is good (match 0.93), video-look passed. All of it is on branch draft/dadi-009 with the shared drawings in people.ts, sets.ts, family.ts. Next time: keep the words and the recording, no new one is needed; take away the wrap, put the far vaanars' feet on the stones, make her tucked legs brown in the roll, build, then two new video reviews)
+- [aarti] Om Jai Jagdish Hare: "Deewar par wo kaun hai?", a horned shadow in a power cut is Malai the cat (dropped 2026-12-25 at the second video review, video-look: a loose hand without an arm on Mithi's shoulder in the last picture, 41.07-41.8 s, and elbow pieces sticking out of Dadi's shawl at 5.4-6.9 s; video-watch passed twice. Script passed both scene reviews, the recording is good (match 0.88), no new one is needed. All of it is on branch draft/dadi-011 with the shared drawings in people.ts, sets.ts, family.ts, and both faults are already mended there but not reviewed. Next time: bring the folder and the shared drawings over, build, then two new video reviews)
 ## Done
 - 001 [doha] Rahim: "Rahiman dhaga prem ka", after Mithi has a quarrel with her friend; Dadi is mending a kite string
 - 002 [katha] Ramayan: Shabari's berries (folk version), a lamp-lit shadow play; Mithi gives Dadi her own bitten ber
