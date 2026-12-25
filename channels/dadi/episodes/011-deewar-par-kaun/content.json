@@ -1,0 +1,43 @@
+{
+ "title": "Deewar Par Wo Kaun Hai? | Om Jai Jagdish Hare Ka Matlab",
+ "topic": "Aarti: the refrain of Om Jai Jagdish Hare and what it means, told in a power cut: a huge horned shadow on the wall, a small lamp, and where courage comes from",
+ "answer": "The shadow is Malai the cat. Courage came from Jagdish, whom the aarti calls: the last picture says it (Mithi turns to the shrine, its little figure of Jagdish lights up, and she folds her hands to him)",
+ "caption": "Deewar par wo kaun tha? 😳🪔\n\nBijli gul, andhera, aur deewar par do seeng! Mithi ne Dadi ke saath aarti boli, diya uthaya, aur paas gayi.\n\nJagdish = jagat + ish, yaani saare jagat ke swami. Bhakton ke sankat kshan mein door karne wale.\n\n(Aarti: Pandit Shardha Ram Phillauri, 19vi sadi.)\n\nBachpan mein andhere se darr lagta tha, to aapki dadi ya maa kya bolti thi? 👇\nUnhe ye bhej dijiye. ❤️\n\n#dadi #omjaijagdishhare #aarti #hindikahani #bachpan",
+ "facts": [
+  {
+   "claim": "Words of the refrain: ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे। भक्त जनों के संकट, दास जनों के संकट, क्षण में दूर करे॥",
+   "check": "Opened in this run: https://www.bhaktibharat.com/amp/aarti/om-jai-jagdish-hare has exactly these words; https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Om_Jai_Jagdish_Hare (stored Wikipedia copy, closing refrain) has exactly these words. https://sanskritdocuments.org/hindi/arati.html has the shorter printed form without \"दास जनों के संकट\", otherwise the same (भक्त, क्षण). The full form is used whole. Both full-form pages were read with a page-reading agent, word by word against this text"
+  },
+  {
+   "claim": "Author: Pandit Shardha Ram Phillauri, 19th century",
+   "check": "Born 1837, died 24 June 1881: https://en.wikipedia.org/wiki/Shardha_Ram_Phillauri ; author also in https://www.tribuneindia.com/news/jalandhar/tributes-pour-in-for-pt-phillauri-on-his-188th-birth-anniv and https://www.oneindia.com/2008/09/30/om-jai-jagdish-hare-author-remembered-1222843963.html . https://www.bhaktibharat.com/amp/aarti/om-jai-jagdish-hare says 1870, Wikipedia \"1870s, citation needed\": so the caption only says 19th century"
+  },
+  {
+   "claim": "Jagdish = jagat + ish, lord of the world",
+   "check": "https://www.wisdomlib.org/definition/jagadisha : compound of jagat and isha, \"the lord of the universe\"; Hindi entry \"the Lord of the World, Lord Vishnu\""
+  },
+  {
+   "claim": "\"Pal bhar mein musibat door\" is the sense of \"sankat kshan mein door kare\"",
+   "check": "sankat = trouble, kshan = moment, plain modern Hindi. Mithi doubts it and nothing supernatural happens: the FEAR goes, because with the lamp in her hand she sees that it is only Malai"
+  },
+  {
+   "claim": "A small cat near a low lamp throws a huge shadow; it grows when the flame is nearer to her, and slides down the wall to the floor when the lamp is lifted high above her",
+   "check": "Similar triangles, flame at the same low height: shadow = cat x (lamp to wall)/(lamp to cat): 30 cm x 300/40 = 225 cm, at 25 cm from the flame 360 cm. Lamp lifted to 110 cm, 60 cm from the cat, wall 240 cm behind the cat: the ray over her ears (30 cm) meets the floor 60 x 30/(110-30) = 22 cm behind her, so nothing of the shadow is left on the wall"
+  }
+ ],
+ "beats": [
+  "Two worlds. (1) A winter night at home, the power is out. New set: a prayer corner with a small carved wooden shrine, marigold strings, a hanging brass bell, one clay lamp on the floor, a big bare wall. Everything is lit by that one flame: blue dark, warm gold. Dadi in a cream saree with a teal shawl, Mithi in a coral sweater with plaits. (2) The world of the aarti, full screen: pictures made only of hundreds of small burning lamps on deep blue, lighting up one after another (a new style)",
+  "a1: Frame 0, cover: Mithi small in front, eyes wide, looking up sideways; behind her a gigantic black shadow with two horns and raised claws already moving, the claw hits something and a bell goes TING. Words: WO KAUN HAI? Second shot: extreme close-up of her eyes, the horned shadow slides over her face",
+  "a2: Dadi's face, lamp light in her glasses; her eyes flick to the wall, she has understood, a tiny smile; she holds out her hand and Mithi's small hand grabs it",
+  "b1: First the room for a moment: Dadi begins, Mithi folds her hands and moves her lips along, the horned shadow still sways behind both, TING. Then The flame fills the picture and splits into hundreds of lamps: they run into a big OM; then the OM opens into a tall quiet figure of lamps, Vishnu standing with conch, disc, mace and lotus, petals of light drifting. TING of the bell in rhythm",
+  "b2: Room, close-up: Mithi with folded hands opens one eye; behind her the shadow sways in time with the bell",
+  "b3: One house of lamps; we pull back: village, trees, river, elephant, mountains, moon, until the whole round world of lamps rests on an open lotus. The TING goes on softly under it: something is still in the room",
+  "b4: A little boat of lamps between huge waves; an old porter bent under a load in slanting rain; on \"kshan mein\" one ring of light runs over the whole screen, and in that moment the water lies flat, the rain has become falling stars, the porter stands straight",
+  "c1: Room, wide: Mithi with one hand on her hip, not convinced; behind her the shadow gets bigger and bigger until its horns touch the ceiling, she sees it, plaits fly up. TING TING",
+  "c2: Close-up: two hands, Dadi's old one gives the small lamp into Mithi's; Mithi's face lit from below, she swallows. Then 1.5 s without words: she walks with the lamp, Dadi's hand at her back; the flame comes nearer to the thing, so the shadow grows over wall and ceiling; then she lifts the lamp high over her head, the light falls from above and the shadow slides down the wall to the floor and is gone",
+  "d1: Malai the fat white cat on her hind legs, one paw on the bell rope, caught, eyes round: her ears were the horns. The bell gives one last tiny ting",
+  "d2: Dadi laughs with her whole face; the lamp is held high, the wall behind is bright and empty, Malai has only a small dark patch at her feet",
+  "e1: Mithi close, lamp held high, chin up, proud",
+  "e2: Dadi close, very soft: 'Aur himmat?' Then Mithi's face: she thinks, her eyes go to the little shrine; the lamp glows on the small figure of Jagdish in it, she folds her hands to him and smiles: that is the answer. Last picture: Dadi, Mithi and Malai before the lit shrine, on the wall one calm shadow of the three leaning together, two ears in the middle (the lamp stands low on the floor again). Stop within a second and a half"
+ ]
+}

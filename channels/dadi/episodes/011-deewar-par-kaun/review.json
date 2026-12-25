@@ -1,0 +1,12 @@
+{
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Round 2: honest hook, best exchange e1/e2; keep TING or horns alive in b4, make the silent reveal clear in three steps, no Malai before d1",
+  "files": "6e7bd82c008ec83c"
+ },
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Round 2: shadow physics, closing answer and second source solved; build notes: Malai comes closer to the flame in c1, lamp carried low until the lift, on four paws in d2",
+  "files": "6e7bd82c008ec83c"
+ }
+}

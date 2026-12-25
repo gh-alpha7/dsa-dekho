@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "दादी! दीवार पर वो कौन है?",
+  "gap": 0.15,
+  "style": "tiny high sweet childlike voice, frightened loud whisper, breathless, quick"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "डर लगा? आओ, मेरे साथ बोलो!",
+  "gap": 0.3,
+  "style": "old grandmother voice, calm, smiling, warm, quick"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे।",
+  "gap": 0.2,
+  "style": "old grandmother voice, recites the prayer softly with a clear slow rhythm, spoken and not sung, devoted"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "ये जगदीश कौन है?",
+  "gap": 0.15,
+  "style": "tiny high sweet childlike voice, very curious, quick"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "जगत के ईश! सारी दुनिया के स्वामी।",
+  "gap": 0.3,
+  "style": "old grandmother voice, full of wonder, opening the word like a gift, natural pace"
+ },
+ {
+  "id": "b4",
+  "who": "dadi",
+  "say": "भक्त जनों के संकट, दास जनों के संकट, क्षण में दूर करे।",
+  "gap": 0.3,
+  "style": "old grandmother voice, recites the prayer softly with a clear rhythm, spoken and not sung, the last part light and relieved"
+ },
+ {
+  "id": "c1",
+  "who": "mithi",
+  "say": "पल भर में मुसीबत दूर? पर वो तो और बड़ा हो गया!",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, doubting, then a squeak of alarm, quick"
+ },
+ {
+  "id": "c2",
+  "who": "dadi",
+  "say": "तो दीया उठाओ, और पास जाओ।",
+  "gap": 1.5,
+  "style": "old grandmother voice, quiet, encouraging, gentle"
+ },
+ {
+  "id": "d1",
+  "who": "mithi",
+  "say": "<gasp> अरे! ये तो मलाई है!",
+  "gap": 0.35,
+  "style": "tiny high sweet childlike voice, surprise turning into a giggle"
+ },
+ {
+  "id": "d2",
+  "who": "dadi",
+  "say": "<laugh> देखा? डर पल भर में दूर!",
+  "gap": 0.3,
+  "style": "old grandmother voice, laughing warmly"
+ },
+ {
+  "id": "e1",
+  "who": "mithi",
+  "say": "पर दीया तो मैंने उठाया था!",
+  "gap": 0.45,
+  "style": "tiny high sweet childlike voice, proud, a little cheeky"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "और हिम्मत? वो किसने दी?",
+  "gap": 1.5,
+  "style": "old grandmother voice, very soft and slow, smiling, a loving question"
+ }
+]
