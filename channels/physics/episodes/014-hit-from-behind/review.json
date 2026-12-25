@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "final script: numbers re-derived with closed-form orbits, one right answer (cat), quotes match NASA and UNLV pages",
+  "files": "adea73ce75a6911c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "final script: real paradox, bonk at 0.5 s proves it; show the pillow at once, height tag small and late (done)",
+  "files": "adea73ce75a6911c"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "all text and numbers right and inside the safe area, no broken frames; small remarks only (tag plate 13 px over, glow over the animals' feet)",
+  "files": "3c9033a7b04f2e29"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "strong cover, bonk at 0.5 s, something new on every line, clear without sound, -14.6 LUFS, no gaps, no dead time at the end",
+  "files": "3c9033a7b04f2e29"
+ }
+}

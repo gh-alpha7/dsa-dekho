@@ -1,0 +1,67 @@
+{
+ "title": "He Fires Forward. It Hits Him From Behind.",
+ "topic": "A goat with a cannon on a very high mountain keeps getting hit from behind by his own melon: slow shots land, one goes round the whole Earth, a faster one comes back a day later, only the fastest never comes back. Which animal can he never hit?",
+ "answer": "The cat",
+ "caption": "He fires forward. It hits him from behind. 🐐🍉\n\nA fast enough melon doesn't stop falling. It falls the whole time, but the ground curves away under it, so it misses the Earth again and again, until it meets the goat who fired it. Space stations stay up the same way, one lap in about 90 minutes: just falling and missing.\n\nA computer simulation with the real size and pull of the Earth, but no air, no spin and a mountain 339 times as high as Everest. Goat not to scale 😅\n\nNow think: same cannon, same direction, always level, any speed. Crab, penguin or cat: who can he NEVER hit? 👇 Send this to the friend whose jokes always come back to him.\n\n#physics #gravity #orbit #simulation #space",
+ "beats": [
+  "look: a paper-cut toy world on warm mustard yellow with big soft rings. In the middle a round blue Earth with green land, on top of it a steep mountain. On the peak a white goat with curly horns, a smug face and a red cannon that points level to the right, behind him a small powder barrel. On the planet stand three animals from the first frame on: a red crab on the right, a penguin near the bottom, upside down for us, and an orange cat asleep on the left, just behind the mountain. The melon is a striped green ball with a glowing coral trail",
+  "0-2.2 s: HE FIRES FORWARD. / IT HITS HIM FROM BEHIND. In the first frame the muzzle still flashes on the right, the glowing trail goes round the whole planet and the melon is just about to reach the goat's behind. 0.5 s: BONK!, red melon bits, the goat hops, the camera jumps in, his eyes are wide, he turns his head: nobody there",
+  "2.2-4.3 s: HOW? / START SLOW. Fire at 3.0 s, tag 3 KM/S beside the cannon. The melon drops into the sea close by, splash",
+  "4.3-6.9 s: FASTER = FARTHER. 5 KM/S. The melon flies much farther round the ball and lands on the crab at 6.0 s, who wears half of it as a helmet from now on. The two old paths stay as thin dotted lines",
+  "6.9-11.7 s: 6.5 KM/S. IT FALLS THE WHOLE TIME: a dashed straight line shows where it would go without gravity, white arrows from that line down to the path grow. Then BUT THE GROUND / CURVES AWAY, a white glow runs along the round ground under the melon. It passes over the crab, the penguin follows it with his eyes, over the sleeping cat. A small tag rides along: 3,000 KM UP, and that number never changes. The goat still looks forward through a telescope. BONK!",
+  "11.7-13.0 s: close up. The goat, with half a melon on his bottom, looks back and slowly understands: OH. / IT WAS ME.",
+  "13.0-16.0 s: SO HE DUCKS. He fires, folds cannon and himself flat, the melon whooshes over him. LAP 1, LAP 2, one note higher. NOW IT KEEPS FALLING / AND KEEPS MISSING. In lap 2 the flat goat already squints at the powder barrel, which starts to tremble",
+  "16.0-17.2 s: with a sparkle the melon turns into a little space station, a waving face in its window: SPACE STATIONS / FLY LIKE THIS, one lap only. The barrel trembles more, the goat grins at it",
+  "17.2-22.4 s: MORE POWDER! The barrel flies into the cannon. 8.7 KM/S. The melon shoots off, the picture zooms out until the Earth is small, the sky turns to night. IT SLOWS DOWN... then ...AND TURNS ROUND. A clock runs HOUR 1 ... HOUR 12 ... In a round window the goat: first flat, then he looks behind him, then he lies in a deck chair with sunglasses while day and night go by. The melon comes falling back, faster and faster, the picture rushes in: BONK!, right into the deck chair",
+  "22.4-23.8 s: 1 DAY LATER. The goat sees stars",
+  "23.8-27.4 s: EVEN MORE POWDER! 9.5 KM/S. Same far view, the old path is still there as a dotted egg. This melon runs outside the egg from the start, does not turn round and leaves the picture. In the round window the goat has tied a pillow to his behind and waits, trembling. THIS ONE NEVER / COMES BACK. He throws the pillow away and dances",
+  "27.4-32.6 s: back to the whole planet. Big: WHO CAN HE NEVER HIT? Small line below, half a second later: CANNON STAYS LEVEL. ANY SPEED. A power gauge beside the cannon swings from slow to fast and back, the cannon itself stays level. The three hop one after the other and get their name tags: CRAB (shaking under his helmet), PENGUIN (throws up his wings), CAT (still asleep); all three stay visible together for over 2 s. The trap: the penguin at the bottom looks safest, and more speed sounds like more reach. At 31.7 s the goat fires once more and the melon runs round to the place where the first frame starts"
+ ],
+ "sound": "No voice. A bouncy plucked groove, slightly silly, in one major pentatonic scale. Every shot: a soft cork pop with a low thump. The flying melon hums a tone that goes with its height. Each quarter of a lap plays one marimba note, each new lap starts one step higher. BONK: a tuned wooden block, a squashy melon sound and a short goat bleat made by synthesizer. Far away: nearly silent, only a slow glassy tick for the hours, then a falling whistle that gets louder until BONK. Pillow scene: trembling plucks, then a happy little run.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: melon as a point, only Newton's gravity of a round Earth (GM = 398,600 km3/s2, radius 6,371 km). It leaves the muzzle 3,000 km above the ground, level. No air, no spin of the Earth, no Moon.",
+   "checked": "vertical/sim.py, Runge-Kutta 4, step 1 s. vertical/cues.py calls it for every shot, saves the places for each film frame and stops the build if a result below is not so. The scene only draws these places."
+  },
+  {
+   "claim": "3 km/s and 5 km/s land; faster = farther.",
+   "checked": "sim.py: 3 km/s lands 29 degrees round the Earth after 21 minutes, 5 km/s 71 degrees round after 30 minutes. 5.5 gives 99, 5.8 gives 141 degrees. 'Faster = farther' is said between these two shots; it holds for all level shots that land."
+  },
+  {
+   "claim": "At 6.5 km/s it goes round the Earth, always 3,000 km up, and hits the goat from behind.",
+   "checked": "The speed for a circle there is the root of GM / (6,371 + 3,000 km) = 6.522 km/s, that is what the simulation uses; the screen shows it rounded to 6.5. Height stays 3,000 km to within 1 m. One lap takes 2 h 30 min. (The well-known 7.9 km/s belongs to a circle right at the ground; higher up it is less.) The same mountain cannon: NASA, science.nasa.gov/learn/basics-of-space-flight/chapter3-4, 'This time it falls completely around Earth!'"
+  },
+  {
+   "claim": "It falls the whole time, but the ground curves away.",
+   "checked": "The arrows are drawn from the straight line the melon would follow without gravity to the simulated place at the same moment. NASA, nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8: 'An orbiting spacecraft moves at the right speed so the curve of its fall matches the curve of Earth.'"
+  },
+  {
+   "claim": "He ducks, and it keeps falling and keeps missing.",
+   "checked": "With no air and nothing in the way the same circle repeats; sim.py: the same height after 2.6 laps to within 1 m. physics.unlv.edu/~jeffery/astro/orbit/newton_cannonball.html: 'being in orbit is actually being perpetually in free fall, but always NOT hitting'."
+  },
+  {
+   "claim": "Space stations fly like this (screen); one lap in about 90 minutes (caption).",
+   "checked": "NASA, nasa.gov/humans-in-space/why-do-research-on-the-international-space-station: 'orbiting the Earth every 90 minutes'. Real stations fly only about 400 km up, so they are faster and their lap is shorter than the melon's 2.5 hours. Thin air up there slows them a little, so now and then they need a push. In the video the station is drawn on the melon's path, sizes and height not to scale."
+  },
+  {
+   "claim": "8.7 km/s: it goes far out, slows down, turns round and comes back 1 day later.",
+   "checked": "sim.py: farthest point 69,238 km above the ground, back at the goat's behind after 24.1 hours. The hours on the screen are the hours of the simulation. It is a long ellipse, and every closed path comes back to where it started."
+  },
+  {
+   "claim": "9.5 km/s: this one never comes back.",
+   "checked": "Escape speed from 3,000 km up is the root of 2 x 6.522 = 9.223 km/s. At 9.5 the energy is above zero (+2.59 km2/s2): it slows down but never stops; sim.py: still 2.3 km/s when it is 7 million km away. Only the Earth's gravity is counted, no Sun."
+  },
+  {
+   "claim": "Closing question: with the same cannon, pointing the same way, level, and any speed he can never hit the cat.",
+   "checked": "A level shot starts at the highest point of its path if it is slow enough to land. It gets lower only for the first half of the way round (180 degrees) and rises again after that. So whatever has not landed after half a lap does not land at all: the far left half of the Earth is never hit. cues.py flies speeds from 0.2 to 20 km/s, no landing beyond 180 degrees. It also checks the drawn animals with the drawn size of the melon for speeds from 1.5 to 15 km/s: the crab (71 degrees) is touched, for example at 5 km/s, the penguin (150 degrees, 78 pixels tall) is touched for example at 6.1 km/s, a shot that passes over the crab, the cat (292 degrees, asleep) never, every melon passes above it without touching. The goat stands on the way, so there is no second lap; if he ducks, the second lap is the same as the first."
+  },
+  {
+   "claim": "The mountain is 339 times as high as Everest.",
+   "checked": "3,000 km / 8.849 km = 339.0. 3,000 km is the height of the muzzle."
+  },
+  {
+   "claim": "Chosen or exaggerated",
+   "checked": "Goat, cannon, melon and animals are drawn about a thousand km tall. A real mountain that high would collapse, a real melon would burst in the cannon. 'Level' means level at the muzzle; the muzzle stands 14 degrees right of the goat's place on the round Earth, so level there looks tilted by 14 degrees in the picture. The clock of the film changes: about 900 to 2,600 seconds of flight per film second, faster for later laps, and faster far away from the Earth on the two long trips. The melon hits the goat's behind 20 degrees before the full circle, because the muzzle is in front of him. Landing is where the middle of the melon reaches the ground."
+  }
+ ]
+}
