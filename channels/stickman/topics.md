@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [story] Captain Jugaad repairs the villain's robot by mistake, one second before it hits him
 - [silent] Liliput space fight inside a glass of cold drink: the bubbles are the planets
 - [silent] Archer against a hundred arrows: he steps aside once, and they draw his own outline on the wall
 - [story] Two stickmen fight over the window seat; the bus was never going to move
@@ -32,3 +31,4 @@
 - [loop] Ek Dandi is the minute hand of an alarm clock: a sleeper pushes him back five minutes, then kicks him, he topples like a domino three times round the dial and it is 10; the sleeper winds the whole morning back to just before 7 and, not late any more, goes to sleep again; 5 MINUTE AUR (017)
 - [loop] Halwai with a belan chases a laddoo thief through a ring-shaped space station; the thief laps him and bumps into his back, laddoo and belan change hands and so do the signs PEECHE / AAGE; the halwai laps him on purpose, steals the belan back, shuts his eyes for one bite and the laddoo is gone again; AAGE PEECHE (018; reviewer: keep the tiny-planet punch loop well away from this one or give it a new idea)
 - [silent] Dada ji, glasses on his forehead, takes Ek Dandi for his walking stick; scratching his back, poking a mango and leaning for a rest knock out three goons; at home, glasses on, his own stick has hung on his back all the time, three photos prove it; YAHIN THI! (019; reviewers: leave 'Ek Dandi used as a stick' and 'hero who notices nothing' alone for a while)
+- [story] Captain Jugaad cannot leave a broken thing alone and repairs the inventor's robot with a spoon; it now obeys exactly one second late, hits only the spots he has left, then the inventor, then him (high five); its laugh is late too (020; same rule as 002: leave 'one second late' alone for a while)

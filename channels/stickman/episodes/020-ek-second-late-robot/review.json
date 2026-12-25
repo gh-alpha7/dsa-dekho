@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after caption, cover and gap edits: seven +1.0 s answers, one kitchen item, rule fits characters.md and 002; build must show exact 1.0 s, punch targets and a clear spoon",
+  "files": "7d05726adfbdad94"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: caption and cover now lead with the broken robot, clock covers the silent wait; build: villain and face readable on the cover, spoon and tape during the spoken line",
+  "files": "7d05726adfbdad94"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second round: clock gone before the first HA!, working arm grows out of his own shoulder, text, spelling, captions and numbers right; minor: arm crosses his face at 6.3-6.6 s",
+  "files": "7b4462f0bd814335"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second round: all seven answers at +1.0 s on the right spot, cover, change on every line, sound-off and ending fine, -14.3 LUFS, no gaps",
+  "files": "7b4462f0bd814335"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "title": "Dushman Ka Robot Isne Khud Theek Kar Diya! 🤖 | Captain Jugaad",
+ "topic": "A giant robot breaks down with its fist one centimetre from Captain Jugaad's nose, and he cannot leave a broken thing alone: he repairs it. But everything he repairs works exactly one second late, and so does the robot",
+ "answer": "Chammach (a steel spoon)",
+ "caption": "Dushman ka robot kharab hua... aur isne KHUD theek kar diya! 🤖🔧\n\nBas ek dikkat: Captain Jugaad ka har jugaad ek second late hota hai. 😂\n\nRobot ke seene mein kitchen ki kaun si cheez lagi hai? 👇\n\nUs dost ko bhejo jo har joke par ek second baad hasta hai.\n\n#stickman #animation #robot #jugaad #hindicomedy",
+ "beats": [
+  "Set: a town square at sunset, orange and pink sky, paved ground. A teal robot, more than twice as tall as a man: round lamp eyes, a loudspeaker grille for a mouth, a square chest hatch, hose arms, fists as big as Captain Jugaad himself. On its shoulder rides the villain, a small inventor in a purple coat with goggles and two tufts of hair",
+  "a1 Cover: a broken robot, plain at first sight: dead eyes, chest hatch open, smoke, a spring that jumps out, sparks; its huge fist hangs dead in the air right in front of Captain Jugaad. Word: ROBOT KHARAB! He had his arms over his face; he opens one eye, looks past the fist into the hatch and offers to repair it. The villain on the shoulder hammers on the dead head",
+  "a2 The villain stares at him: 'Are you mad? It will hit YOU!' The fist sinks a little, Jugaad already climbs up on it like on a step",
+  "a3 Close-up of the open chest: between two burnt contacts there is a gap. 'I cannot look at a broken thing.' His hands work on their own: a steel spoon out of his pocket, KHAT, straight across the gap; three strips of yellow tape, chap chap chap; a slap. Spark. The eyes light up",
+  "b1 The robot stands up to its full height, arms wide. The villain cheers: 'It works! Now hit him!' Jugaad ducks with his arms over his head. Nothing. From the first frame of the silence a big round clock over the robot's head fills up: 0.3, 0.6. He peeks, straightens up, sees a coin on the ground two steps away and goes to pick it up. At 1.0 the fist comes down, DHOOM, exactly on the spot he has just left. Paving stones fly, a fist-shaped hole stays",
+  "b2 He looks at the hole, at the robot, at the spoon in its chest, and beams: 'Of course! Everything I fix is one second late!' He holds up one finger",
+  "m1 m2 m3 The villain shouts HIT three times. Jugaad dances across the square, one new pose at each shout; every punch lands one second later, exactly where he stood at the shout, always one pose behind him: DHOOM, DHOOM, DHOOM, three more holes. At the last one he already leans on the lamp post and yawns",
+  "c1 The villain has had enough, jumps down and grabs him from behind with both arms: 'Got him! Now hit!' The clock starts. Jugaad slides down out of the hug, the villain keeps his eyes shut and hugs only the red scarf. Jugaad stands next to him, holds up one finger and waves bye-bye. The villain opens his eyes, looks at the scarf, looks up. 1.0: DHADAAM! He is hammered into the ground like a nail, only his head looks out, stars around it",
+  "d1 Jugaad, proud: 'Well done, robot! Give me five!' and holds up his palm. The clock starts again, he does not see it. d2 Nothing comes. 'Never mind.' He turns his back to it. 1.0: the giant palm comes down, CHATAAK! Now he too is in the ground up to his neck, right beside the villain, his kadhai helmet askew",
+  "e1 Two heads side by side in the paving, face to face. The villain: 'I told you, didn't I? It will hit YOU!' The line from the beginning has come true, only late",
+  "e2 Silence. The clock fills for the last time. Exactly one second after the joke the robot gets it: HA! HA! HA! HA! It holds its belly, the spoon in its chest rattles, both heads hop with every HA. Out"
+ ],
+ "facts": [
+  {"claim": "The twist follows from Captain Jugaad's known weakness in characters.md: everything he fixes fails one second too late", "check": "Here the repaired robot obeys one second too late. b2 says the rule aloud; at first it saves him, at the end the same rule hits him"},
+  {"claim": "Every answer of the robot comes exactly 1.0 s after its trigger", "check": "cues.py computes all seven (first punch, three punches, punch on the villain, high five, laugh) as end of the spoken command + 1.0 s; scene and sound read the same numbers"},
+  {"claim": "Each punch lands where Captain Jugaad stood when the command was given", "check": "scene.tsx takes the target from his position at the command time, not from fixed numbers"},
+  {"claim": "The kitchen thing in the robot's chest is a steel spoon, one answer", "check": "It is the only object he puts in besides tape; it is seen large in a3 and stays in the open hatch to the end"},
+  {"claim": "Different from episode 002, the first one with Captain Jugaad", "check": "There his weapons break one second after a hit, one after the other. Here nothing breaks: he repairs the enemy's machine, dodges by knowing its delay, and is hit by it himself"},
+  {"claim": "Original characters, no brand, nobody is hurt", "check": "Robot, villain and set are drawn in code for this episode; hits mean stars, dust and heads that look out of the paving"}
+ ]
+}

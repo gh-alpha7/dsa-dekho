@@ -1,0 +1,15 @@
+[
+{"id": "a1", "say": "तेरा रोबोट ख़राब है? ला, मैं ठीक कर दूँ!", "gap": 0.15, "voice": "hm_omega", "speed": 1.12},
+{"id": "a2", "say": "पागल है? ये तुझे ही मारेगा!", "gap": 0.2, "voice": "hm_psi", "pitch": 1.14, "speed": 1.12},
+{"id": "a3", "say": "टूटी चीज़, मुझसे देखी नहीं जाती!", "gap": 0.95, "voice": "hm_omega", "speed": 1.12},
+{"id": "b1", "say": "ठीक हो गया! अब मार इसे!", "gap": 1.75, "voice": "hm_psi", "pitch": 1.14, "speed": 1.12},
+{"id": "b2", "say": "अरे हाँ! मेरा हर जुगाड़, एक सेकंड लेट होता है!", "gap": 0.2, "voice": "hm_omega", "speed": 1.12},
+{"id": "m1", "say": "मार!", "gap": 0.4, "voice": "hm_psi", "pitch": 1.14, "speed": 1.05},
+{"id": "m2", "say": "मार!", "gap": 0.4, "voice": "hm_psi", "pitch": 1.18, "speed": 1.05},
+{"id": "m3", "say": "मार!", "gap": 1.7, "voice": "hm_psi", "pitch": 1.22, "speed": 0.95},
+{"id": "c1", "say": "पकड़ लिया! अब मार!", "gap": 1.95, "voice": "hm_psi", "pitch": 1.14, "speed": 1.12},
+{"id": "d1", "say": "शाबाश रोबोट! दे ताली!", "gap": 0.15, "voice": "hm_omega", "speed": 1.1},
+{"id": "d2", "say": "रहने दे।", "gap": 1.15, "voice": "hm_omega", "speed": 1.22},
+{"id": "e1", "say": "बोला था ना? तुझे ही मारेगा!", "gap": 1.0, "voice": "hm_psi", "pitch": 1.14, "speed": 1.05},
+{"id": "e2", "say": "हा! हा! हा! हा!", "gap": 0.6, "voice": "hm_psi", "pitch": 0.72, "speed": 0.95}
+]
