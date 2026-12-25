@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [graph 8] Prim: the same wires, but growing from one village. Link: Dijkstra's heap, with one change: distance to the TREE, not from the start
 - [graph 9] Number of Islands: puddles on the terrace after rain, count them. Link: a grid is a graph too, each new puddle is one BFS or DFS
 - Greedy (activity selection): the most weddings in one day, go to the one that ENDS first
 - [graph 10] Multi-source BFS: one rotten tomato is bad, three start at once; when is the whole crate gone? Link: BFS with many starting points in the queue
@@ -34,3 +33,4 @@
 - 017 Union Find (two boys fight over the last golgappa, "tu jaanta nahi mera baap kaun hai", the seller asks upwards: Golu's dadi is Monu's naani; one arrow joins two families, max 19 steps for 10 lakh; caption says Graph Series #5, the next graph reel is #6)
 - 018 Minimum Spanning Tree, Kruskal (Kanjoos Kaka beats the computer: ten huts at night, shortest wire first, "FAALTU!" when both are already joined; a tie at 10 villages, 83 lakh years at 20; "light band karo, bill aayega!"; caption says Graph Series #6, the next graph reel is #7)
 - 019 Merge Sort (Fufaji gayab in the wedding photo behind tall Lambu, "main ja raha hoon!": 1024 guests by height, only the front two of two lines are measured, one person alone is already a line, 8,958 against 5,23,776; ends with his eyes shut in the new photo. Not a graph reel, the next graph reel is still #7. Avoid "angry relative + huge number" next time, 018 had it too)
+- 020 Prim (zombie in the colony, who lasts longest? Sharma ji ka beta on the far water tank falls 15-14-12-11-8-6 as the zombies come closer, Chintu in the dustbin stays at 7 and is last; "dimaag! are, ye toh khaali hai!"; Dijkstra as people hanging from the first zombie; caption says Graph Series #7, the next graph reel is #8)

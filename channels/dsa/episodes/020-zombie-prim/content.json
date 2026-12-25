@@ -1,0 +1,49 @@
+{
+ "title": "Zombie Aa Gaya! Aakhir Tak Kaun Bachega? | Prim (Minimum Spanning Tree)",
+ "topic": "Prim's algorithm (Minimum Spanning Tree)",
+ "answer": "E",
+ "caption": "Colony mein zombie! 🧟 Sharma ji ka beta sabse door bhaaga, paani ki tanki pe. Chintu zombie ke paas hi, koodedaan mein. Aakhir tak kaun bacha? CHINTU! 😂\n\nKyunki pakda gaya banda khud zombie ban jaata hai. Toh doori pehle zombie se nahi, sabse PAAS wale zombie se gino. Sharma ji ke bete ka number girta gaya: 15, 14, 12, 11, 8, 6. Chintu shuru se 7 pe hi atka raha.\n\nYahi hai Prim. Har baari: jo bahar hain, unme sabse chhota number uthao, jodo, phir baakiyon ke number update karo. Ant mein sab jud jaate hain, aur kul haath sabse kam (yahan 30 metre, jab haath seedha ek bande se doosre bande tak jaaye). Kanjoos Kaka ka tareeka bhi yahi 30 deta.\n\nDijkstra se farak? Wahan number shuru se poori doori hai, yahan bas sabse paas wale jude hue bande tak.\n\nAb tum: zombie A pe hai. Raaste: A-B 3, B-C 4, C-D 5, B-E 6, D-E 8 metre. Aakhir tak kaun bachega? Letter comment karo 👇\n\nUs dost ko bhejo jise zombie bhi khaali dekh ke chhod dega 😄\n\nGraph Series #7. Yaad hai? Kanjoos Kaka har baar poore naqshe ki sabse chhoti taar uthate the. Us algorithm ka naam?\n\n#dsa #prims #graphs #codinginterview #leetcode",
+ "beats": [
+  "a1, frame 0: orange-pink dusk sky, a huge friendly-ugly green zombie (cartoon, no blood) in a torn banian rises behind the colony wall, both long rubber arms reaching to the camera. Big title ZOMBIE AA GAYA!. One hand grabs towards the viewer in the first second; on 'aakhir tak kaun bachega' seven pairs of eyes blink open in hiding places along the wall, with the question as a big slab.",
+  "a2: colony from above. Camera flies from the zombie at the bottom along a dotted line up to the water tank: Sharma ji ka beta (big glasses, side parting, book under his arm) sits on top and smirks. Tag 15 METRE, SABSE DOOR.",
+  "a3: camera whips back down: Chintu's head sticks out of a dustbin with the lid as a hat and a banana peel on it, right near the zombie. Tag 7 METRE. Then a split poll: SHARMA JI KA BETA or CHINTU?",
+  "b1: whole map: zombie and seven hiding people (uncle behind a newspaper, aunty under a bucket, kid in a cardboard box, dadaji under a charpai, a chef behind a plant, Sharma ji ka beta, Chintu). The zombie tries to step, yawns, his arm stretches like rubber. Over every head a number pops up: metres to the zombie. The smallest, 3, glows.",
+  "b2: the arm shoots 3 metres to the uncle, grabs him, he turns green with crossed eyes. ZOMBIE 2.",
+  "b3: now all numbers are counted again: from every person a dotted line swings from the old zombie to the new one when that one is nearer, and the numbers drop with a tick: Sharma 15 to 14, others too. Chintu's 7 does not move.",
+  "b4: the smallest number glows, an arm shoots out of a DIFFERENT zombie than the first, aunty is caught (3); then the kid (3). Numbers drop after each: Sharma 12, 11.",
+  "c1: big inset of Sharma ji ka beta laughing with 15 M on his book; then a countdown over his head as two more are caught on the map: 11, 8, 6. His grin turns to sweat, glasses slip.",
+  "c2: the chef zombie's arm creeps up the tank and taps his shoulder; he turns green, even his book turns green.",
+  "c3: Chintu in the dustbin, whistling, still 7. All others are green. AAKHIR TAK: CHINTU! confetti, then the first zombie's arm reaches him.",
+  "d1: close-up: zombie lifts the lid off Chintu's head, knocks on it, TOK TOK, looks in with a torch: a moth flies out. KHAALI HAI! Chintu grins.",
+  "e1: the seven arms leave the map and lie down end to end as one long arm: 3+3+3+4+4+6+7 = 30 METRE, SABSE KAM.",
+  "e2: title PRIM slams in over the finished tree of arms.",
+  "e3: the Dijkstra picture of the earlier reel comes back: everybody hangs on a thread from the one first zombie, at his own distance: Chintu at 7, Sharma at the very bottom at 15 (DIJKSTRA: SHURU SE). Then the threads are cut and re-hung from the nearest zombie: Sharma 6, Chintu 7 (PRIM: SABSE PAAS WALE SE).",
+  "g1, g2: quiz board: zombie A and four people B, C, D, E, five paths with their metres (A-B 3, B-C 4, C-D 5, B-E 6, D-E 8). AAKHIR TAK KAUN? stays to the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "Seven people, zombie rule 'always the smallest gap between any zombie and any free person': Sharma ji ka beta (farthest from the first zombie, 15 m) is caught sixth, Chintu (7 m) is caught last.",
+   "checked": "vertical/cues.py runs Prim on the positions with a heap and asserts the order. In every step the smallest number is unique. Distances are the straight lines between the drawn positions, rounded to whole metres (rounding error of every number used for a catch is below 0.12 m)."
+  },
+  {
+   "claim": "Sharma's number: 15, 14, 12, 11, 8, 6; Chintu's number is 7 from the start to the end.",
+   "checked": "Printed and asserted by cues.py after every catch (distance to the nearest zombie)."
+  },
+  {
+   "claim": "All eight joined with 30 metres of arms, less is not possible.",
+   "checked": "3+3+3+4+4+6+7 = 30. cues.py goes through all 8^6 = 262,144 trees (Cayley, Pruefer codes): minimum 30, for the rounded and for the exact lengths. This is for arms that go straight from one person to another, as in the story; the caption says so. Kruskal gives 30 too."
+  },
+  {
+   "claim": "This rule is Prim's algorithm; the result is a minimum spanning tree.",
+   "checked": "Cut property (CLRS, chapter Minimum Spanning Trees; Sedgewick and Wayne, Algorithms 4.3)."
+  },
+  {
+   "claim": "The only change against Dijkstra: there the number is the distance from the start, here the distance to the nearest member of the tree.",
+   "checked": "CLRS: both take the smallest key from a priority queue; the update is d[u]+w(u,v) for Dijkstra and w(u,v) for Prim. In the picture every pair can be joined directly, so the distance from the start is the straight line to the first zombie: Chintu 7 comes third, Sharma 15 last."
+  },
+  {
+   "claim": "Quiz: A-B 3, B-C 4, C-D 5, B-E 6, D-E 8, zombie at A: E is caught last.",
+   "checked": "cues.py: B 3, C 4, D 5 (against E 6), E 6. With the distance from the start (Dijkstra) the last one would be D (12), so the question separates the two."
+  }
+ ]
+}

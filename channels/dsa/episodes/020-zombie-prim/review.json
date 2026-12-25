@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS first round: catch order, 15-14-12-11-8-6 against 7, minimum 30 of 262,144 trees and quiz E re-computed; the arms in e1 must not meet where nobody stands",
+  "files": "6279cccf4cdbd0e3"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS first round: bet stays open until c3, no repeat of the last ten; optional: say why Chintu stays at 7, tighten e1-e3",
+  "files": "6279cccf4cdbd0e3"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS first round: text inside the area, numbers match cues.json, spelling and captions right; minor: some captions in c1 and e3 may come 0.3-0.5 s early",
+  "files": "c45f65a38dbec766"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS first round: frame 0 works as cover, change on all 16 lines, clear without sound, -14.5 LUFS, no gaps; minor: big 8 shows only 0.3 s, e1 is dense",
+  "files": "c45f65a38dbec766"
+ }
+}
