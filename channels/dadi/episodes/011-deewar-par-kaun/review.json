@@ -8,5 +8,15 @@
   "verdict": "pass",
   "note": "Round 2: shadow physics, closing answer and second source solved; build notes: Malai comes closer to the flame in c1, lamp carried low until the lift, on four paws in d2",
   "files": "6e7bd82c008ec83c"
+ },
+ "video-look": {
+  "verdict": "fail",
+  "note": "Round 2: 41.07-41.8 s a loose hand without an arm on Mithi's shoulder in the last picture; 5.37-6.9 s skin-coloured elbow pieces stick out of Dadi's shawl while she prays",
+  "files": "64595b5984623b4c"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Round 2: cover, pace, sound-off story, ending and sound fine; notes: 16.7-17.4 s calm, last picture short",
+  "files": "64595b5984623b4c"
  }
 }

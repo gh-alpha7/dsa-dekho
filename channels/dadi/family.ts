@@ -40,6 +40,15 @@ export function malai(c:C2,x:number,y:number,s:number,o:{t:number,pose?:'sit'|'s
   else{tail(-46,-22);oval(c,0,-62,66,66,W);oval(c,-34,-84,24,30,O,.4);for(const d of [-1,1])oval(c,d*24,-8,24,14,W);ln(c,[[0,-14],[0,-40]],3,G);head(0,-146,false);}
   c.restore();
 }
+/** Malai on her hind legs, playing: up = paws reach up (0..1), swing = radians of the right paw, laughs nothing, only looks. About 330 tall with the paws up, feet at x,y */
+export function malaiKhadi(c:C2,x:number,y:number,s:number,o:{t:number,face?:number,look?:V,wide?:number,up?:number,swing?:number,tilt?:number}){
+  const t=o.t,lk=o.look??[0,0],w=o.wide??0,up=o.up??1,W='#FFFDF6',O='#F0913C',G='#E3DCCB',sw=o.swing??0;c.save();c.translate(x,y);c.scale(s*(o.face??1),s);
+  c.strokeStyle=O;c.lineWidth=24;c.lineCap='round';const q=Math.sin(t*3)*16;c.beginPath();c.moveTo(-44,-26);c.bezierCurveTo(-120,-10,-140,-70,-108+q,-122);c.stroke();
+  for(const d of [-1,1])oval(c,d*34,-10,34,17,W);oval(c,0,-86,64,84,W);oval(c,-30,-96,26,44,O,.25);oval(c,10,-78,38,54,'#FFF7E6');
+  for(const d of [-1,1]){const a=-1.57+d*(.42+.5*(1-up))+(d>0?sw:-sw*.4),L=112,X=d*40,Y=-138,hx=X+Math.cos(a)*L,hy=Y+Math.sin(a)*L*up+(1-up)*60;ln(c,[[X,Y],[hx,hy]],34,d>0?W:G);oval(c,hx,hy,22,21,W);for(let i=-1;i<2;i++)ln(c,[[hx+i*9,hy-14],[hx+i*10,hy-4]],4,'#D9C9B4');}
+  c.save();c.translate(0,-160);c.rotate(o.tilt??0);const hy=-42;for(const d of [-1,1]){c.fillStyle=d>0?O:W;c.beginPath();c.moveTo(d*54,hy-10);c.lineTo(d*52,hy-78);c.lineTo(d*8,hy-44);c.fill();c.fillStyle='#F4B6B0';c.beginPath();c.moveTo(d*46,hy-26);c.lineTo(d*46,hy-60);c.lineTo(d*22,hy-42);c.fill();}
+  oval(c,0,hy,62,52,W);oval(c,28,hy-26,24,17,O,.5);const bl=((t+.7)%3.3)<.1&&w<.5;for(const d of [-1,1]){if(bl){c.strokeStyle=HAIR;c.lineWidth=4;c.beginPath();c.arc(d*25,hy-2,10,.2,Math.PI-.2);c.stroke();}else{oval(c,d*25,hy-3,13+6*w,15+6*w,'#8CC152');oval(c,d*25+lk[0]*6,hy-3+lk[1]*6,5+7*w,12+5*w,HAIR);dot(c,d*25+lk[0]*6+3,hy-9,3.4,'#FFFFFF');}for(const z of [-1,1])ln(c,[[d*28,hy+16],[d*78,hy+13+z*9]],2.6,'#B8B09C');}
+  c.fillStyle='#EE8D86';c.beginPath();c.moveTo(-7,hy+11);c.lineTo(7,hy+11);c.lineTo(0,hy+19);c.fill();if(w>.5)oval(c,0,hy+28,6,8,'#6A1524');else{c.strokeStyle='#8A6A5A';c.lineWidth=3;for(const d of [-1,1]){c.beginPath();c.arc(d*7,hy+20,7,.2,Math.PI-.2);c.stroke();}}c.restore();c.restore();}
 /** Mitthu the parrot; feet at x,y. flap 0..1, open 0..1 beak */
 export function mitthu(c:C2,x:number,y:number,s:number,o:{t:number,face?:number,flap?:number,open?:number}){const t=o.t,fl=o.flap??0,op=o.open??0,b=Math.sin(t*3)*2;c.save();c.translate(x,y);c.scale(s*(o.face??1),s);
   c.fillStyle='#2E9E4F';c.beginPath();c.moveTo(-26,-40);c.lineTo(-64,52);c.lineTo(-34,44);c.lineTo(-6,-22);c.fill();oval(c,0,-58+b,36,54,'#4CBF5B',.18);
