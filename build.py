@@ -52,7 +52,9 @@ if '--stills' in sys.argv:
     shutil.rmtree(R+'/engine/stills',ignore_errors=True)
     run('node','render.mjs','still',*map(str,meta['check_at']),cwd=R+'/engine');print('look at engine/stills');sys.exit()
 from sound_kit import Mix
-m=Mix(W+'/cues.json',W+'/voice.wav');load('sound').sound(m);m.save(W+'/mix.wav')
+m=Mix(W+'/cues.json',W+'/voice.wav');load('sound').sound(m);mj=f'{R}/channels/{ch}/mix.json'
+if os.path.exists(mj):m.lines=[l['id'] for l in json.load(open(ep+'/lines.json'))];m.save_voice_first(W+'/mix.wav',**json.load(open(mj)))   # voice always clear
+else:m.save(W+'/mix.wav')
 run('ffmpeg','-y','-loglevel','error','-i',W+'/mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','192k',W+'/mix.m4a')
 fr=int(T['end']*30);h=fr//2;t0=time.time()
 ps=[sp.Popen(['node','render.mjs','video',str(a/30),str(b/30),f'{W}/{n}.mp4'],cwd=R+'/engine',env={**os.environ,'PORT':p}) for a,b,n,p in((0,h-1,'A','5201'),(h,fr-1,'B','5202'))]
