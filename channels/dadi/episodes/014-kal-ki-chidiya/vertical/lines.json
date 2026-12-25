@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "dadi",
+  "say": "अरे! तुम्हारे मुँह से चिड़िया निकली?",
+  "gap": 0.45,
+  "style": "old grandmother voice, astonished and amused, quick"
+ },
+ {
+  "id": "a2",
+  "who": "mithi",
+  "say": "मैंने तो बस कहा, नानी को फ़ोन... कल!",
+  "gap": 0.45,
+  "style": "tiny high sweet childlike voice, innocent, a little guilty, the last word light and careless"
+ },
+ {
+  "id": "a3",
+  "who": "dadi",
+  "say": "इसी कल ने, एक किसान को रुला दिया!",
+  "gap": 0.25,
+  "style": "old grandmother voice, eager to tell a secret, lively"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "बाजरा पक गया था। पत्नी बोली, जाओ, चिड़िया भगाओ! वो बोला, कल!",
+  "gap": 0.6,
+  "style": "old grandmother voice, lively storyteller, the wife urgent, the last word lazy and yawning"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "और अगले दिन?",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, curious, quick"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "फिर बोला, कल! हर कल पर, और चिड़ियाँ!",
+  "gap": 1.9,
+  "style": "old grandmother voice, amused, building up"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "जिस दिन वो सच में गया...",
+  "gap": 1.3,
+  "style": "old grandmother voice, slow, hushed, suspense"
+ },
+ {
+  "id": "c2",
+  "who": "mithi",
+  "say": "<gasp> एक दाना भी नहीं बचा?",
+  "gap": 0.35,
+  "style": "tiny high sweet childlike voice, shocked, almost whispering"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "अब पछताए होत क्या, जब चिड़िया चुग गई खेत।",
+  "gap": 0.6,
+  "style": "old grandmother voice, with rhythm like an old saying, gentle and a little sad"
+ },
+ {
+  "id": "d2",
+  "who": "dadi",
+  "say": "खेत तो फिर उग जाता है, मीठी। बीता दिन नहीं।",
+  "gap": 1.0,
+  "style": "old grandmother voice, very soft, slow, loving"
+ },
+ {
+  "id": "e1",
+  "who": "dadi",
+  "say": "तो, नानी को फ़ोन कब?",
+  "gap": 2.0,
+  "style": "old grandmother voice, teasing, smiling"
+ },
+ {
+  "id": "e2",
+  "who": "mithi",
+  "say": "अभी! <short pause> नानी! मैं, मीठी!",
+  "gap": 2.6,
+  "style": "tiny high sweet childlike voice, bursting out, then very happy and loving on the phone"
+ }
+]
