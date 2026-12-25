@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [silent] Ek Dandi wins every fight, then a grandfather takes him along as a walking stick (013 already ends with a dog using him as a stick: needs a new twist)
 - [story] Captain Jugaad repairs the villain's robot by mistake, one second before it hits him
 - [silent] Liliput space fight inside a glass of cold drink: the bubbles are the planets
 - [silent] Archer against a hundred arrows: he steps aside once, and they draw his own outline on the wall
@@ -32,3 +31,4 @@
 - [story] Liliput Gang challenges Somwaar Singh one day too late (Monday was yesterday), falls into his chai, takes it for a pool and drinks it empty; bina chai ke har din Somwaar hai; at the second glass eleven are full and the twelfth only drinks coffee (016)
 - [loop] Ek Dandi is the minute hand of an alarm clock: a sleeper pushes him back five minutes, then kicks him, he topples like a domino three times round the dial and it is 10; the sleeper winds the whole morning back to just before 7 and, not late any more, goes to sleep again; 5 MINUTE AUR (017)
 - [loop] Halwai with a belan chases a laddoo thief through a ring-shaped space station; the thief laps him and bumps into his back, laddoo and belan change hands and so do the signs PEECHE / AAGE; the halwai laps him on purpose, steals the belan back, shuts his eyes for one bite and the laddoo is gone again; AAGE PEECHE (018; reviewer: keep the tiny-planet punch loop well away from this one or give it a new idea)
+- [silent] Dada ji, glasses on his forehead, takes Ek Dandi for his walking stick; scratching his back, poking a mango and leaning for a rest knock out three goons; at home, glasses on, his own stick has hung on his back all the time, three photos prove it; YAHIN THI! (019; reviewers: leave 'Ek Dandi used as a stick' and 'hero who notices nothing' alone for a while)

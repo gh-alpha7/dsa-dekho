@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after wording and timing edits: one answer (his own back), numbers and times consistent, original; build must keep the brown stick visible in the wide shots and in the three photo moments",
+  "files": "aff1314d5809aa50"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: early first hit, three different gags, photo proof is new; keep the hidden stick readable but not obvious, no slack after the photos (16.8-18.25)",
+  "files": "aff1314d5809aa50"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Only YAHIN THI!, readable and in the safe area; brown stick on his back from 1.0 to 14.4, photos match the earlier scenes, no broken frames; minor: hook of the stick hidden behind the collar, boss cropped in photo 3, bag left behind",
+  "files": "60f206171fca2fe5"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new event all the time, clear without sound, ending lands, -14.0 LUFS, no gaps; minor: mango falling into the bag easy to miss, boss flies off instead of hopping, bag stays on the ground",
+  "files": "60f206171fca2fe5"
+ }
+}

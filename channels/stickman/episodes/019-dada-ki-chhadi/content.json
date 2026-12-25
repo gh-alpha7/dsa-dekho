@@ -1,0 +1,36 @@
+{
+ "title": "Dada Ji Ne Galat Chhadi Utha Li 😂 | Ek Dandi",
+ "topic": "Ek Dandi has just beaten three goons when a grandfather who sees badly without the glasses that are pushed up on his forehead takes him for his walking stick. The goons want revenge, but every everyday thing a grandfather does with a stick (scratch his back, get a mango, lean on it for a rest) knocks one of them out. At home he puts his glasses on: his own stick has been hanging on his back the whole time",
+ "answer": "Unki apni peeth par, kurte ke collar mein atki hui",
+ "caption": "Dada ji ko chhadi nahi mili... toh hero hi utha liya. 😂\n\nKhujli, aam aur thoda aaram: teen gunde aise hi nipat gaye. 🥭\n\nSach batao: unki asli chhadi shuru se kahan thi, aur tumne kab dekhi? 👇\n\nUs insaan ko bhejo jo chashma sar par rakh kar poore ghar mein chashma dhoondhta hai.\n\n#stickman #animation #comedy #dadaji #ekdandi",
+ "beats": [
+  "Silent, 21 s, music at 120 beats a minute, hits on the beat. A sunny lane in an Indian town, seen from the side: mint sky, pale houses, a long yellow wall. The film is one walk from left to right, the camera walks along. Ek Dandi: the channel's coral-red straight line with two dots for eyes. Dada ji: small, bent forward, bald with white side hair, huge white moustache, blue waistcoat, cloth bag on the back arm, thick round glasses pushed up on his FOREHEAD, eyes only two slits. From his very first picture his own brown walking stick with a bent handle hangs by its hook from the back of his collar, down along his back: visible whenever his back is in the picture, never pointed at. Three black goons with headbands: blue (thin), purple (thin), green (the big boss). Only words on screen: YAHIN THI! (it was right here), once, at 16.0",
+  "0.0 Cover: the last blow. Ek Dandi stands in the middle, very upright, a yellow star behind him, and three goons fly away from him to all sides, dizzy. From the left edge a big old wrinkled hand is already reaching for him",
+  "0.75 The hand closes round him. Music stops dead. His eyes get huge",
+  "1.0 Wide: the hand belongs to Dada ji, who smiles, eyes shut to slits. He tries the stick on the ground, tok, tok, nods: good stick! At 2.0 he sets off to the right, tok, tok, tok. Ek Dandi looks at us over the hand: really?",
+  "2.0-2.7 Behind them the three goons sit up in a heap. The boss points at the stick, and the blue goon is already on his way, on tiptoe in time with the tok tok",
+  "2.75-5.0 First: scratching. The blue goon spreads his arms and jumps. At that moment Dada ji's back itches. He swings the stick over his shoulder: 4.0 POK on the goon's head in mid-jump, and then he scratches, POK, POK, with a blissful face. The goon slides down, stars round his head. Dada ji walks on. Ek Dandi looks back, surprised at himself",
+  "5.5-8.9 Second: the mango. The purple goon sits on the branch of a mango tree over the lane, ready to drop on them. Dada ji stops below and sniffs: mango! He pokes upwards with the stick. 6.5 The first poke finds the goon's bottom: he shoots straight up out of the picture. 7.0 The second poke finds a mango: it drops into the cloth bag. Dada ji is already walking on when the goon comes down again at 8.0, THUD, sits on the ground, and three more mangoes land on his head, one, two, three. Ek Dandi begins to enjoy it",
+  "9.0-12.0 Third: the rest. The boss, twice as wide as Dada ji, stamps into his way and holds out one long arm: stop! Dada ji squints at the arm, is pleased, and at 10.0 hangs his cloth bag on it like on a hook. The boss stares at the bag. Then Dada ji leans on his stick with both hands and all his weight for a little rest, and the tip stands exactly on the boss's big toe. CRUNCH 10.75. For half a second nothing happens, only the boss's eyes grow. Then he shoots up and hops away on one leg, holding his foot. The bag drops back on Dada ji's arm. Ek Dandi is now proud, eyes half closed, cool",
+  "12.2 Home: a blue door. Dada ji feels his forehead, finds his glasses: aha! 13.0 CLICK, glasses on the nose. Silence. Very close: two huge eyes behind thick glass look at the stick. The stick looks back. The glasses blink. The stick blinks",
+  "14.0 Dada ji's other hand goes behind his back... and 14.5 pulls out his own walking stick. He looks at the one, at the other",
+  "15.0-16.75 Like a detective's proof: three photos are slapped on the screen, one after the other, pictures from the scratching, the mango and the boss, and in each one a red circle is round the brown stick on his back. Words: YAHIN THI!",
+  "16.8 Dada ji slaps his forehead and laughs. He puts Ek Dandi carefully down on the ground and turns to the door with his own stick. Ek Dandi is free, and looks a little lost",
+  "17.5 From the left the three goons creep up, with plasters on: the old man has let go of him! They bend their knees for the jump. 18.25 Dada ji's back itches again. He only lifts his own stick over his shoulder to scratch. The three see a stick go up and freeze. 18.75 They hold head, bottom and toe, each the place where he was hit, and race away so fast that their three headbands stay in the air",
+  "19.4 Dada ji has seen nothing of it; his free hand hangs empty. Ek Dandi looks at the hand, looks at us, and hops into it by himself, tok. Now he wants to be the stick. Dada ji looks down, smiles, and with a stick in each hand they go to the door. End 21.0"
+ ],
+ "facts": [
+  {
+   "claim": "Original characters: Ek Dandi is the channel's own (characters.md: a straight line with two dots for eyes; weakness: anybody can pick him up and use him as a stick); an unnamed grandfather; three unnamed goons with headbands",
+   "check": "Drawn and synthesised in code. The story grows out of his known weakness; no known character, costume, logo or move"
+  },
+  {
+   "claim": "The closing question has one answer: his own stick hangs by its hook from his collar, on his back, from his first picture (1.0) until he pulls it out at 14.5",
+   "check": "One flag in the drawing of Dada ji (own stick on the back) is true for every time before cue PULL = 14.5 and false after it; the three photos at 15.0 are drawn by the same scene functions at the earlier times, so they show what the viewer really saw"
+  },
+  {
+   "claim": "Nobody is hurt: stars, plasters and hopping only. The joke is never on the grandfather's age or looks: glasses on the forehead happen to everybody, and he wins every time",
+   "check": "beats 4.0, 6.5, 10.75, 18.25"
+  }
+ ]
+}

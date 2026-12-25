@@ -755,3 +755,47 @@ const TA=Math.PI*2;
 export function laddoo18(c:C2,r=50){c.beginPath();c.arc(0,0,r,0,7);ol(c,'#FFB01F',18);c.save();c.beginPath();c.arc(0,0,r,0,7);c.clip();c.fillStyle='#FFD25A';c.beginPath();c.arc(-r*.25,-r*.3,r*.72,0,7);c.fill();c.fillStyle='#E88A0C';for(let i=0;i<17;i++){const a=i*2.4,q=r*.94*Math.sqrt((i+.5)/17);c.beginPath();c.arc(Math.cos(a)*q,Math.sin(a)*q,r*.09,0,7);c.fill();}c.fillStyle='#4FB848';for(const [x,y,a] of [[-.3,-.35,.5],[.25,.1,-.6],[-.1,.5,1.2],[.45,-.4,.2]]){c.save();c.translate(x*r,y*r);c.rotate(a);c.fillRect(-r*.15,-r*.05,r*.3,r*.1);c.restore();}c.restore();}
 /** rolling pin, held at 0,0, points to -y */
 export function belan18(c:C2){c.beginPath();c.roundRect(-9,-206,18,232,9);ol(c,'#8A4B1C',16);c.beginPath();c.roundRect(-25,-172,50,146,17);ol(c,'#E2A25A',16);c.fillStyle='rgba(255,255,255,.45)';c.beginPath();c.roundRect(-15,-160,9,118,5);c.fill();c.strokeStyle='#B9762F';c.lineWidth=4;for(const y of[-128,-88,-58]){c.beginPath();c.moveTo(4,y);c.lineTo(14,y+14);c.stroke();}}
+
+// ---- added with 019: Dada ji, his hooked cane, cloth bag, mango, plaster, big old hand
+export const SKIN19='#E7A56C';
+/** walking cane with a bent handle. Grip (top of the straight part) at 0,0, tip at 0,len, handle bends to side (-1 left, 1 right) */
+export function cane19(c:C2,len=230,side=1,w=15){c.save();c.lineCap=c.lineJoin='round';for(const [q,k] of [[w+13,COL.ink],[w,'#8E4B1E']] as [number,string][]){c.strokeStyle=k;c.lineWidth=q;c.beginPath();c.moveTo(0,len);c.lineTo(0,0);c.arc(side*24,0,24,side>0?Math.PI:0,side>0?0:Math.PI,side<0);c.lineTo(side*48,12);c.stroke();}
+  c.strokeStyle='#C98146';c.lineWidth=w*.28;c.beginPath();c.moveTo(-w*.18,8);c.lineTo(-w*.18,len-26);c.stroke();c.strokeStyle=COL.cream;c.lineWidth=w;c.lineCap='butt';c.beginPath();c.moveTo(0,len-20);c.lineTo(0,len-8);c.stroke();c.restore();}
+/** cloth bag, hangs from 0,0. full 0..1 */
+export function bag19(c:C2,full=0,sw=0){c.save();c.rotate(sw);c.lineJoin=c.lineCap='round';for(const [w,k] of [[17,COL.ink],[7,'#2FA58A']] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-34,72);c.quadraticCurveTo(-20,4,0,0);c.quadraticCurveTo(20,4,34,72);c.stroke();}
+  c.beginPath();c.moveTo(-50,68);c.lineTo(50,68);c.quadraticCurveTo(66+full*8,150,48,176);c.quadraticCurveTo(0,190,-48,176);c.quadraticCurveTo(-66-full*8,150,-50,68);c.closePath();ol(c,'#35BFA0',10);c.fillStyle='#FFFFFF';c.fillRect(-52,100,106,9);c.fillStyle=COL.coral;for(let i=0;i<4;i++){c.beginPath();c.moveTo(-48+i*24,122);c.lineTo(-36+i*24,146);c.lineTo(-24+i*24,122);c.closePath();c.fill();}c.restore();}
+/** ripe mango, hangs from its stalk at 0,0 */
+export function mango19(c:C2,s=1){c.save();c.scale(s,s);c.strokeStyle=COL.ink;c.lineWidth=8;c.lineCap='round';c.beginPath();c.moveTo(0,-4);c.lineTo(0,14);c.stroke();c.beginPath();c.moveTo(0,10);c.bezierCurveTo(44,8,42,62,10,84);c.bezierCurveTo(-14,94,-46,58,-32,28);c.quadraticCurveTo(-22,8,0,10);c.closePath();ol(c,'#FFB51F',9);c.fillStyle='#FF7A3C';c.beginPath();c.ellipse(16,34,13,20,-.3,0,7);c.fill();c.fillStyle='rgba(255,255,255,.75)';c.beginPath();c.ellipse(-16,38,5,13,.2,0,7);c.fill();c.restore();}
+/** crossed plaster */
+export function plaster19(c:C2,s=1){c.save();c.scale(s,s);for(const r of[.7,-.7]){c.save();c.rotate(r);c.beginPath();c.roundRect(-26,-8,52,16,8);ol(c,'#FFD9B0',5);c.restore();}c.restore();}
+export type DadaFace='slit'|'bliss'|'up'|'laugh'|'glad';
+/** Dada ji for `figure`: white clothes, blue waistcoat, bald, white moustache. lens 0 = glasses on the forehead, 1 = on the nose. blink 0..1. cane = his own stick hangs on his back */
+export const dada19=(t:number,o:{f?:DadaFace,lens?:number,blink?:number,look?:number[],cane?:boolean,sway?:number,lean?:number}&Partial<Skin>={}):Skin=>{const {f='slit',lens=0,blink=0,look=[1,.1],cane=false,sway=0,lean=26,...r}=o;return {body:'#FFFFFF',edge:COL.ink,E:9,m:.34,
+  behind:(c,n)=>{if(!cane)return;c.save();c.translate(n[0]-Math.cos(lean*D)*39,n[1]-Math.sin(lean*D)*39+6);c.rotate(lean*D*.92+sway);cane19(c,218,1,14);c.restore();},
+  vest:c=>{c.fillStyle=COL.blue;c.fillRect(-60,-130,120,104);c.fillStyle='#FFFFFF';c.beginPath();c.moveTo(10,-130);c.lineTo(48,-130);c.lineTo(26,-84);c.closePath();c.fill();c.fillStyle=COL.yellow;for(const y of[-72,-50]){c.beginPath();c.arc(20,y,4.5,0,7);c.fill();}},
+  hat:c=>{c.lineCap=c.lineJoin='round';const W='#FFFFFF';
+    c.beginPath();c.arc(0,0,50,0,7);ol(c,SKIN19,9);
+    for(const p of[0,1])for(const [x,y,q] of [[-44,2,15],[-38,20,14],[-46,-14,13]]){c.beginPath();c.arc(x,y,q,0,7);if(p){c.fillStyle=W;c.fill();}else{c.lineWidth=13;c.strokeStyle=COL.ink;c.stroke();}}
+    c.beginPath();c.ellipse(-20,4,10,13,0,0,7);ol(c,SKIN19,6);
+    c.strokeStyle='rgba(90,40,10,.55)';c.lineWidth=4;for(const y of[-36,-28])if(lens>.6){c.beginPath();c.moveTo(-4,y);c.quadraticCurveTo(14,y-5,30,y+2);c.stroke();}
+    c.beginPath();c.ellipse(50,6,14,11,.2,0,7);ol(c,'#DE9056',7);
+    c.strokeStyle=c.fillStyle=COL.ink;c.lineWidth=6.5;
+    if(lens<.75)for(const e of[6,33]){c.beginPath();if(f==='bliss'||f==='laugh')c.arc(e,-3,9,Math.PI*1.05,-.05*Math.PI);else if(f==='up')c.arc(e,-9,9,.2,Math.PI-.2);else{c.moveTo(e-9,-6);c.lineTo(e+9,-6);}c.stroke();}
+    // moustache, mouth below it
+    if(f==='laugh'||f==='bliss'||f==='up'){c.beginPath();c.ellipse(26,33,f==='laugh'?14:9,f==='laugh'?13:8,0,0,7);c.fillStyle='#7A1B22';c.fill();c.lineWidth=5;c.stroke();}
+    c.beginPath();c.moveTo(28,16);c.bezierCurveTo(12,6,-2,14,-14,34);c.quadraticCurveTo(8,38,28,26);c.quadraticCurveTo(46,38,62,32);c.bezierCurveTo(54,14,42,8,28,16);c.closePath();ol(c,W,7);
+    // glasses
+    const gy=lerp(-40,-6,lens),R=lerp(15,23,lens);for(const e of[2,38]){const x=e+lerp(-2,0,lens);c.beginPath();c.arc(x,gy,R,0,7);c.fillStyle=lens>.5?'#FFFFFF':'rgba(215,240,255,.9)';c.fill();
+      if(lens>.75){c.save();c.clip();c.fillStyle=COL.ink;c.beginPath();c.arc(x+look[0]*7,gy+look[1]*8,9.5,0,7);c.fill();c.fillStyle='#FFFFFF';c.beginPath();c.arc(x+look[0]*7-3,gy+look[1]*8-4,3,0,7);c.fill();if(blink>0){c.fillStyle=SKIN19;c.fillRect(x-30,gy-30,60,lerp(4,56,blink));c.fillStyle=COL.ink;c.fillRect(x-30,gy-30+lerp(4,56,blink)-3,60,5);}c.restore();}
+      c.beginPath();c.arc(x,gy,R,0,7);c.lineWidth=7;c.strokeStyle=COL.ink;c.stroke();}
+    c.lineWidth=6;c.beginPath();c.moveTo(2-R,gy);c.lineTo(-24,lerp(-34,0,lens));c.stroke();
+    for(const e of[4,36]){c.beginPath();c.ellipse(e,lerp(-17,-35,lens),12,5,-.1,0,7);ol(c,W,4);}},...r};};
+/** big old hand from the left, wrist at 0,0. part 'back' = arm and palm (behind the stick), 'front' = fingers. grab 0 open .. 1 closed */
+export function hand19(c:C2,part:'back'|'front',grab:number,t:number){c.save();c.lineCap=c.lineJoin='round';
+  const fin=(i:number)=>{const y=-66+i*42,L=lerp(150-Math.abs(i-1.4)*14,60,grab),tr=Math.sin(t*26+i)*3*(1-grab);for(const [w,k] of [[56,COL.ink],[36,SKIN19]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(120,y);c.quadraticCurveTo(120+L*.6,y-16+tr,120+L,y+tr+lerp(10,0,grab));c.stroke();}
+    c.strokeStyle='rgba(90,40,10,.6)';c.lineWidth=4;for(const q of[.42,.52]){c.beginPath();c.moveTo(120+L*q,y-12);c.quadraticCurveTo(126+L*q,y,120+L*q,y+12);c.stroke();}};
+  const wide=()=>{const f:number[][]=[[96,-58,-.62,128],[134,-26,-.2,150],[134,16,.14,142],[104,54,.5,112],[20,-70,-1.35,96]];for(const [w,k] of [[58,COL.ink],[36,SKIN19]] as [number,string][])f.forEach(([x,y,a0,L],i)=>{const a=a0*(1-grab*.8)+Math.sin(t*24+i)*.05,b=a+(i<2?.35:i<4?-.25:.7);c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(x-20,y*.7);c.quadraticCurveTo(x+Math.cos(a)*L*.5,y+Math.sin(a)*L*.5,x+Math.cos(a)*L*.5+Math.cos(b)*L*.5,y+Math.sin(a)*L*.5+Math.sin(b)*L*.5);c.stroke();});};
+  if(part==='back'){c.beginPath();c.roundRect(-700,-74,640,148,20);ol(c,'#FFFFFF',14);c.beginPath();c.roundRect(-90,-84,48,168,16);ol(c,'#FFFFFF',14);c.beginPath();c.roundRect(-50,-46,120,92,30);ol(c,SKIN19,14);c.beginPath();c.ellipse(70,0,88,94,0,0,7);ol(c,SKIN19,14);c.fillStyle=SKIN19;c.fillRect(-40,-38,60,76);
+    if(grab<.5){wide();c.beginPath();c.ellipse(70,0,78,84,0,0,7);c.fillStyle=SKIN19;c.fill();}}
+  else{if(grab>=.5)for(let i=0;i<4;i++)fin(i);c.strokeStyle='rgba(90,40,10,.6)';c.lineWidth=5;for(const [x,y] of [[40,-34],[52,-8],[38,18]]){c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+24,y-9,x+44,y+2);c.stroke();}}
+  c.restore();}
