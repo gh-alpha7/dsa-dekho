@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "चार तगड़े भाई, पतली लकड़ियों से हार गए?",
+  "gap": 0.15,
+  "style": "tiny high sweet childlike voice, amazed, cannot believe it, quick"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "हाँ! और तरकीब थी, उनके बीमार पिता की!",
+  "gap": 0.2,
+  "style": "old grandmother voice, delighted, making a secret of it, quick"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "लोक कथा है। चारों भाई, दिन भर लड़ते थे!",
+  "gap": 0.15,
+  "style": "old grandmother voice, lively storyteller, a small sigh at the end"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "किस बात पर?",
+  "gap": 0.12,
+  "style": "tiny high sweet childlike voice, curious, quick"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "रोटी पर, खाट पर, और इस पर, कि झगड़ा शुरू किसने किया!",
+  "gap": 0.35,
+  "style": "old grandmother voice, very amused, counting it off, nearly laughing at the end"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "पिता बोले, एक-एक लकड़ी लो। तोड़ो!",
+  "gap": 1.7,
+  "style": "old grandmother voice, calm like an old father, then a clear short command"
+ },
+ {
+  "id": "c2",
+  "who": "mithi",
+  "say": "ये तो झट से टूट गईं!",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, pleased, easy, quick"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "फिर चार लकड़ियाँ, कसकर बाँधीं। अब तोड़ो!",
+  "gap": 3.0,
+  "style": "old grandmother voice, slower, sly, then the same clear short command"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "<gasp> ये तो किसी से नहीं टूटीं!",
+  "gap": 0.4,
+  "style": "tiny high sweet childlike voice, astonished"
+ },
+ {
+  "id": "e1",
+  "who": "dadi",
+  "say": "अकेले को कोई भी तोड़ देगा। साथ रहे, तो कोई नहीं।",
+  "gap": 0.4,
+  "style": "old grandmother voice, quiet, tender, deeply meant"
+ },
+ {
+  "id": "e2",
+  "who": "mithi",
+  "say": "फिर वो कभी नहीं लड़े?",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, soft, hopeful"
+ },
+ {
+  "id": "e3",
+  "who": "dadi",
+  "say": "लड़े! रोज़ लड़े। <short pause> पर टूटे कभी नहीं।",
+  "gap": 1.0,
+  "style": "old grandmother voice, first laughing and honest, then quiet, warm and proud"
+ }
+]

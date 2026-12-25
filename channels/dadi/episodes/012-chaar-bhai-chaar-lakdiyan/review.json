@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Final files re-read: four quarrelling sons, ill father, single sticks break, bundle not, father's words confirmed in the opened sources; squabbles and last line marked in caption as Dadi's own",
+  "files": "c42fb2a3bd5d7197"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Final files re-read: odd open question, no repeat of old episodes; watch: each brother a clear different gag in the 3 wordless seconds after d1, hoes hook together as early as possible in b1",
+  "files": "c42fb2a3bd5d7197"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No text cut off or misspelt, numbers right, captions match; small notes: old caption stays 0.1 s after some cuts, blue brother's elbow past the bundle at 42.5-44.8 s, yellow lands standing at 31.9 s",
+  "files": "392361ba0eea286e"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, no stretch over 3 s without something new, readable without sound, ending without dead time, -14.6 LUFS, no gaps; small notes: pose hardly changes until the fall at 2.3 s, true peak +0.5 dBFS",
+  "files": "392361ba0eea286e"
+ }
+}
