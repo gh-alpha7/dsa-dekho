@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look: closing question now has one answer (chor ke), signs, laps and times consistent, original characters; hand-over times to be checked against cues.py in the video review",
+  "files": "e794d638dbcecfaa"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: sign flip before the bump and the halwai's plan at 6.5 s give the second lap its own question; build must give 2.6-3.0 and 6.5 s room",
+  "files": "e794d638dbcecfaa"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Signs readable and inside the area, item hand-overs match cues.py, no broken frames; minor: ! stands at the feet of the upside-down halwai, thief paper-thin for one frame while turning",
+  "files": "d834fb0582f60d29"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, something new every second, clear without sound, no jump at the loop cut, -15.1 LUFS, no gaps; minor: slow motion at the cut a bit strong, men small in the wide shots",
+  "files": "d834fb0582f60d29"
+ }
+}

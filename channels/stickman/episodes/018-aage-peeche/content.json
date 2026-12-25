@@ -1,0 +1,43 @@
+{
+ "title": "Chor Aage Hai Ya Peeche? | Aage Peeche",
+ "topic": "Loop: a sweet maker with a rolling pin chases a laddoo thief through a round space station; the thief runs so fast that he comes up behind him, they bump, laddoo and rolling pin change hands and so does the chase; the sweet maker laps him too, gets everything back, shuts his eyes for one bite, and the laddoo is stolen again",
+ "answer": "Chor ke",
+ "caption": "Gol ghar mein chori karoge toh yahi hoga. 😂🛸\n\nJitna tez bhaagoge, utni jaldi usi ke peeche pahunchoge jisse bhaag rahe ho. Aur ye video khatam hi nahi hoti!\n\nTakkar ke turant baad belan kiske haath mein gira: chor ke ya halwai ke? 👇\n\nUs dost ko bhejo jo poori taakat se bhaag kar wahin pahunchta hai jahan se chala tha.\n\n#stickman #animation #loop #comedy #space",
+ "beats": [
+  "Silent, 12 s, perfect loop, music at 120 beats a minute, hits on a beat or half-beat. A small wheel-shaped space station, cut open like a slice of pineapple, floats in a dark violet sky with a striped planet. It turns, so the floor is the outer rim and people can run all the way round, up the wall and over the ceiling. Two men with big heads and big eyes: HALWAI (sweet maker: cream body, huge moustache, coral headcloth, white vest) and CHOR (thief: black body, yellow-striped shirt, eye mask). Two things: one giant golden laddoo and one belan (wooden rolling pin). The rule a viewer reads at once: who holds the laddoo runs, who holds the belan chases. Only words on screen: two signs that float above the men's heads, PEECHE (behind) above the one behind, AAGE (in front) above the one in front",
+  "0.0 Cover, close: the thief sprints to the right with the laddoo over his head, looks back at us and at his hunter with his tongue out. A hand's breadth behind him the halwai, furious, belan high above his head, about to come down. The floor curves up on both sides. Signs: PEECHE, AAGE",
+  "0.5 WHAM! The belan hits the floor; the thief has hopped over it. Frozen frames, stars. 0.75 The thief's legs become a wheel, 1.0 ZOOM, he is gone to the right, only a cloud of dust is left. The halwai runs on after him, coughing",
+  "1.25-3.0 The camera pulls back: it is a RING. The halwai stays at the bottom of the picture and jogs, a hand over his eyes: where did he go? The thief races up the right wall, upside down over the ceiling, past a man on a treadmill who runs and runs and gets nowhere and turns his head after him, and down on the left. All the time he looks BACK over his shoulder, laughing: nobody behind me! He does not see that he is about to arrive behind the man he is running from. But the signs know it: they fly along over the two heads, and at 2.6 his AAGE begins to wobble and at 2.75 flips over to PEECHE, while the halwai's flips to AAGE. He still laughs backwards",
+  "3.0 BONK! Close again: he has run into the halwai's back at full speed. Frozen frames. Laddoo and belan fly up, turn over slowly and cross in the air, both men follow them with their eyes",
+  "3.75 TOK, the belan lands in the thief's hand. 4.0 PLOP, the laddoo lands in the halwai's hand. 4.25 Each looks at what he holds. PEECHE has the belan, AAGE has the laddoo: the chase has changed hands",
+  "4.5 They look at each other. Slowly the thief begins to grin and lifts the belan. 5.0 The halwai understands: he holds the laddoo, so he is the thief now! Eyes like plates. 5.25 He runs, the thief after him: the first picture with the roles changed. 5.75 WHAM, the belan just misses, 6.0 ZOOM, now the halwai is gone in a cloud of dust",
+  "6.0-7.5 The camera pulls back again, but this time it goes differently from the first moment: the halwai looks FORWARD. 6.5 Upside down on the ceiling he sees the thief's back far ahead, an exclamation mark pops up over his head, a dotted line runs from his eyes to the thief's back, and he grins under his moustache: now I come from behind! He goes for him on purpose, bent low. 7.25 SKREEE, he brakes with both heels, sparks, and the signs flip: he is PEECHE again",
+  "7.5-8.5 Close. On tiptoe, tik tik tik tik, moustache twitching, he creeps up behind the thief, who jogs on and peers ahead with the belan over his shoulder. 8.5 PLOP: he plucks the belan out of his hand from behind",
+  "8.75 The thief looks at his empty hand, 9.0 turns round. The halwai stands over him, laddoo in one hand, belan in the other, he has won! The thief crouches, arms over his head",
+  "9.5 But the laddoo smells so good. The halwai looks at it, his eyes go soft. One bite first. 10.0 He shuts his eyes and opens his mouth very wide. The thief peeps out between his arms",
+  "10.5 SNATCH! The laddoo is gone. 10.75 CLACK, the teeth bite on air. 11.0 One eye opens, then the other. The thief is already running to the right, laddoo over his head, tongue out. The signs come back: PEECHE, AAGE",
+  "11.25-12.0 The halwai goes red, steam from both ears, belan up, after him. That is the first picture again: same poses, same speed, same signs. The ending causes the beginning: because he won and wanted to enjoy it with his eyes shut, it starts all over again"
+ ],
+ "facts": [
+  {
+   "claim": "Right after the bump (3.0 s) the belan falls into the thief's hand (answer to the caption question)",
+   "check": "vertical/cues.py: bump 3.0 s, belan in the thief's hand from 3.75 s to 8.5 s, laddoo in the halwai's hand from 4.0 s to 10.5 s. The only bump in the film; the halwai takes the belan back only at 8.5 s, by stealing it, not by a bump"
+  },
+  {
+   "claim": "In a ring the one in front is also the one behind, and the faster one comes up behind the slower one",
+   "check": "Positions are angles on one circle in cues.py. The thief gains exactly one lap less the gap in 2 s, later the halwai does the same; over the whole loop both have run the same number of laps, so the end is the beginning"
+  },
+  {
+   "claim": "In a turning wheel-shaped station the floor is the outer rim, all the way round",
+   "check": "Old, well-known idea (rotating wheel station, artificial gravity by rotation, NASA). Size, speed and the slow flight of the laddoo are cartoon and no claim is made about them"
+  },
+  {
+   "claim": "Original characters, nobody is hurt",
+   "check": "Unnamed sweet maker and unnamed thief, drawn in code, no known character, costume, logo or film scene. The belan only ever hits the floor; the bump gives stars"
+  },
+  {
+   "claim": "Different from loops 005, 012, 015 and 017",
+   "check": "005 and 012: a thing flies round and comes back. 015: the camera pulls back through giants. 017: time is wound back. Here two people chase each other and the roles change; the two halves end differently (bump by looking back, then a silent theft by looking ahead)"
+  }
+ ]
+}
