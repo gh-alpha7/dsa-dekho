@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [story] Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line
 - [loop] Ek Dandi falls over like a domino, rolls round the edge of the screen and stands up where he began
 - [loop] Two stickmen chase each other through a round space station; the one in front is also the one behind
 - [silent] Ek Dandi wins every fight, then a grandfather takes him along as a walking stick (013 already ends with a dog using him as a stick: needs a new twist)
@@ -15,6 +14,7 @@
 - [story] Lights go out in the middle of a fight; when they come back everyone is holding the wrong thing
 - [story] A fight in a library where every sound costs a point, and the squeaky shoe decides it
 - [silent] Spaceship boarding fight; somebody leans on the gravity switch: floor, ceiling, floor (dropped at the scene review, facts. Idea passed the hook review: fight starts on the ceiling, everybody falls at each press of a pedal; a strapped-in passenger shakes the whole ship because no chutney comes out of his bottle, the cap was closed all along. The end broke its own rule: tipping the bottle in normal gravity failed, but bottle upright + gravity up worked, which is the same thing. Next time: no 'too thick' drop; after the cap comes off the bottle still stands upright, by habit he presses the pedal instead of tipping it, and the chutney falls up to the ceiling. Ask 'is video mein pedal kitni baar daba?')
+- [story] Somwaar Singh crosses a time zone in mid-fight and it is Monday on one side of the line (dropped at the second video review, look, only for framing: both scene reviews and video-watch passed. Story: date line on a sandbank at two minutes to midnight, Monday left, Sunday right; he stands on the line, half giant, half noodle: 'iska aadha shareer Sunday mein hai, aadha Monday mein'; breaks a stone, not a papad; his punch shrinks as it crosses the line; the villain pulls him over; at twelve Monday/Sunday flips to Tuesday/Monday; the villain runs into his second Monday, the boss sends the office by parachute; 'Monday, ya mukka?' 'Mukka! Please, mukka!'; he thanks him in the air and lands in the office chair. Next time: the day signs and the clock are text the story needs, so plan every camera so that they are whole inside x +-490, y -760 to 600, or fully out of the picture, also while the camera moves and in the last shot. Two signs side by side need a zoom of 1.0 or less when the camera leaves the middle. Wait a few episodes, 016 was Somwaar Singh too)
 ## Done
 - Somwaar Singh beats ten villains, then the calendar turns to Monday (001)
 - Captain Jugaad fights with an umbrella, a pressure cooker lid and a chappal (002)
