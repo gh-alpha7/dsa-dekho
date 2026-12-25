@@ -1,0 +1,69 @@
+{
+ "title": "Can A Rubber Duck Stop A Whale?",
+ "topic": "A rubber duck stands on perfect ice between a wall of snow and a guest that slides in: another duck, a dog, a bull, a blue whale, each 100 times heavier than the last. He never gets squashed, he bumps every one of them back. The number of bumps: 3, 31, 314, 3141. That is pi, and a hidden half circle shows why. How many bumps for a ship 100 times heavier than the whale?",
+ "answer": "31415",
+ "caption": "1 rubber duck. 1 blue whale. No escape. 🦆🐋\n\nEvery hit on the guest shoves it back a tiny bit, and until the guest stops, the duck gets faster and faster. Now look at the number of bumps, wall and guest together: 3, 31, 314, 3141... yes, those are the digits of pi 🤯\n\nWhy? Draw the free room of both as one point on paper (scaled by the square root of weight) and unfold every bounce: each bump is one equal step round half a circle. 100 times heavier = steps about 10 times smaller = one more digit.\n\nOnly in a perfect world: no friction, perfect bounces, nobody gets hurt. A computer simulation, slowed down more and more as they get close. The tune is made of the digits of pi too 🎵\n\nSo how many bumps for the ship? 👇 Send this to your maths teacher.\n\n#physics #pi #math #simulation #satisfying",
+ "beats": [
+  "look: a frozen lake at dawn, pink and teal sky, snowy hills, mirror-like ice. On the left a low wall of snow blocks. In front of it one small yellow rubber duck with big eyes that always stare at whoever is coming. Snow storm whenever something giant comes, calm dawn for the small ones. When a guest is close, the camera moves in. Every animal sits on a red sled with a bumper (the ship has only the bumper) and comes sliding in from the right. A wooden board on the left collects the number of bumps",
+  "0-1.3 s: CAN A RUBBER DUCK / STOP A WHALE? A blue whale as high as the picture is already sliding at the duck in the first frame. Tags: 100 G on the duck, 100,000 KG on the whale. First bump at 0.6 s, the duck is thrown against the wall, back, wall, whale, faster and faster, the clicks speed up like a ping-pong ball that is pressed down",
+  "1.3-1.8 s: the picture freezes when the gap is almost gone, the duck's face squeezed: LET'S START SMALL / WHALE COMES LAST. The whale is wiped away to the right",
+  "1.8-4.7 s: the storm is over, calm dawn. A pink duck, 100 G, slides in. SAME WEIGHT. Yellow is hit, hits the wall, hits pink: 1, 2, 3 bumps, each with a big number. Pink goes home. The board writes 3. Small line: PERFECT ICE, PERFECT BOUNCES",
+  "4.7-9.4 s: DOG: 100X HEAVIER, a smug dog. The duck zips to and fro between wall and dog, one kalimba note per bump, big live number above his head. Second line: ROOM LEFT, it falls from 20 CM to 2 CM. Then EVERY HIT ON THE DOG / SHOVES IT BACK. The dog stops with a shocked face, then slides away backwards. Board: 31",
+  "9.4-15.9 s: BULL: 100X HEAVIER AGAIN. The duck shakes and glows, the number races, ROOM LEFT 2 MM, a soft roll. The bull is stopped, eyes wide, and slides away: BULL STOPPED. The number hangs. 313 BUMPS / ONE MORE... the duck alone glides slowly back towards the wall ... BONK! 314. Board: 314",
+  "15.9-21.3 s: a storm comes up. NOW THE WHALE, 100,000 KG. The number runs through the hundreds and thousands. ROOM LEFT 0.2 MM. DUCK'S TOP SPEED: / 1,800 KM/H, the duck glows and shakes. The huge whale stops, its eyes pop, it slides back. YES, HE CAN! 3141. Board: 3141",
+  "21.3-24.3 s: the board comes to the front: 3, 31, 314, 3141, one under the other. WAIT... a dot drops behind the first 3 of each row: 3, 3.1, 3.14, 3.141. IT'S PI! and a big pi sign",
+  "24.3-31.8 s: WHERE IS THE CIRCLE? The dog comes once more. Above him a half circle like a clock face with 31 thin lines at equal angles and one hand. Each time the hand passes a line, there is a bump, in the same instant, and the slice lights up: 31 EQUAL STEPS FIT / IN HALF A CIRCLE. A small dark rest stays after the 31st. Then the radius of the circle is bent along the edge, ten slices stay bright: 1 RADIUS = / ABOUT 10 STEPS. Then a second, a third radius and a little bit, .14: HALF A CIRCLE = / 3.14 X ITS RADIUS",
+  "31.8-35.1 s: the storm is back, a shadow falls over the ice. A ship, high as the picture, 10,000,000 KG, slides in: SHIP: 100X HEAVIER AGAIN / HOW MANY BUMPS? The board has a new line with a question mark. The duck gulps. At the end the ship stands about where the whale stands in the first frame"
+ ],
+ "sound": "No voice. A calm glassy winter groove whose melody is the digits of pi, one digit = one step of a scale. Every bump is one kalimba note, wall and guest have different notes, at most 12 a second (more bumps than that are thinned out and a soft roll is added). Whale and ship: deep horn. Bright chord when the dot drops.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: a duck (100 g) stands still, 20 cm of free room between it and the wall. A guest slides in with 0.5 m/s. No friction, no energy lost in a hit, the wall does not move, all bodies stiff, motion along one line only.",
+   "checked": "vertical/sim.py calculates every single hit exactly (momentum and energy kept, energy checked to 1 part in a billion). vertical/cues.py stops the build if a number below is not so."
+  },
+  {
+   "claim": "Bumps: 3 for the same weight, 31 for 100 times, 314 for 10,000 times, 3141 for 1,000,000 times. Bumps against the wall AND against the guest are counted.",
+   "checked": "sim.py. The same numbers in X. M. Aretxabaleta et al., The dynamics of digits, arxiv.org/abs/1712.06698 ('for equal masses, M=m, the number of collisions is 3', 'M=100m ... 31', 'M=10000m ... 314'), and mathworld.wolfram.com/GalperinsBilliards.html ('exactly 3141 when M/m=10^6'). Found by G. Galperin, Playing pool with pi, 2003."
+  },
+  {
+   "claim": "Closing question: 31415 bumps for a ship 100 times heavier than the whale (100,000,000 times the duck).",
+   "checked": "sim.py counts 31415 hits one by one; the formula gives 180 degrees / arctan(1/10,000) = 31415.93, so 31415. The next digit of pi is 9, so rounding up to 31416 would be wrong."
+  },
+  {
+   "claim": "It is pi. Each bump is one equal step round half a circle; the hand passes a line at the very instant of every bump.",
+   "checked": "Put the free room of the guest times the root of its mass and the free room of the duck times the root of its mass on two axes. Then two bodies are one point, a bump is a reflection, and if you unfold the reflections the path is one straight line that crosses lines at equal angles of arctan(root of m/M). The hand is the direction to that point. cues.py checks for all 31 bumps that the angle at the hit is k x 5.711 degrees to better than 0.000001. 31 steps fit into 180 degrees, about half a step (3 degrees) is left over and stays dark in the picture. This holds for places, not for a drawing of the speeds. One radius along the edge = 57.3 degrees = 10.03 steps, shown as ABOUT 10 STEPS. For 100 times the mass the step is 0.0997 of the radius, about 1/10, so the number of steps is about pi x 10; for the first round (45 degrees) the approximation is rough and it is 3 because the fourth line lies exactly at 180 degrees and is never crossed. The video does not say that this goes on for ever: mathworld only guarantees the digits up to a possible 1 too many in the last place. It is counted here up to 31415."
+  },
+  {
+   "claim": "Half a circle = 3.14 x its radius.",
+   "checked": "Definition of pi, rounded to 2 decimals. The bent radii are drawn 1 radian = 57.3 degrees long, three of them and 0.14 of one."
+  },
+  {
+   "claim": "Room left: 2 cm (dog), 2 mm (bull), 0.2 mm (whale). It is the free room between wall, duck and guest together.",
+   "checked": "sim.py: smallest 19.958 mm, 1.9999 mm, 0.2000 mm."
+  },
+  {
+   "claim": "Duck's top speed with the whale: 1,800 km/h.",
+   "checked": "sim.py: 500 m/s = 1800.0 km/h. When the guest stands still for an instant, the duck has nearly all of its energy: 0.5 m/s x root of 1,000,000. A real duck would be destroyed long before; air and sound are left out."
+  },
+  {
+   "claim": "Every hit on the dog shoves it back.",
+   "checked": "sim.py: at each of the 16 duck-dog hits the dog's speed changes by a bit away from the wall; first it only gets slower, after the closest point it is pushed out faster. The other 15 of the 31 bumps are duck-wall hits and do not touch the dog, so the text says 'hit on the dog', not 'bump'. The duck gets faster only until the guest stops (5.0 m/s with the dog), then slower again (0.24 m/s at the end)."
+  },
+  {
+   "claim": "Bull: 313 bumps, one more, 314.",
+   "checked": "sim.py: the 313th is the last hit on the bull (free room 17 cm), then the duck glides back slowly with 0.085 m/s and hits the wall: the 314th. After that it is slower than the bull and never reaches it."
+  },
+  {
+   "claim": "The guest is sent back. YES, HE CAN stop a whale.",
+   "checked": "sim.py: whale comes with 0.5 m/s and leaves with 0.5000 m/s the other way, dog 0.4994. True only in this ideal world: the caption says so and the video shows PERFECT ICE, PERFECT BOUNCES."
+  },
+  {
+   "claim": "Weights: dog 10 kg, bull 1,000 kg, blue whale 100,000 kg, ship 10,000,000 kg.",
+   "checked": "Round numbers so that every step is exactly 100 times, sled included. Realistic: mature Charolais bulls 2,000 to over 2,500 pounds (breeds.okstate.edu/cattle/charolais-cattle), most adult blue whales 72 to 135 tonnes (nhm.ac.uk/bluewhale/ocean/record-breaker). A 10 kg dog is a beagle-sized dog; a 10,000 tonne ship is a mid-sized cargo ship."
+  },
+  {
+   "claim": "Chosen or exaggerated",
+   "checked": "Animals are drawn, not to scale with each other. Free room is to scale (1 m = 1000 pixels before the camera moves in). Film speed: slow motion that gets stronger the closer the guest is, otherwise all bumps of the whale would happen in about one second. The start picture (0-1.3 s) is the real beginning of the whale round at even slow motion."
+  }
+ ]
+}

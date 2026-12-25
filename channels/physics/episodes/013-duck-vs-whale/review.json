@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "round 2: own simulation gives 3, 31, 314, 3141, 31415; room, speeds, weights and closing answer correct",
+  "files": "f66086b20ae1e452"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "round 2: absurd open question, whale at 0.6 s, 313 one more, pi twist; hold '1 radius = about 10 steps' longer (done)",
+  "files": "f66086b20ae1e452"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "all text and numbers correct and inside the safe area; small notes only (first room number 17 cm, tags cut while sliding)",
+  "files": "a6ff5d197fcdfda1"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "strong cover, something new under every second, clear without sound, -14.4 LUFS, no dead time at the end",
+  "files": "a6ff5d197fcdfda1"
+ }
+}

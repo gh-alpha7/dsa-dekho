@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Two pucks, one 100 times heavier: count the clicks (they spell pi)
 - Slinky dropped from a tower: when does the bottom start to fall?
 - Cannon on a mountain: which shot never comes down?
 - Every bounce makes the ball bigger: when does it fill the circle? (dropped 23 Dec at the scene review, hook failed twice: same text beats as 004-domino-giants, that is growth rule, 'only 3%', 'change your guess', next number to work out. Next time: rule on screen by 2 s, no guess prompts, end on something to catch by rewatching, such as which bounce made it a quarter full)
@@ -18,3 +17,4 @@
 - Three equal planets with faces, only gravity: yellow is flung out, blue and coral pair up, yellow comes back and coral is thrown out for good; the new pair hugs 2x closer and that kicks coral out; then the figure-8 dance where all three stay; who is right behind blue? (010-three-friends)
 - Hanging chain, one end let go with an egg on it: the chained egg beats a free one by 17 cm, a 10x heavier chain by 38 cm and saves it from the frying pan, chain let go too = tie; which of three eggs gets fried? (011-chained-egg)
 - Coin in a glass funnel over a hungry piggy bank: 20 laps, rubbing makes it faster (lower = faster), no push = 0 laps, big push = gone, no rubbing = a million laps, like the Moon; how many coins did he get in all? (012-pig-and-coin)
+- Bumps that spell pi: a rubber duck between a snow wall and a guest 1, 100, 10,000, 1,000,000 times heavier = 3, 31, 314, 3141 bumps, a half circle with 31 equal steps shows why; how many for a ship 100 times heavier than the whale? (013-duck-vs-whale)
