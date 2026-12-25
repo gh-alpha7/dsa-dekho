@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "All three first-round faults fixed; claims, proverb and PM dates checked; fair and friends rest on sources that probably share one origin, the caption calls it a kissa",
+  "files": "7aa8aa98c254f926"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Line 1 works, name held back until e1, last laugh rewards a second watch; e2 is weakest, so the picture must move there from the first word",
+  "files": "7aa8aa98c254f926"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "All text inside the limits, spelling and caption timing right, no broken frame. Minor: Dadi's sleeve in the hug starts with a round end, the moth in the pocket can look like coins at first",
+  "files": "b510091da6ab68c4"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, 26 cuts, no dead stretch, understandable without sound, ending lands. Minor: 1.5 s after the last word, the boing comes 0.6 s after the oar drops",
+  "files": "b510091da6ab68c4"
+ }
+}
