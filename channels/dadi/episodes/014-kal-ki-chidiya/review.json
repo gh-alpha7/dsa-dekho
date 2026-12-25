@@ -8,5 +8,15 @@
   "verdict": "pass",
   "note": "Bird out of the mouth is a real surprise, laugh and Nani's room are a new payoff, no repeat; advice: start the change to the story on the word kisan",
   "files": "5759a5a13fc149d9"
+ },
+ "video-look": {
+  "verdict": "fail",
+  "note": "2nd review: 13.87 s the wife's left arm jumps in one frame; 18.4 s and 42.27 s Mithi's arms are swapped for others in one frame; weak: loose phone hand, Dadi's raised hand, farmer's hands like ears",
+  "files": "68fb956b57a6c5a9"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "2nd review: 29 picture changes, nothing over 3 s without something new, clear without sound, no dead time, no busy sound under the voice",
+  "files": "68fb956b57a6c5a9"
  }
 }
