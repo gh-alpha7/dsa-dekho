@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Answer 3 is the only count, numbers consistent, Hero (2002) named and different, no looks joke; notes: cover without chalk, third line closed before 22.5, helmet leaves the head before it is pinned",
+  "files": "f236f841df0bb8e5"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Hook works, every beat causes the next; advice: crack and dust already while he kisses his fingers, second round faster, grins big and readable before the ring, final picture matches the cover",
+  "files": "f236f841df0bb8e5"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Round 2: only words 100 VS 1, inside the safe area, 100 faces, 100 hits per volley, 3 chalk lines completed, no broken frames; small remarks only",
+  "files": "636ef8900b9da449"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Round 2: cover works, no stretch over 3 s without something new, clear without sound, ending without dead time, -14.4 LUFS; small remarks only",
+  "files": "636ef8900b9da449"
+ }
+}

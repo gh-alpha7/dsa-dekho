@@ -1,0 +1,57 @@
+{
+ "title": "100 Teer, 1 Aadmi... Aur Ek Bhi Nahi Laga?! 🏹😂",
+ "topic": "A hundred archers against one man. They hit everything except him, so their angry commander draws a chalk line around him: shoot HERE! The archers understand 'here' literally and put all hundred arrows exactly on the line. That perforates the wall like a postage stamp, and the man walks out through a door in his own shape. The commander jams in it with his wide shoulder armour, and now the man has the chalk",
+ "answer": "3",
+ "caption": "100 teer. 1 aadmi. Aur 100 mein se ek bhi nahi laga. 🏹😂\n\nBoss ne line kheench ke samjhaya... aur team ne sach mein LINE pe hi maara.\n\nDhyaan se gino: poore video mein kul kitni baar kisi ke chaaron taraf chalk ki line bani? 👇\n\nUs dost ko bhejo jise jitna bolo, bas utna hi karta hai.\n\n#stickman #animation #comedy #office #hindicomedy",
+ "beats": [
+  "Silent, 24 s, music at 120 beats a minute, hits on the beat. Bright day, a huge golden sandstone wall with battlements, sand on the ground. Characters with big heads and big eyes: a man in white with a blue waistcoat and a yellow scarf (our unnamed hero); a commander in crimson, just as slim, with a curled moustache, a helmet with a huge feather, two enormous steel shoulder plates that stick out far to both sides, and a spear; and exactly one hundred identical small archers with green caps. Only words on screen: 100 VS 1, at the beginning and at the end. One rule carries the story: without a drawing the archers hit everything except the man; with a drawing they hit exactly the line",
+  "0.0 Cover: the man alone with his back to the wall, knees knocking, eyes huge. From the edges of the picture a ring of arrow heads points at him. Slab: 100 VS 1. The commander on the right has his spear raised",
+  "0.75 The spear drops: FIRE! 1.0-1.7 tak-tak-tak-tak: colourful arrows all over the wall, a clay pot on the battlements bursts, a red balloon pops, 1.5 the commander's own helmet is pinned to the wall. The man: not touched. 1.75 He opens one eye, pats himself: all there",
+  "2.0-2.5 One short look at the hundred archers from the front, a whole picture full of the same face: enormously proud",
+  "2.5-3.25 The commander, without helmet, dark red, steam from both ears, stamps so hard that all arrows fall off the wall, and sticks a fat piece of white chalk on the tip of his spear",
+  "3.25-4.75 He draws a line on the wall all round the man: HERE! The man misunderstands: somebody is drawing my portrait! He throws himself into his best pose, one leg up, arms in the air like a dancer, sparkling grin, and holds still for the artist. 4.75 5.0 the commander taps on the line twice",
+  "5.25-6.25 The hundred faces look blank. Then all of them at once: OHHHH! and they nod in time",
+  "6.5 FIRE! 6.75-8.5 The arrows run along the chalk line like a sewing machine, faster and faster, once round the whole man, who holds his pose while only his eyes follow them round. 8.75 the hundredth closes the ring: TING",
+  "8.75-9.25 Silence. All hundred exactly on the line, not one inside it. The commander's jaw hangs down",
+  "9.25 The man takes one single step to the side. On the wall is his perfect portrait, a white chalk line with a hundred colourful feathers round it like sun rays. 9.75 He kisses his fingers: masterpiece!",
+  "10.25 He taps it with one finger. Tok. A crack jumps from arrow to arrow, like the holes round a postage stamp, and 11.0 the man-shaped piece falls out backwards. Daylight: a door in his own shape. 11.75 He makes the same pose, hops through, and waves goodbye from outside",
+  "12.75 The commander storms after him, spear first. 13.25 BONK! Without the pose nobody fits through this door. He sticks flat to the wall, the spear with the chalk flies on through the hole, all arrows rattle to the ground",
+  "14.0 He looks at the hole. Looks at us. Slowly he understands: it only works with the pose. The furious, very dignified commander lifts one leg, puts his arms in the air like a dancer, and 14.75 hops in. 15.0 KLANG! Pose perfect, but he has forgotten his enormous shoulder plates. Jammed, wriggling, in the pose",
+  "15.75 On top of the wall the man appears, and he is holding the spear with the chalk. 16.0-17.25 Very calmly, in one stroke without lifting the chalk, he draws a big picture frame round the commander. The commander's eyes follow the chalk, then get bigger and bigger: he knows his men",
+  "17.25-18.0 The hundred faces: OHHHH! Nod, nod",
+  "18.0 The commander shakes his head: no no no! 18.25 They shoot. 18.5-19.35 taktaktak all along the frame, a hundred again, all of them on the line. 19.5 The whole piece of wall comes loose and tips",
+  "19.75-21.0 At home. Tok, tok, the last blow on a nail: on the living room wall hangs the square piece of stone, framed with arrow feathers, and in it, well and very insulted, the commander in his dancing pose. Only his eyes move. The man sets the picture straight with one finger and kisses his fingers: so beautiful that he wants one of himself",
+  "21.0-22.5 He has eyes only for the free place beside it. He stands there, strikes his pose, SHUTS HIS EYES in delight and draws a chalk line round HIMSELF. We see it before he does: from 21.75 archers' faces rise in the window, one after the other, and look at the line. The commander in the frame sees them too and begins to grin",
+  "22.5 OHHHH! They nod. 23.0 The man opens one eye. The grin freezes. 23.25 a ring of arrow heads slides into the picture from all sides, and it is the picture of the first second again: 100 VS 1. End 24.0, before anybody shoots; the replay goes straight on with FIRE"
+ ],
+ "facts": [
+  {
+   "claim": "In the whole film a closed chalk line is drawn round somebody exactly 3 times (answer to the caption question): round the man (3.25), round the commander (16.0, one unbroken stroke), round the man again, by himself (21.25)",
+   "check": "One list DRAW in vertical/cues.py with 3 entries; picture and sound both read it, and nothing else is ever drawn with chalk. Each of the three is completed on screen. The question asks how many times a line was made round somebody, so the four sides of the frame count once"
+  },
+  {
+   "claim": "Volleys 1, 2 and 3 have exactly 100 arrows each, and none touches the man. The film ends before a fourth",
+   "check": "Lists of exactly 100 hits in cues.py; in the second volley the 100 points lie at equal distances on the outline, which is computed at a fixed distance outside the man's body. In the first volley the wall points are kept away from him, and one arrow each hits the pot, the balloon and the helmet (97 + 3)"
+  },
+  {
+   "claim": "A row of close holes makes a line along which a piece breaks out, like a postage stamp",
+   "check": "Everyday knowledge (perforation; also how stone is split with a row of holes and wedges). That arrows do this to a castle wall is cartoon, no claim is made"
+  },
+  {
+   "claim": "Original characters; no logo, no copy of a known scene",
+   "check": "Unnamed man, commander and archers in invented costumes of no real army, time, region or religion, drawn in code. The outline of weapons round a person is an old general gag (knife throwers in the circus, cartoons). The best known film scene of this kind is in Hero (Zhang Yimou, 2002): an army in black shoots at one man, and an empty silhouette stays in a mass of arrows on a dark gate, a tragic scene. Here nothing of it is used: a bright cartoon day, golden wall, green caps, colourful feathers, one thin chalk line with one arrow every few centimetres on it instead of a mass, and the joke is the chalk, the literal archers, the door and the picture frame"
+  },
+  {
+   "claim": "Nobody is hurt",
+   "check": "All arrows hit stone, a pot, a balloon and a helmet without a head in it (it is knocked off by the arrow's feather side in cartoon manner and pinned to the wall beside him). The collision gives stars. The film ends before the last volley"
+  },
+  {
+   "claim": "No joke about anybody's looks",
+   "check": "The commander is as slim as the man. First he does not fit because he does not make the pose, then because of his showy shoulder plates, something he wears and could take off"
+  },
+  {
+   "claim": "Different from 005, 009, 012, 015, 019 and 021",
+   "check": "005: one arrow round a planet becomes a kebab. 009: arrows spear corks. 012: a dart misses a man who never notices it. Here the man notices everything and the archers miss nothing: they obey a drawn line literally, and whoever holds the chalk commands the army. 021 ends with the same quarrel again; here the hero falls into the rule he used himself. No kite, because 009 had one"
+  }
+ ]
+}

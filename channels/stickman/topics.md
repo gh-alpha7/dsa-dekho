@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [silent] Archer against a hundred arrows: he steps aside once, and they draw his own outline on the wall
 - [story] Two stickmen fight over the window seat; the bus was never going to move
 - [silent] Quick-draw duel: long stares, tiny gestures, then both guns pop out a flag, and the flags start fighting
 - [story] Network Nari hides from Uncle Gyaani, but he has the wifi password
@@ -32,3 +31,4 @@
 - [silent] Dada ji, glasses on his forehead, takes Ek Dandi for his walking stick; scratching his back, poking a mango and leaning for a rest knock out three goons; at home, glasses on, his own stick has hung on his back all the time, three photos prove it; YAHIN THI! (019; reviewers: leave 'Ek Dandi used as a stick' and 'hero who notices nothing' alone for a while)
 - [story] Captain Jugaad cannot leave a broken thing alone and repairs the inventor's robot with a spoon; it now obeys exactly one second late, hits only the spots he has left, then the inventor, then him (high five); its laugh is late too (020; same rule as 002: leave 'one second late' alone for a while)
 - [silent] Two tiny kings fight over every planet and burst all six; a straw comes down, the sun (a lemon slice) blocks it, the universe is a glass of cold drink; the girl blows and makes a hundred new planets, and both want the same one again; MERA! (021; reviewer: leave 'tiny people in a drink' and 'pull back, it was all inside something small' alone for a while)
+- [silent] A hundred archers hit everything except one man; the commander draws a chalk line round him and they shoot exactly the line; the wall breaks out like a stamp, the man leaves through a door in his own shape, the commander jams in it with his shoulder plates, gets a chalk frame and ends as a picture on the wall; then the man draws a line round himself; 100 VS 1 (022; reviewers: leave 'N vs 1' covers and 'ends on the first picture' alone for a while, the next [silent] should end another way; a perforated outline needs an outline of its own before every stroke)

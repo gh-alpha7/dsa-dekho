@@ -927,3 +927,69 @@ export function lemon21(c:C2,x:number,y:number,r:number,rot:number,sy:number,glo
 /** burst of a bubble: ring, drops in its colour */
 export function pop21(c:C2,x:number,y:number,u:number,r:number,k:number){if(u<0||u>.5)return;const q=eo(u/.5);c.save();c.translate(x,y);c.globalAlpha=cl((.5-u)*5);c.strokeStyle='#FFFFFF';c.lineWidth=r*.16*(1-q)+1;c.beginPath();c.arc(0,0,r*(1+q*.7),0,7);c.stroke();
   for(let i=0;i<14;i++){const a=i*Math.PI/7+.2,d=r*(.9+q*(1.1+.5*(i%3)));c.beginPath();c.arc(Math.cos(a)*d,Math.sin(a)*d+u*u*500,r*(.17-.05*(i%3))*(1-q*.6),0,7);c.lineWidth=Math.max(2,r*.05);c.strokeStyle=COL.ink;c.stroke();c.fillStyle=PC21[k%8][i%2];c.fill();}c.restore();}
+
+// ---- added with 022: the thin man with the yellow scarf, a commander with shoulder plates, archers with green caps, chalk spear, colourful arrows, the outline of a pose
+export const MAN22:Dress18={body:'#FFFFFF',edge:COL.ink,W:36,vest:c=>{c.fillStyle=COL.blue;c.fillRect(-60,-130,120,104);c.fillStyle='#FFFFFF';c.beginPath();c.moveTo(-14,-130);c.lineTo(26,-130);c.lineTo(6,-70);c.closePath();c.fill();},
+  hat:c=>{c.lineCap='round';for(const [w,k] of [[20,COL.ink]] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-54,-50);c.quadraticCurveTo(-20,-88,34,-66);c.moveTo(-10,-74);c.quadraticCurveTo(4,-112,40,-104);c.moveTo(-32,-66);c.quadraticCurveTo(-30,-98,-2,-104);c.stroke();}}};
+/** steel helmet with a huge feather, head centre at 0,0 */
+export function helm22(c:C2,t:number){const w=Math.sin(t*7)*10;c.save();c.lineJoin=c.lineCap='round';c.beginPath();c.moveTo(-4,-84);c.bezierCurveTo(-20,-190,-120,-210+w,-190,-120+w);c.bezierCurveTo(-150,-128+w,-150,-104+w,-120,-96+w);c.bezierCurveTo(-90,-120,-40,-110,-4,-84);c.closePath();ol(c,COL.yellow,16);
+  c.beginPath();c.arc(0,-20,78,Math.PI,0);c.closePath();ol(c,STEEL,18);c.fillStyle='rgba(255,255,255,.7)';c.beginPath();c.ellipse(-30,-64,12,22,.7,0,7);c.fill();c.beginPath();c.roundRect(-90,-34,180,22,11);ol(c,'#F2A81D',15);c.beginPath();c.arc(-4,-94,13,0,7);ol(c,'#F2A81D',12);c.restore();}
+export const CMD22=(t:number,helm:boolean):Dress18=>({body:'#F7C79A',edge:COL.ink,W:38,tash:-4,vest:c=>{c.fillStyle='#C81E4A';c.fillRect(-70,-130,140,150);c.fillStyle=COL.yellow;for(const y of[-88,-62,-36]){c.beginPath();c.arc(8,y,6,0,7);c.fill();}c.fillStyle=COL.ink;c.fillRect(-70,-16,140,16);},
+  hat:c=>{if(helm){c.save();c.translate(0,-20);helm22(c,t);c.restore();}else{c.strokeStyle=COL.ink;c.lineWidth=6;c.lineCap='round';c.beginPath();c.moveTo(0,-72);c.quadraticCurveTo(-4,-100,18,-104);c.stroke();}}});
+/** shoulder plates, far too wide. Shoulder point at 0,0 */
+export function plates22(c:C2,rot=0){c.save();c.rotate(rot);c.lineJoin='round';for(const s of[-1,1]){c.beginPath();c.moveTo(s*22,-20);c.quadraticCurveTo(s*96,-62,s*182,-40);c.lineTo(s*160,-8);c.lineTo(s*172,22);c.quadraticCurveTo(s*90,6,s*30,28);c.closePath();ol(c,STEEL,17);c.strokeStyle='#96A3CF';c.lineWidth=7;c.beginPath();c.moveTo(s*60,-28);c.quadraticCurveTo(s*108,-42,s*152,-30);c.stroke();c.fillStyle='#F2A81D';for(const x of[56,98,140]){c.beginPath();c.arc(s*x,-6,6,0,7);c.fill();}}c.restore();}
+export type Act22={x:number,y:number,s:number,dir:number,rot?:number,p:Pose,f:Face18,F?:number[]|null,B?:number[]|null,bF?:number,bB?:number,scarf?:number};
+/** the man (w 0) or the commander (w 1), feet at x,y. F, B = picture points for the front and back hand. Returns picture points */
+export function act22(c:C2,w:number,k:Act22,t:number,helm=false){const p=[...k.p],j0=rig18(p),R=k.rot??0,C=Math.cos(R),S=Math.sin(R);
+  const inv=(q:number[])=>{const x=q[0]-k.x,y=q[1]-k.y;return [(x*C+y*S)*k.dir/k.s,(-x*S+y*C)/k.s];},to=(q:number[])=>{const X=q[0]*k.dir*k.s,Y=q[1]*k.s;return [k.x+X*C-Y*S,k.y+X*S+Y*C];};
+  const ik=(q:number[],b:number)=>{const l=inv(q),x=l[0]-j0.sh[0],y=l[1]-j0.sh[1],d=Math.min(188,Math.max(20,Math.hypot(x,y))),e=Math.atan2(x,y),h=Math.acos(d/190)*b;return [(e-h)/D,(e+h)/D];};
+  if(k.F)[p[2],p[3]]=ik(k.F,k.bF??1);if(k.B)[p[4],p[5]]=ik(k.B,k.bB??1);
+  c.save();c.translate(k.x,k.y);c.rotate(R);c.scale(k.dir*k.s,k.s);c.lineJoin=c.lineCap='round';
+  if(w===0){const a=k.scarf??.5,n=[j0.nk[0],j0.nk[1]+14];c.beginPath();c.moveTo(n[0],n[1]-14);c.quadraticCurveTo(n[0]-50,n[1]-20-a*30,n[0]-118,n[1]+40-a*80+Math.sin(t*8)*10);c.lineTo(n[0]-104,n[1]+72-a*70+Math.sin(t*8)*10);c.quadraticCurveTo(n[0]-50,n[1]+26,n[0],n[1]+16);c.closePath();ol(c,COL.yellow,16);}
+  const j=toon18(c,p,w?CMD22(t,helm):MAN22,k.f);
+  if(w===0){c.save();c.translate(j.nk[0],j.nk[1]+13);c.rotate(p[0]*D);c.beginPath();c.roundRect(-36,-13,72,27,13);ol(c,COL.yellow,14);c.restore();}
+  else{c.save();c.translate(j.sh[0],j.sh[1]);plates22(c,p[0]*D);c.restore();}
+  c.restore();return {j,to};}
+/** spear: tip at `tip`, shaft of length L runs through `via`. chalk = lump of chalk on the tip, long = bamboo tied on */
+export function spear22(c:C2,tip:number[],via:number[],L:number,chalk:number,long=false){const a=Math.atan2(via[1]-tip[1],via[0]-tip[0]);c.save();c.translate(tip[0],tip[1]);c.rotate(a);c.lineCap='round';c.lineJoin='round';
+  for(const [w,k] of [[25,COL.ink],[12,long?'#7CC24A':'#A8622A']] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(60,0);c.lineTo(L,0);c.stroke();}
+  if(long){c.strokeStyle='#3F7D22';c.lineWidth=5;for(let x=380;x<L;x+=130){c.beginPath();c.moveTo(x,-6);c.lineTo(x,6);c.stroke();}for(const [w,k] of [[25,COL.ink],[12,'#A8622A']] as [number,string][]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(60,0);c.lineTo(330,0);c.stroke();}c.beginPath();c.roundRect(280,-17,66,34,8);ol(c,COL.yellow,9);}
+  c.beginPath();c.moveTo(0,0);c.lineTo(56,-22);c.lineTo(76,0);c.lineTo(56,22);c.closePath();ol(c,STEEL,12);c.beginPath();c.roundRect(72,-13,20,26,5);ol(c,COL.coral,9);
+  if(chalk>0){c.scale(chalk,chalk);c.beginPath();c.roundRect(-8,-23,62,46,12);ol(c,'#FFFFFF',13);c.fillStyle='#C9D2F0';c.fillRect(0,8,48,7);}c.restore();}
+export const FEA22=['#FF3D6E','#FF8A1E','#1FA8FF','#7A3FD1','#12B886'];
+/** arrow that sticks at 0,0; the feathers point to +x */
+export function stuck22(c:C2,k:number,L=62){c.lineCap='round';c.lineJoin='round';c.strokeStyle=COL.ink;c.lineWidth=11;c.beginPath();c.moveTo(0,0);c.lineTo(L,0);c.stroke();c.strokeStyle='#FFE2A8';c.lineWidth=4.5;c.stroke();
+  c.beginPath();c.moveTo(L-28,0);c.lineTo(L-16,-13);c.lineTo(L+16,-13);c.lineTo(L+6,0);c.lineTo(L+16,13);c.lineTo(L-16,13);c.closePath();c.lineWidth=7;c.strokeStyle=COL.ink;c.stroke();c.fillStyle=FEA22[k%5];c.fill();}
+/** big arrow head that aims at +x, its tip at 0,0 */
+export function aim22(c:C2,k:number){c.lineJoin=c.lineCap='round';c.strokeStyle=COL.ink;c.lineWidth=36;c.beginPath();c.moveTo(-90,0);c.lineTo(-520,0);c.stroke();c.strokeStyle='#FFE2A8';c.lineWidth=18;c.stroke();c.beginPath();c.moveTo(0,0);c.lineTo(-112,-44);c.lineTo(-88,0);c.lineTo(-112,44);c.closePath();ol(c,STEEL,18);c.beginPath();c.moveTo(-22,-4);c.lineTo(-96,-32);c.lineTo(-84,-4);c.closePath();c.fillStyle='#FFFFFF';c.fill();c.beginPath();c.roundRect(-150,-19,34,38,8);ol(c,FEA22[k%5],12);}
+/** outline of a pose at distance off, closed, clockwise from the left foot, n points at equal distances: [x,y,nx,ny] in rig units, feet at 0 */
+export function outline22(p:Pose,off:number,n:number):number[][]{const j=rig18(p),W=36,a=p[0]*D,X=Math.cos(a),Y=Math.sin(a),G:[number[],number[],number][]=[[j.sh,j.eF,13],[j.eF,j.fF,13],[j.fF,j.fF,21],[j.sh,j.eB,13],[j.eB,j.fB,13],[j.fB,j.fB,21],[j.hip,j.kF,14],[j.kF,j.tF,14],[j.tF,[j.tF[0]+26,j.tF[1]],14],[j.hip,j.kB,14],[j.kB,j.tB,14],[j.tB,[j.tB[0]+26,j.tB[1]],14],[j.nk,j.hd,20],[j.hd,j.hd,72]];
+  for(const u of[-1,-.5,0,.5,1])G.push([[j.sh[0]+W*u*X,j.sh[1]+W*u*Y],[j.hip[0]+W*.72*u*X,j.hip[1]+W*.72*u*Y],10]);
+  const f=(x:number,y:number)=>y<0&&G.some(([a,b,r])=>{const dx=b[0]-a[0],dy=b[1]-a[1],l=dx*dx+dy*dy,u=l?cl(((x-a[0])*dx+(y-a[1])*dy)/l):0;return Math.hypot(x-a[0]-u*dx,y-a[1]-u*dy)<r+off;});
+  const q=5,x0=-300,y0=-600,nx=120,ny=122,I=(i:number,k:number)=>i>=0&&k>=0&&i<nx&&k<ny&&g[k*nx+i],g:boolean[]=[];for(let k=0;k<ny;k++)for(let i=0;i<nx;i++)g.push(f(x0+(i+.5)*q,y0+(k+.5)*q));
+  const E=new Map<string,number[][]>(),add=(a:number[],b:number[])=>{const s=a.join();if(!E.has(s))E.set(s,[]);E.get(s)!.push(b);};
+  for(let k=0;k<ny;k++)for(let i=0;i<nx;i++)if(I(i,k)){if(!I(i-1,k))add([i,k+1],[i,k]);if(!I(i,k-1))add([i,k],[i+1,k]);if(!I(i+1,k))add([i+1,k],[i+1,k+1]);if(!I(i,k+1))add([i+1,k+1],[i,k+1]);}
+  let best:number[][]=[];while(E.size){const s0=[...E.keys()][0];let s=s0;const L:number[][]=[];while(E.has(s)){const o=E.get(s)!,b=o.pop()!;if(!o.length)E.delete(s);L.push(b);s=b.join();if(s===s0)break;}if(L.length>best.length)best=L;}
+  let P2=best.map(([i,k])=>[x0+i*q,y0+k*q]);const N=P2.length,m=5;P2=P2.map((_,i)=>{let x=0,y=0;for(let d=-m;d<=m;d++){const z=P2[(i+d+N)%N];x+=z[0];y+=z[1];}return [x/(2*m+1),y/(2*m+1)];});
+  let st=0;P2.forEach((z,i)=>{if(z[1]>-12&&z[0]<P2[st][0]||P2[st][1]<-12)st=i;});P2=[...P2.slice(st),...P2.slice(0,st)];
+  return even22(P2,n);}
+/** n points at equal distances along a closed line, with outward normals (line runs clockwise) */
+export function even22(P2:number[][],n:number):number[][]{const N=P2.length,l=[0];for(let i=0;i<N;i++){const a=P2[i],b=P2[(i+1)%N];l.push(l[i]+Math.hypot(b[0]-a[0],b[1]-a[1]));}const at=(d:number)=>{d=((d%l[N])+l[N])%l[N];let i=0;while(l[i+1]<d)i++;const a=P2[i],b=P2[(i+1)%N],u=(d-l[i])/Math.max(.001,l[i+1]-l[i]);return [lerp(a[0],b[0],u),lerp(a[1],b[1],u)];};
+  return Array.from({length:n},(_,i)=>{const d=l[N]*i/n,z=at(d),a=at(d-9),b=at(d+9),h=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return [z[0],z[1],(b[1]-a[1])/h,-(b[0]-a[0])/h];});}
+export type Mood22='proud'|'blank'|'ohh';
+/** head and shoulders of one archer from the front, head centre at x,y. look [x,y], nod = down by */
+export function archer22(c:C2,x:number,y:number,s:number,m:Mood22,o:{look?:number[],nod?:number,blink?:boolean,thumb?:number}={}){const n=o.nod??0,lk=o.look??[0,0];c.save();c.translate(x,y);c.scale(s,s);c.lineJoin=c.lineCap='round';
+  c.beginPath();c.moveTo(-66,190);c.quadraticCurveTo(-66,62,0,62);c.quadraticCurveTo(66,62,66,190);c.closePath();ol(c,'#1E7A45',15);c.fillStyle='#FFE2A8';c.save();c.rotate(.5);c.fillRect(26,60,17,110);c.restore();
+  c.translate(0,n*22);c.beginPath();c.arc(0,0,64,0,7);ol(c,'#F2B27A',16);
+  for(const e of[-1,1]){const ex=e*25,ey=2+n*9;if(m==='proud'||o.blink){c.lineWidth=8;c.strokeStyle=COL.ink;c.beginPath();if(m==='proud')c.arc(ex,ey+6,13,Math.PI,0);else{c.moveTo(ex-13,ey);c.lineTo(ex+13,ey);}c.stroke();}
+    else{const r=m==='ohh'?22:17;c.beginPath();c.arc(ex,ey,r,0,7);ol(c,'#FFFFFF',10);c.fillStyle=COL.ink;c.beginPath();c.arc(ex+lk[0]*9,ey+lk[1]*9,8,0,7);c.fill();}
+    if(m==='ohh'){c.lineWidth=8;c.strokeStyle=COL.ink;c.beginPath();c.arc(ex,ey-18,20,Math.PI*1.2,Math.PI*1.8);c.stroke();}}
+  const my=38+n*8;c.fillStyle=c.strokeStyle=COL.ink;if(m==='proud'){c.beginPath();c.moveTo(-28,my-10);c.quadraticCurveTo(0,my+34,28,my-10);c.closePath();ol(c,'#FFFFFF',9);}else if(m==='ohh'){c.beginPath();c.ellipse(0,my,15,18,0,0,7);ol(c,'#6A1224',9);}else{c.lineWidth=8;c.beginPath();c.moveTo(-10,my);c.lineTo(10,my);c.stroke();}
+  c.beginPath();c.moveTo(-68,-14);c.quadraticCurveTo(-58,-84,10,-86);c.quadraticCurveTo(60,-80,66,-14);c.quadraticCurveTo(0,-38,-68,-14);c.closePath();ol(c,'#2FB865',16);c.beginPath();c.moveTo(38,-58);c.quadraticCurveTo(56,-120,92,-118);c.quadraticCurveTo(86,-78,54,-46);c.closePath();ol(c,COL.coral,10);c.translate(0,-n*22);
+  if(o.thumb){c.translate(74,lerp(200,96,o.thumb));c.beginPath();c.roundRect(-9,-50,20,44,10);ol(c,'#F2B27A',10);c.beginPath();c.roundRect(-27,-18,52,42,14);ol(c,'#F2B27A',11);}
+  c.restore();}
+/** archer from behind, cap top about 0,0. pull 0..1 = bow drawn upwards */
+export function back22(c:C2,x:number,y:number,s:number,pull:number,k:number){c.save();c.translate(x,y);c.scale(s,s);c.lineJoin=c.lineCap='round';
+  c.save();c.translate(20,lerp(120,20,pull));c.rotate(lerp(.9,.06,pull)+k*.02);for(const [w,q] of [[24,COL.ink],[11,'#A8622A']] as [number,string][]){c.strokeStyle=q;c.lineWidth=w;c.beginPath();c.moveTo(-128,20);c.quadraticCurveTo(-78,-66,0,-72);c.quadraticCurveTo(78,-66,128,20);c.stroke();}c.strokeStyle='#FFFFFF';c.lineWidth=5;c.beginPath();c.moveTo(-128,20);c.lineTo(0,20+pull*60);c.lineTo(128,20);c.stroke();c.restore();
+  c.beginPath();c.moveTo(-104,330);c.quadraticCurveTo(-100,120,0,116);c.quadraticCurveTo(100,120,104,330);c.closePath();ol(c,'#1E7A45',17);c.save();c.translate(-34,150);c.rotate(-.25);for(let i=0;i<3;i++){c.save();c.translate(i*17-6,0);c.rotate(-Math.PI/2);stuck22(c,k+i,46);c.restore();}c.beginPath();c.roundRect(-24,-14,62,170,14);ol(c,'#A8622A',13);c.restore();
+  c.beginPath();c.arc(0,64,62,0,7);ol(c,'#F2B27A',16);c.beginPath();c.moveTo(-66,84);c.quadraticCurveTo(-74,-20,0,-20);c.quadraticCurveTo(74,-20,66,84);c.quadraticCurveTo(0,106,-66,84);c.closePath();ol(c,'#2FB865',16);c.beginPath();c.moveTo(-34,-2);c.quadraticCurveTo(-60,-60,-96,-56);c.quadraticCurveTo(-88,-14,-52,18);c.closePath();ol(c,COL.coral,11);c.restore();}
