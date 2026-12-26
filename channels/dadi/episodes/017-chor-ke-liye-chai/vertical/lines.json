@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "dadi",
+  "say": "श्श! चोर आया है। चाय चढ़ा दूँ?",
+  "gap": 0.35,
+  "style": "old grandmother voice, whispering, conspiratorial, amused, not afraid at all"
+ },
+ {
+  "id": "a2",
+  "who": "mithi",
+  "say": "चोर को चाय? वहाँ तो बस, मेरा सूखा गुलाब है!",
+  "gap": 0.35,
+  "style": "tiny high sweet childlike voice, whispering loudly, amazed, then a little sad"
+ },
+ {
+  "id": "a3",
+  "who": "dadi",
+  "say": "तेनाली रामा ने तो, चोरों को ख़ज़ाना ही बता दिया!",
+  "gap": 0.3,
+  "style": "old grandmother voice, teasing, letting out a secret, lively"
+ },
+ {
+  "id": "b1",
+  "who": "mithi",
+  "say": "खुद ही? क्यों?",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, astonished, quick"
+ },
+ {
+  "id": "b2",
+  "who": "dadi",
+  "say": "कहते हैं, दो चोर उसके बगीचे में छिपे थे। वो ज़ोर से बोला, सारा सोना, कुएँ में डाल दो!",
+  "gap": 1.4,
+  "style": "old grandmother voice, storyteller, first hushed, then loud and playful on the last words"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "बस! रात भर पानी खींचा। बाल्टी पर बाल्टी!",
+  "gap": 1.0,
+  "style": "old grandmother voice, gleeful storyteller, rhythmic"
+ },
+ {
+  "id": "c1",
+  "who": "mithi",
+  "say": "फिर? सोना मिला?",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, breathless, eager"
+ },
+ {
+  "id": "c2",
+  "who": "dadi",
+  "say": "संदूक खुला। अंदर, पत्थर!",
+  "gap": 1.0,
+  "style": "old grandmother voice, slow and full of suspense, then dry and funny"
+ },
+ {
+  "id": "c3",
+  "who": "dadi",
+  "say": "तेनाली बोला, शुक्रिया भाई! मेरे सारे पौधे सींच दिए!",
+  "gap": 0.9,
+  "style": "old grandmother voice, mock polite, laughing at the end"
+ },
+ {
+  "id": "d1",
+  "who": "mithi",
+  "say": "ऐ चोर! मेरा गुलाब छोड़ो!",
+  "gap": 3.9,
+  "style": "tiny high sweet childlike voice, very brave and angry, shouting at a thief"
+ },
+ {
+  "id": "e1",
+  "who": "mithi",
+  "say": "दादाजी? चोर, आप हैं?",
+  "gap": 1.2,
+  "style": "tiny high sweet childlike voice, very small, stunned, almost a whisper"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "चोर जी! चाय ठंडी हो रही है।",
+  "gap": 1.5,
+  "style": "old grandmother voice, warm, teasing, very loving, calling softly"
+ }
+]
