@@ -8,5 +8,15 @@
   "verdict": "pass",
   "note": "No longer the 016 skeleton, answer held back, strong line 1; keep Dadaji hidden until the water falls and keep b3 fast",
   "files": "5ee8ea4791fe9b99"
+ },
+ "video-look": {
+  "verdict": "fail",
+  "note": "Second review: 30.8-31.55 s, in the frog shot the thin thief's right arm is cut off flat in mid-air beside the box and the fat one's leg is sliced at the same height",
+  "files": "1c1da36302fd591f"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second review: jump, hit, fall and water are shown whole, hood stays on his shoulders, barefoot throughout; reveal a little late at 84 %",
+  "files": "1c1da36302fd591f"
  }
 }
