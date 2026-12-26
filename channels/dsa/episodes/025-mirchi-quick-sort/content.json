@@ -1,0 +1,55 @@
+{
+ "title": "Gullu Ki Nayi Naukri: Mirchi Chakhna! | Quick Sort",
+ "topic": "Quick Sort (pivot, partition, worst case)",
+ "answer": "50",
+ "caption": "Gullu ki nayi naukri: mirchi chakhna! 🌶️🔥 Pehle hi minute mein muh mein aag.\n\nKaam: 7 mirchiyan, feeki se teekhi, line mein. Ek test = do mirchi chakho, batao zyada teekhi kaun.\n\n❌ Har mirchi, har mirchi se: 21 baar muh jala\n✅ Ek ko BOSS banao: usse feeki baayein, usse teekhi daayein. Boss apni asli jagah pe pakka! Phir dono taraf wahi trick. Yahan sirf 10.\n\nYahi hai Quick Sort. Boss = pivot.\n\nInterview ka jaal: 10 tab, jab har boss beech wali ho. Line pehle se sorted ho aur pivot hamesha pehla element, toh wapas 21, yaani O(n²). Pivot random chuno: 7 mirchi pe average 13-14, aur poore 21 ka chance sirf 1.3%. 1000 cheezon pe average lagbhag 11 hazaar, worst 4,99,500. Isliye average O(n log n).\n\nAb tum: 20, 10, 50, 90, 60, 80, 70. Ek round ho chuka hai. Boss kaun thi? Number comment karo 👇\n\nUs dost ko bhejo jiska manager pehle line lagwata hai, phir chutney banwata hai 😂\n\n#dsa #quicksort #sorting #codinginterview #leetcode",
+ "beats": [
+  "New look for the channel: a hot, loud masala shop in flat red, orange and turmeric yellow with block-print pattern; seven chillies with faces and legs, from a fat calm green Shimla (heat 1) to a wrinkled devil-red Bhoot Jolokia (heat 7); colour and grin get hotter with the heat. Gullu: a round face with a paper cap, his skin turns redder with every test. A fire meter MUH JALA counts the tests. The viewer sees a heat number on every chilli, Gullu does not.",
+  "a1, frame 0 = cover: Gullu's huge red face, tears, flames shooting out of his mouth, one grinning chilli in his hand; title 7 MIRCHI, 1 MUH. Within half a second smoke whistles out of his ears.",
+  "a2: he drinks a whole jug, steam; his badge NAYI NAUKRI, MINUTE 1.",
+  "b1: Seth ji (big moustache, gold chain) slaps seven chillies on the counter in the order 5 2 7 4 1 6 3; an arrow FEEKI to TEEKHI.",
+  "b2: close-up of one test: two chillies left and right of Gullu's tongue, one bite each, he points at the hotter one, meter +1.",
+  "b3: seven chillies in a circle, all 21 lines between them flash up one by one, the meter runs to 21, Gullu's head becomes a volcano.",
+  "c1: chilli 4 is lifted out of the row and gets sunglasses and a crown: BOSS. c2: she shouts and points: 2, 1, 3 hop to the left, 5, 7, 6 to the right, each with one flame on the meter (6).",
+  "c3: a padlock and a nail fix her on plate 4 of the final row of seven plates: JAGAH PAKKI; an elephant-sized hand cannot pull her out. c4: a brick wall grows between left and right; the nine lines that would have crossed it burn away: 9 TEST BACHE.",
+  "d1: both sides at once: 2 and 6 get sunglasses, 1 and 3, 5 and 7 step aside, all plates lock, the row 1 to 7 stands. d2: 21 is crossed out, 10 lands with the note BOSS HAR BAAR BEECH WALI; Gullu dances. d3: headline QUICK SORT, BOSS = PIVOT, small tree 4 / 2 6 / 1 3 5 7.",
+  "e1: Shimla (tag SABSE FEEKI) with sunglasses far too big. e2: the left side is empty (a tumbleweed), all six stand on the right; then the staircase 6+5+4+3+2+1 grows to 21, Gullu's head burns again.",
+  "e3: a row that is already right, 1 2 3 4 5 6 7, everyone is pleased, a tick; then the first one becomes boss, again and again, and each time the whole rest stands on the right: a picture of its own, no second staircase; SORTED LINE + HAMESHA PEHLI BOSS = SABSE BURA HAAL. e4: seven paper slips in a jar, a hand draws one: RANDOM.",
+  "f1: Seth ji claps, then holds up a mixer: everything goes in, whirr, red paste. f2: Gullu's jaw drops on the counter, 0.7 s with only the mixer and music.",
+  "g1, g2: a new row of seven chillies with numbers 20 10 50 90 60 80 70 (sign: NUMBER = TEEKHAPAN, and 1 ROUND HO CHUKA); BOSS KAUN THI? stays until the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "Comparing every one of 7 chillies with every other one is 21 tests.",
+   "checked": "7*6/2 = 21, cues.py."
+  },
+  {
+   "claim": "With 4 as the first boss 6 tests put 2,1,3 left and 5,7,6 right, and 4 is in its final place; with 2 and 6 as the next bosses the row is sorted after 10 tests in all.",
+   "checked": "cues.py runs a real quick sort; the bosses here are the middle ones, the caption says so. 10 is the smallest number possible for this method with 7 (dist())."
+  },
+  {
+   "claim": "A chilli on the left is never tested against one on the right.",
+   "checked": "cues.py checks every test of the run; 3 x 3 = 9 tests saved in the first round."
+  },
+  {
+   "claim": "The mildest chilli as boss every time gives 21 tests; so does a row that is already sorted when the first one is always the boss.",
+   "checked": "cues.py runs both: 21 and 21. https://en.wikipedia.org/wiki/Quicksort"
+  },
+  {
+   "claim": "With a random boss 7 chillies need 13.5 tests on average and the full 21 has a chance of 1.27 %; 1000 things need about 10,986 on average, 4,99,500 at worst.",
+   "checked": "cues.py: exact distribution for 7 and the formula 2(n+1)H(n)-4n."
+  },
+  {
+   "claim": "Capsicum (Shimla mirch) has practically no heat, Bhut Jolokia is among the hottest chillies.",
+   "checked": "Shimla 0 on the Scoville scale, Bhut Jolokia about 1 million; the numbers 1 to 7 on screen are only the order."
+  },
+  {
+   "claim": "The tongue only answers which of two is hotter; this is the rule of the game and it is what a comparison sort is.",
+   "checked": "Stated on screen as the rule."
+  },
+  {
+   "claim": "Quiz: 20 10 50 90 60 80 70 after one round, the boss was 50.",
+   "checked": "cues.py: 50 is the only one with everything smaller on its left and everything bigger on its right."
+  }
+ ]
+}

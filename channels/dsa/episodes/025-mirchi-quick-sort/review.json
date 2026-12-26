@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS on the second ask: own code confirms 21, 6, 9 saved, 10, 13.49, 1.27%, 10,986 and 4,99,500, quiz only 50; Princeton and UMD on quick sort, HortScience paper on Bhut Jolokia; the e3 sign now carries its condition",
+  "files": "1ac6cc49a596931c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS: new setting, metaphor and hook; most sendable moment is the mixer; e3 is the likeliest place to leave, keep the d2 note and the e3 sign readable",
+  "files": "1ac6cc49a596931c"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS second round: 5 no longer behind the flame, mouths and fingers clear of all numbers, arrows moved; counters, captions and quiz row match; cosmetic: BOSS = PIVOT sits at the crown tip",
+  "files": "b8da394a38ec005a"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS second round on the final file: frame 0 a cover, all 20 lines change the picture, clear without sound, ending lands, -14.4 LUFS, no gaps",
+  "files": "b8da394a38ec005a"
+ }
+}
