@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- [story] Two stickmen fight over the window seat; the bus was never going to move
 - [silent] Quick-draw duel: long stares, tiny gestures, then both guns pop out a flag, and the flags start fighting
 - [story] Network Nari hides from Uncle Gyaani, but he has the wifi password
 - [loop] A punch sends him round a tiny planet; he arrives behind the puncher and punches him
@@ -32,3 +31,4 @@
 - [story] Captain Jugaad cannot leave a broken thing alone and repairs the inventor's robot with a spoon; it now obeys exactly one second late, hits only the spots he has left, then the inventor, then him (high five); its laugh is late too (020; same rule as 002: leave 'one second late' alone for a while)
 - [silent] Two tiny kings fight over every planet and burst all six; a straw comes down, the sun (a lemon slice) blocks it, the universe is a glass of cold drink; the girl blows and makes a hundred new planets, and both want the same one again; MERA! (021; reviewer: leave 'tiny people in a drink' and 'pull back, it was all inside something small' alone for a while)
 - [silent] A hundred archers hit everything except one man; the commander draws a chalk line round him and they shoot exactly the line; the wall breaks out like a stamp, the man leaves through a door in his own shape, the commander jams in it with his shoulder plates, gets a chalk frame and ends as a picture on the wall; then the man draws a line round himself; 100 VS 1 (022; reviewers: leave 'N vs 1' covers and 'ends on the first picture' alone for a while, the next [silent] should end another way; a perforated outline needs an outline of its own before every stroke)
+- [story] Captain Jugaad and Somwaar Singh fight for the one window seat; the red bus next door leaves and they think theirs moves; it is the WAITING ROOM on bricks; kitchen wheels, Somwaar Singh pushes, it falls apart and they keep a window and a seat: bas, bus nahi mili; a hen sits in the driver's seat all along (023; leave 'Captain Jugaad repairs something and it breaks' and 'who is really moving' alone for a while)

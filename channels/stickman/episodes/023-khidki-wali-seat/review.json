@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look after one fail: caption now 'in dono ko pata hi nahi'; one answer (hen), 38.8 s; build must show no driver in the red bus and keep the roll short",
+  "files": "7086f6f1bb1611e4"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: secret in line 1, viewer sees the red bus slide before the heroes do, bas/bus pun quotable; build: hide bricks, wheels and sign until the wide shot, dust ball must not cover the window",
+  "files": "7086f6f1bb1611e4"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second look at the final build: PAHIYE? and DHAMM! fixed, captions, spelling, safe area and final list right; minor: kettle mostly behind Somwaar Singh's head at 15-21 s",
+  "files": "f3e3fabcb631050d"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Second look at the final build: cover, sound-off and ending fine, seat direction and pointing arm fixed, sweat drops read, -14.4 LUFS, no gaps",
+  "files": "f3e3fabcb631050d"
+ }
+}
