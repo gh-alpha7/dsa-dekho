@@ -1,0 +1,12 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look: question and answer now match (Chhotu, shown on screen); two false cries then a real one agrees with two sources; caption honest that Aesop has a wolf",
+  "files": "8feb01bb908d179c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: b1/b2 better, caption question honest; c3 must not feel like the end (lion moving behind Dadi by 'teesri baar'), watch the length",
+  "files": "8feb01bb908d179c"
+ }
+}
