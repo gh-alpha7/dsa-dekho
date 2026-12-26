@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS on the final text: own BFS gives 14 with one start, 5 with three, Uncle alone last both times, 41 pops for 41 flats, quiz 6; Rotting Oranges and multi-source BFS checked at algomaster and neetcode",
+  "files": "4aba2a707279f36c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS on the final text: fits New Year, quotable end; an earlier version (exam secret reaches Papa) was too close to 009 and was replaced; keep pictures moving in e1-e3",
+  "files": "4aba2a707279f36c"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS both rounds: strong cover, change on every line, no still picture, clear without sound, -14.4 LUFS, no gaps",
+  "files": "892cba677bdc1e81"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS second round: caption clear of the numbers, ? on its own disc, 14 visible, title changes with the queue; numbers, captions, spelling right",
+  "files": "892cba677bdc1e81"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "title": "31st Ki Raat, Uncle Kab Jaagenge? | Multi-Source BFS",
+ "topic": "Multi-source BFS",
+ "answer": "6",
+ "caption": "31st ki raat. Neeche party shuru, sabse upar Uncle so rahe hain. Kitne minute mein jaagenge? 😴🎉\n\nNiyam: jis ghar mein party hai, wahan se ek minute mein pados ke ghar pahunch jaati hai (upar, neeche, daayein, baayein). Tala laga hai toh wahan se raasta band.\n\nParty 1 ghar mein shuru: Uncle tak 14 minute.\nPar party 3 gharon mein ek saath shuru hui: sirf 5 minute!\n\nTrick: teeno ka hisaab alag alag mat karo. Teeno ko minute 0 pe EK SAATH queue mein daalo, phir wahi BFS chalao. Har ghar tak party apne sabse paas wale DJ se pahunchti hai, aur queue mein har ghar ki baari bas ek baar aati hai.\n\nYahi hai Multi-Source BFS. Interview mein \"Rotting Oranges\" (sade santare) isi se banta hai: saare sade santare minute 0 pe queue mein.\n\nAb tum: reel ke end wali 4x4 building. 2 gharon mein party, 3 pe tala. Aakhri ghar tak kitne minute mein pahunchegi? Number comment karo 👇\n\nUs uncle ko bhejo jo 31st ko bhi 10 baje so jaate hain 😂\n\nGraph Series #9. Yaad hai? Kagaz ki naav wale reel mein hum chhat ke alag alag taalab gin rahe the. Interview mein us sawaal ka naam?\n\n#dsa #bfs #graphs #codinginterview #leetcode",
+ "beats": [
+  "Maps (row 0 = top floor, # = locked flat): main 8 floors x 6: .....U / .N...# / ...#.. / .#..#. / ..#... / ....M. / #..#.. / G..... ; U = Uncle, G N M = the flats where the party starts. Quiz 4x4: .#.. / .#.A / .#.. / ...B . New look for the channel: a tall society building on New Year's Eve, dark blue windows that burst into neon the moment the party gets in, a dancer in every lit window (dadi, gym boy, kid, cat, aunty with a rolling pin ...).",
+  "a1, frame 0: the whole dark building; bottom left one neon window with a DJ and people dancing, bottom to top; top right, enlarged in a round zoom, Uncle asleep in a monkey cap with a ZZZ bubble. Title UNCLE KITNE MINUTE MEIN JAAGENGE? The bubble grows and shrinks, the bass makes the building bump.",
+  "a2: camera pushes to Uncle's window, a big ? MINUTE clock over his bed.",
+  "a3: Uncle talks in his sleep, raises one finger: NO MUSIC AFTER 10!",
+  "b1: the rule on the real building: from the first flat the party (flying notes) goes into the neighbours, their windows light up with the minute number on them; arrows UPAR NEECHE DAAYEIN BAAYEIN light up with the words.",
+  "b2: close on a padlocked dark flat: the note bounces off, the lit route runs around it.",
+  "b3: the minutes race to the top right; the route from the first flat to Uncle is drawn; 14 MINUTE; Uncle turns over and smiles; on \"ya nahi?\" one of his eyes twitches and two more windows flicker.",
+  "c1: record scratch, everything stops; three windows flare up in pink, cyan and yellow: 3 PARTY!",
+  "c2: three small copies of the building, each with its own wave; a big red cross over them.",
+  "c3: back to one building, all dark; the three windows light at the same moment, each with 0; tag EK SAATH.",
+  "n1-n4: one wave per word, windows burst open in three colours, counter 1, 2, 3, 4; every window keeps the colour of the DJ nearest to it. Cut-ins: the bubble over Uncle gets smaller with each step.",
+  "n5: 5: Uncle's window lights, his bubble bursts, he shoots up in bed. 14 is crossed out, 5 MINUTE.",
+  "d1: Uncle in the doorway in vest, lungi and monkey cap, a stick in his hand, everybody frozen, music dead.",
+  "d2: he pushes the DJ aside, throws the cap away, puts on headphones and sunglasses: DJ UNCLE. The whole building dances, fireworks, HAPPY NEW YEAR, 1.5 s of only music.",
+  "e1: the picture of the first graph reel (dots and lines, one start in the middle, rings 1, 2, 3 around it: BFS), then the same dots move into the windows of the building and the one start becomes three. Under it the queue: 1 at the front, then 3 at the front, all with a 0.",
+  "e2: MULTI-SOURCE BFS stamped over the three-coloured building; HAR GHAR KI BAARI: 1.",
+  "e3: the windows turn into oranges in a crate, three rotten ones spread, tag INTERVIEW: ROTTING ORANGES.",
+  "g1, g2: the 4x4 building, two neon windows with 0, three big padlocks in one column, the last flat blinks a ?; KITNE MINUTE? stays until the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "From the first flat alone the party needs 14 minutes to Uncle, and he alone is last.",
+   "checked": "vertical/cues.py runs BFS on the drawn map, asserted."
+  },
+  {
+   "claim": "With three flats starting at minute 0 it needs 5 minutes, and he alone is last again.",
+   "checked": "cues.py, asserted."
+  },
+  {
+   "claim": "One joint BFS gives every flat the distance to its nearest start; each flat leaves the queue once, whatever the number of starts.",
+   "checked": "cues.py compares the joint run with three separate runs for all 41 open flats and counts 41 pops. References: https://algomaster.io/learn/dsa/multi-source-bfs , https://codeforces.com/blog/entry/155604"
+  },
+  {
+   "claim": "The interview question is Rotting Oranges (LeetCode 994), solved with all rotten oranges in the queue at minute 0.",
+   "checked": "https://neetcode.io/solutions/rotting-oranges , https://algomaster.io/learn/dsa/rotting-oranges"
+  },
+  {
+   "claim": "Quiz: 6 minutes.",
+   "checked": "cues.py: 13 open flats, only the top left one is at 6; it looks like 4 if you walk through the locks. Asserted."
+  }
+ ]
+}
