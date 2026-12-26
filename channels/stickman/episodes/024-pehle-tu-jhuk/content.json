@@ -1,0 +1,51 @@
+{
+ "title": "Pehle TU Jhuk! 😤 Ego Ki Sabse Lambi Ladai 😂",
+ "topic": "A quick-draw duel. The two guns pop out flags instead of bullets, the flags fight each other and end in a tight knot, and now a cord runs from gun to gun. Whoever gives up first and lets his arm drop has lost, so nobody does; and the uncle whose washing line tore at the beginning has just found a new one",
+ "answer": "Neela",
+ "caption": "Dono ki zidd: pehle TU jhuk! 😤🚩😂\n\nDo ziddi, ek duel... aur fayda utha le gaye towel wale uncle. 🧦\n\nDhyaan se dekho: ghoorne wale mukable mein pehle palak kisne jhapki, Peele ne ya Neele ne? 👇\n\nUs dost ko bhejo jo kabhi pehle sorry nahi bolta.\n\n#stickman #animation #comedy #ego #hindicomedy",
+ "beats": [
+  "Silent, 24 s, 120 beats a minute, hits on the beat. A dusty lane between two rows of houses in late, orange afternoon light. Two duellists with big heads and big eyes: PEELA, yellow coat and wide yellow hat; NEELA, blue coat and tall blue hat. Both have the same fat, round, invented toy gun in a holster. Third person: an uncle in a white vest, a red checked towel round the hips and a shower cap, because every other piece of clothing he owns is in his soap tub. Only words on screen: PALAK MAT JHAPAKNA (don't blink), at the start",
+  "0.0 Cover, extreme close-up: the two furious faces from left and right, huge round eyes, trembling, a drop of sweat runs down. Small between their two noses, far back, stands an uncle in a towel and a shower cap next to his tub, with a wet shirt in his hands, and looks from one to the other. Slabs: PALAK MAT / JHAPAKNA! A dare to the viewer too. Nobody blinks",
+  "0.75 The camera jerks back: they stand far apart in the lane, legs wide, hands over the guns. Between them, further back, the uncle in his towel hangs up his first wet shirt. 1.25 TANG, his washing line tears, the shirt falls into the tub, SPLASH, a soap bubble rises. He looks at the torn rope, then at his full tub, desperate",
+  "2.0 Close: Peela's fingers wiggle over his gun. 2.5 Close: Neela's eyes; the bubble floats past, and he BLINKS, once, very quickly (the answer to the caption question). 3.0 Close: Peela's eyes, wide open and red, a tear, he does not blink",
+  "3.25 The bubble hangs exactly between the two. Everything is silent. Even the uncle holds his breath. 3.75 PLIP, it bursts",
+  "4.0 DRAW! Lightning quick, both pull the trigger, white flash. 4.5 PLOP. Out of each gun comes a little flag on a cord, and on each flag is the owner's own face with his hat. The two have their eyes squeezed shut and wait to be hit. 5.0 They open one eye each, look at the flags. Awkward",
+  "5.5 The faces on the flags open their eyes, see each other, and get furious",
+  "6.0 SLAP! The yellow flag slaps the blue one with its corner. 6.5 SLAP back. 7.0-7.75 Slap after slap, faster and faster. The owners' heads turn left, right, left; they have nothing to do with this any more",
+  "8.0 Both flags crumple up and shake: stone, paper, scissors! Quick, half a second each: 8.5 stone against stone. 9.0 scissors against scissors. 9.5 Paper against paper, and for that they simply have to be flags again. A short embarrassed pause, they look down at themselves",
+  "10.25 That does it: they jump at each other. A whirling ball of cloth, fists and stars; the cords wind round each other, 11.5 TWANG! A tight knot in the middle, two dizzy flag faces stick out of it, and the cord is tight from gun to gun",
+  "12.0 Peela pulls. 12.5 Neela pulls. Equally strong, the knot only gets tighter. 13.0 So: arms up, and stare again. 13.5 Peela's arm trembles and sags a little. Neela begins to grin: giving up? 14.0 Peela catches it and pushes the arm up again, higher than before: never! Now the rule is clear: whoever gives up first and lets his arm drop has lost",
+  "14.5 FLOP. A wet sock lands on the cord. Both pairs of eyes slide slowly to the middle. 15.0 The uncle! Beaming, he has found the best washing line of his life. Flop, flop, flop on the beat: 15.0 the second sock, 15.25 a shirt, 15.5 dotted underpants, 15.75 trousers, 16.0 a red handkerchief. 16.5 A clothes peg on Peela's nose. With each piece the cord sinks deeper and the arms tremble more",
+  "17.0 The seventh and last piece: a huge soaking blanket. BOING, the cord sinks almost to the ground, knees shake, faces turn red. One moment it looks as if both must let go. Both look at each other: never! 17.75 They heave it up again",
+  "18.0-19.0 Time flies: the sun races down, moon, stars, sun again. They stand there in the same pose, a bird has built a nest on the tall blue hat, a cobweb hangs under Peela's arm",
+  "19.0 Morning. The uncle has already taken his dry shirt and trousers from the line and wears them, very smart. 19.25 He sweeps the other five pieces off in one go. 19.5 He pats Peela on the cheek: thank you, good pole!",
+  "19.75 Free at last. The two look at each other, dead tired. Peela holds up his fingers: on three, both together. 20.0 One, 20.25 two, 20.5 THREE! Nobody lets his arm drop. Each of them only wanted to see the other do it first. A full second of complete stillness, only the eyes narrow: I knew it!",
+  "21.5 THUD, a basket of wet washing lands on the ground. The uncle points at them proudly, and the camera pulls back: behind him the whole neighbourhood stands in a queue, everybody with a basket piled high with wet washing. 22.5 The two look at the queue. At us. 23.0 FLOP, the first wet sheet lands over both of their heads. They still do not lower their arms. End 24.0"
+ ],
+ "facts": [
+  {
+   "claim": "Answer to the caption question: Neela blinks first, at about 2.6 s, in his own close-up. Peela does not blink before the shot",
+   "check": "One list BLINK in vertical/cues.py with exactly one entry for the staring contest, read by picture and sound. No other face blinks before the shot, not on the cover and not in the wide pictures. Both squeeze their eyes shut only when they shoot (4.0), after it"
+  },
+  {
+   "claim": "Seven pieces hang on the cord: sock, sock, shirt, underpants, trousers, handkerchief, blanket. In the morning the uncle wears two of them (shirt, trousers) and sweeps the other five off",
+   "check": "One list HANG in cues.py with 7 entries, read by picture and sound; no number is claimed on screen or in the caption"
+  },
+  {
+   "claim": "Stone, paper, scissors: three draws in a row (stone-stone, scissors-scissors, paper-paper)",
+   "check": "Same shape on both sides = draw, by the rules of the game"
+  },
+  {
+   "claim": "Original characters; a gun that shoots a flag is an old general stage and cartoon joke, not from one work",
+   "check": "Toy guns in an invented round shape, no real model. No word on the flag (the usual version says BANG), here it is the owner's face, and the flags fight on their own. The staring duel in a dusty street is a general cliche of the genre; no known scene, costume, music or character is copied"
+  },
+  {
+   "claim": "Nobody is hurt, no joke about gender, caste, looks",
+   "check": "No bullet in the whole film. The uncle washes his own clothes; he is any neighbour. The joke is the pride of the two"
+  },
+  {
+   "claim": "Different from 007, 009, 019 and 022",
+   "check": "007: recoil in space throws both shooters away. 009: arrows spear corks and make a wall. 019: an old man uses Ek Dandi as a stick without noticing. 022: archers obey a chalk line. Here the weapons themselves fight, and both men know exactly what is happening to them all the time: only their pride keeps them there. The end is a new situation (a queue), not the first picture again"
+  }
+ ]
+}
