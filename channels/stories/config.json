@@ -1,0 +1,38 @@
+{
+ "handle": "stories.dekho",
+ "outputs": {
+  "vertical": [
+   "instagram"
+  ]
+ },
+ "voices": [],
+ "token_secret": "IG_TOKEN_STORIES",
+ "ig_user_id": "",
+ "voice_engine": "gemini",
+ "cast": {
+  "baba": {
+   "voice": "Algenib",
+   "style": "old Indian village man, deep gravelly voice, slow and mysterious, as if by a fire at night"
+  },
+  "aadmi": {
+   "voice": "Charon",
+   "style": "Indian man of 40, warm natural talking voice, tells it like it happened to him, lively pace"
+  },
+  "ladka": {
+   "voice": "Puck",
+   "style": "young Indian man of 20, quick, funny, a little nervous, talking to a friend"
+  },
+  "aurat": {
+   "voice": "Sulafat",
+   "style": "Indian woman of 35, warm, clear, confident storyteller, natural pace"
+  },
+  "ladki": {
+   "voice": "Aoede",
+   "style": "young Indian woman of 20, bright, curious, talks fast when excited, whispers when afraid"
+  },
+  "amma": {
+   "voice": "Vindemiatrix",
+   "style": "Indian woman of 60, calm, gentle, dry humour, natural pace"
+  }
+ }
+}
