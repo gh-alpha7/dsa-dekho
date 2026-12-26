@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "round 2 on the changed text: all numbers and beat times agree, 141 still to fall is right; optional: RUNS clearer than TRIES",
+  "files": "8f5252e0cb2e97c3"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "round 2: clear want, near miss teaches the rule, last berry is the climax; optional: 100 nights instead of tries, face in the freeze must be big enough",
+  "files": "8f5252e0cb2e97c3"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "round 2 on the rebuilt video: caption readable for 0.8 s now, text, numbers and safe area correct; small: 12 OF 12 and 12 x LEFT say the same",
+  "files": "3c65801fdecceae1"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "round 2 on the rebuilt video: cover, pace, loop, -14.2 LUFS fine; the ? no longer rests on the answer",
+  "files": "3c65801fdecceae1"
+ }
+}

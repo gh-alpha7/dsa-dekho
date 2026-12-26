@@ -1,0 +1,58 @@
+{
+ "title": "He Needs Just 1 Berry. 200 Are Falling.",
+ "topic": "A peg board as a winter tree: 78 lights, 200 berries, 13 hungry birds. At every light a berry goes left or right. The middle birds get fat, the bird at the left edge needs 12 lefts in a row. One berry makes 9 lefts, then goes right. The very last berry makes all 12. Which bird got nothing?",
+ "answer": "13",
+ "caption": "200 berries. 13 birds. He needs just one. 🐦🍒\n\nAt every light a berry goes left or right. To reach the middle bird there are 924 different ways. To reach him there is exactly one: left, left, left... 12 times in a row. Nobody steers the berries, and the middle still gets fat.\n\nA physics simulation. In 87 of 100 tries he gets nothing. I tried 60,000 runs and picked one where his very last chance comes true 😅\n\nPause at the end: which bird got NOTHING? 👇 Send this to a friend who never gives up.\n\n#physics #probability #simulation #birds #satisfying",
+ "beats": [
+  "look: a winter night, deep blue sky, big pale moon, soft snowflakes. A dark green paper-cut tree in the shape of a triangle with 78 glowing round lights in 12 rows, candy-striped poles as its two slanted sides, a blue bucket on top. Under the tree 14 thin white strings make 13 lanes, in each lane stands a small round bird in the snow with its beak open to the sky. Hungry birds are grey-blue. The first berry turns a bird yellow, and every berry adds one stripe to its striped sweater, so fed birds grow taller and taller",
+  "0-2.3 s: HE NEEDS JUST 1 BERRY. / 141 STILL TO FALL. Close-up of the four birds at the left end: the first one is grey-blue with huge wet eyes and a thought bubble with one big red berry, bird 4 is already taller. Berries land in other beaks, the counter runs down: 140, 139, 138 ...",
+  "2.3-5.3 s: the camera pulls back and shows the whole tree full of falling berries, lights flash at every hit. AT EVERY LIGHT: / LEFT OR RIGHT?",
+  "5.3-9.0 s: the camera jumps to one berry with a glowing trail that runs down the left edge of the tree: 5, 6, 7, 8, 9 × LEFT / HE NEEDS 12. At the tenth light it bounces the other way: THEN RIGHT. / SO CLOSE! The hungry bird watches it go to his neighbours",
+  "9.0-10.7 s: everything freezes. A round close-up of the hungry bird's face pops up beside the tree and stays for the whole freeze. TO HIM: 1 WAY / LEFT 12 TIMES. One thick bright line runs down the left edge into his beak",
+  "10.7-12.8 s: TO THE MIDDLE BIRD: / 924 WAYS. The counter runs from 1 to 924 while line after line is drawn through the tree, a golden net. The hungry bird in the close-up watches it, his eyes get wetter",
+  "12.8-17.3 s: fast forward. The rest of the berries pour down, the birds in the middle grow into a tall hill of striped sweaters, a counter falls to 1. IN 87 OF 100 TRIES / HE GETS NOTHING. A bouncing arrow points at him, still grey-blue",
+  "17.3-23.9 s: it gets darker and quiet. THE LAST BERRY. / HE NEEDS 12 LEFTS. The camera follows this one berry with its glowing trail: 1 × LEFT, 2 × LEFT ... each left plays one note higher than the one before. 12 OF 12! It falls down his lane, he opens his beak",
+  "23.9-25.8 s: GULP. HE GOT IT! He turns yellow, gets one single stripe, flaps, hops, confetti",
+  "25.8-29.4 s: the camera shows all 13 birds with the numbers 1 to 13 under them. WHICH BIRD / GOT NOTHING? (Trap: many will say 1, because all eyes were on him. He was fed. At the other end bird 13 is still grey-blue)",
+  "29.4-30.3 s: a load of snow slides down over the picture, behind it the first scene is already running: perfect loop"
+ ],
+ "sound": "No voice. A soft music-box waltz in one major pentatonic scale with a quiet kick. Lights play soft kalimba notes on the real hit times, thinned to at most 11 a second, higher rows = higher notes. The near miss climbs 9 notes and slips down. In the freeze only two chords and a run of small ticks for the counter. The last berry has no music at all, only 12 rising notes, then a gulp and a happy chord.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: every path of every berry, and which bird gets it.",
+   "checked": "vertical/sim.py (seed 39042; vertical/cues.py stops the build if a number is not so). Seen from the side, flat. Unit = distance between two lights in a row. Fixed step 1/240 s. Forces: gravity 20 units/s2 and air drag (4 per second times speed, stronger than real air, so that berries fall calmly). Radius of a berry 0.28, of a light 0.10; rows 0.693 apart. Every berry starts at rest within 0.1 of the middle, one every 0.25 s; the last one waits until all others are eaten. Bounce 0.3. EXAGGERATED: each real bounce off a light (faster than 0.5) is turned by a random angle of up to 0.8 radians, like a lumpy berry; that is what makes left and right a matter of chance. If the lights are 5 cm apart, this is real gravity in about 3 times slow motion."
+  },
+  {
+   "claim": "Nothing invisible: everything a berry can touch is drawn.",
+   "checked": "The list is complete: 78 lights, the two striped slanted sides (one unit outside the outermost light of each row), 14 strings, other berries, and the beaks. 15 of the 200 berries touched a slanted side at least once; the last berry never did, and it hit 12 different lights. The mirrored run (all random numbers with the opposite sign) gives exactly the mirrored result, so neither side is favoured. In the film the berries are drawn at the simulated places. Not simulated: birds, bucket, glow, confetti, snow."
+  },
+  {
+   "claim": "141 STILL TO FALL, 200 berries in all.",
+   "checked": "The film starts 14.6 s into the run, when 59 berries have been dropped; the counter shows those still in the bucket. The birds had been fed already by then, that is why some are yellow. The film speed changes: about 1.4 times, slower at the near miss, up to about 10 times in the fast forward."
+  },
+  {
+   "claim": "AT EVERY LIGHT: LEFT OR RIGHT.",
+   "checked": "12 rows, so 12 choices, 13 birds. This is the simple picture of the board. In the simulation a berry has 21 bounces on average and now and then skips over a neighbour, but it still passes every row once, left or right of a light."
+  },
+  {
+   "claim": "9 x LEFT, THEN RIGHT: SO CLOSE.",
+   "checked": "Berry number 81: passes the outermost light of rows 1 to 9 on the left, row 10 on the right, and lands in the beak of bird 2. After one right the simple picture has no way to bird 1 any more, he needs all 12."
+  },
+  {
+   "claim": "TO HIM 1 WAY, TO THE MIDDLE BIRD 924 WAYS.",
+   "checked": "Number of left/right lists with 12 entries: 12 lefts = 1; 6 lefts and 6 rights in any order = 12!/(6! 6!) = 924 (counted by code, too: all 4096 lists). These are ways through the lights, not the chance itself: in the simulation the middle bird gets 38.6 of 200 berries on average and bird 1 gets 0.14."
+  },
+  {
+   "claim": "IN 87 OF 100 TRIES HE GETS NOTHING.",
+   "checked": "60,000 full runs of the same simulation with seeds 1 to 60,000 (python3 vertical/cues.py search 60000): bird 1 got nothing in 87.2% and bird 13 in 87.0%. One berry reaches bird 1 with a chance of about 1 in 1,450."
+  },
+  {
+   "claim": "THE LAST BERRY goes left 12 times and feeds him. The run was picked, and the caption says so.",
+   "checked": "Among the 60,000 runs 15 had a first berry for bird 1 that was also the very last one, with bird 13 empty. This is one of them. It was not changed in any way. The last berry passes the outermost light of all 12 rows on the left without touching the side."
+  },
+  {
+   "claim": "Closing question: only bird 13 got nothing.",
+   "checked": "Berries per bird, 1 to 13: 1, 2, 4, 15, 29, 38, 36, 37, 24, 11, 2, 1, 0. Sum 200. Exactly one zero. Each berry adds one stripe and the same height, so the birds are a true bar chart of the run."
+  }
+ ]
+}
