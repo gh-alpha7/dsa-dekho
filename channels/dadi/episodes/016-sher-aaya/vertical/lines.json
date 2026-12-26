@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "mithi",
+  "say": "दादी! शेर आया! शेर आया!",
+  "gap": 0.25,
+  "style": "tiny high sweet childlike voice, shouting in alarm, quick"
+ },
+ {
+  "id": "a2",
+  "who": "dadi",
+  "say": "अरे! कहाँ है शेर?",
+  "gap": 0.3,
+  "style": "old grandmother voice, startled, frightened, quick"
+ },
+ {
+  "id": "a3",
+  "who": "mithi",
+  "say": "<laugh> यहाँ! कंबल पर!",
+  "gap": 0.5,
+  "style": "tiny high sweet childlike voice, giggling at her own prank"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "शैतान! एक चरवाहे ने भी, यही किया था।",
+  "gap": 0.2,
+  "style": "old grandmother voice, mock scolding, relieved, smiling"
+ },
+ {
+  "id": "b2",
+  "who": "dadi",
+  "say": "चिल्लाया, शेर आया! पूरा गाँव लाठी लेकर दौड़ा, और वो हँसा!",
+  "gap": 1.0,
+  "style": "old grandmother voice, lively storyteller, acting it out"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "अगले दिन, फिर यही! और एक शाम, शेर सचमुच आ गया।",
+  "gap": 1.5,
+  "style": "old grandmother voice, first amused, then slower, hushed and full of suspense"
+ },
+ {
+  "id": "c1",
+  "who": "mithi",
+  "say": "अब तो सब दौड़े होंगे?",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, sure and hopeful"
+ },
+ {
+  "id": "c2",
+  "who": "dadi",
+  "say": "वो गला फाड़कर चिल्लाया। सब बोले, फिर मज़ाक! कोई नहीं आया।",
+  "gap": 1.0,
+  "style": "old grandmother voice, urgent, then dismissive, then quiet and sad"
+ },
+ {
+  "id": "c3",
+  "who": "dadi",
+  "say": "दो बार झूठ बोला। तीसरी बार, सच भी झूठ लगा।",
+  "gap": 0.6,
+  "style": "old grandmother voice, soft, serious and loving"
+ },
+ {
+  "id": "d1",
+  "who": "mithi",
+  "say": "दादी! शेर! सच में! वो चल रहा है!",
+  "gap": 2.6,
+  "style": "tiny high sweet childlike voice, truly frightened, breathless, loud"
+ },
+ {
+  "id": "d2",
+  "who": "mithi",
+  "say": "आप फिर भी आ गईं?",
+  "gap": 0.6,
+  "style": "tiny high sweet childlike voice, small, amazed, touched"
+ },
+ {
+  "id": "d3",
+  "who": "dadi",
+  "say": "तू बुलाएगी, तो हर बार आऊँगी। बस, झूठ में मत डराना।",
+  "gap": 1.2,
+  "style": "old grandmother voice, out of breath, very tender, a smile at the end"
+ }
+]

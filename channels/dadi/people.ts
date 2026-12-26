@@ -77,7 +77,7 @@ export function girl(c:C2,x:number,y:number,s:number,o:Girl){
   const slv=wr==='school'?'#FFFFFF':wr==='lehenga'?tr:fr;if(o.chhupa!==-1)arm(c,[-36,-190],L,lerp(o.bendL??14,46,cr),20,slv,SKIN);if(o.chhupa!==1)arm(c,[36,-190],R,lerp(o.bendR??-14,-46,cr),20,slv,SKIN);
   c.restore();
 }
-export type Old={t:number,laugh?:boolean,L:V,R:V,talk?:number,look?:V,smile?:number,bendL?:number,bendR?:number,tilt?:number,look2?:Saree};
+export type Old={t:number,laugh?:boolean,L:V,R:V,talk?:number,look?:V,smile?:number,bendL?:number,bendR?:number,tilt?:number,look2?:Saree,chhupa?:boolean};/* chhupa: no arms, to draw them yourself with baazu() */
 /** colours of one saree. motif: buti = small flowers, stripes, checks. shawl: a warm shawl on top. gajra: jasmine in the bun */
 export type Saree={saree:string,border:string,blouse:string,fold:string,motif?:'buti'|'stripes'|'checks',ink?:string,shawl?:string,gajra?:boolean};
 /** Dadi, sitting cross-legged: silver bun, round glasses, cream saree with a coral border, one bangle. About 420 units tall. */
@@ -105,7 +105,7 @@ export function dadi(c:C2,x:number,y:number,s:number,o:Old){
     ln(c,[[d*60,hy+22],[d*66,hy+30]],3.5,SKIN2);c.strokeStyle=SKIN2;c.lineWidth=4;c.beginPath();c.arc(d*30,hy+38,14,d>0?-.9:Math.PI-.5,d>0?.5:Math.PI+.9);c.stroke();
     c.globalAlpha=.28;oval(c,d*46,hy+34,14,9,COL.coral);c.globalAlpha=1;}
   ln(c,[[-4+lk[0]*4,hy+2],[4+lk[0]*4,hy+2]],6,COL.ink);oval(c,lk[0]*8,hy+20,7,6,SKIN2);if(o.laugh)hansi(c,lk[0]*7,hy+42,18,t);else mouth(c,lk[0]*7,hy+42,o.talk??0,o.smile??1,18);c.restore();
-  arm(c,[-78,-228+br],o.L,o.bendL??34,25,S.shawl??S.blouse,SKIN,true);arm(c,[78,-228+br],o.R,o.bendR??-34,25,S.shawl??S.blouse,SKIN);
+  if(!o.chhupa){arm(c,[-78,-228+br],o.L,o.bendL??34,25,S.shawl??S.blouse,SKIN,true);arm(c,[78,-228+br],o.R,o.bendR??-34,25,S.shawl??S.blouse,SKIN);}
   c.restore();
 }
 /** Paper kite, centre x,y, half size r. tear 0..1 opens a rip */
@@ -152,7 +152,8 @@ export const SAREES:Record<string,Saree>={
   rasoi:{saree:'#5A3E96',border:'#FFC531',blouse:'#D6488A',fold:'#47307A',motif:'buti',ink:'#A98BE0',shawl:'#F08FA6'},
   alaav:{saree:'#E3A72F',border:'#9E1F3F',blouse:'#9E1F3F',fold:'#C48A1E',motif:'buti',ink:'#B8741A',shawl:'#27497A'},
   naav:{saree:'#F6EEDD',border:'#17806F',blouse:'#17806F',fold:'#DCCFB2',motif:'buti',ink:'#6FB8A6',shawl:'#8E2F4E'},
-  kuan:{saree:'#CFE6D6',border:'#C2362B',blouse:'#C2362B',fold:'#A9CDB6',motif:'buti',ink:'#E07A5F',shawl:'#23584C'}};
+  kuan:{saree:'#CFE6D6',border:'#C2362B',blouse:'#C2362B',fold:'#A9CDB6',motif:'buti',ink:'#E07A5F',shawl:'#23584C'},
+  dori:{saree:'#1B7F92',border:'#FFC857',blouse:'#0F5563',fold:'#146576',motif:'buti',ink:'#8FD6DD',shawl:'#F6DFA6'}};
 export type Wear=Partial<Pick<Girl,'frock'|'trim'|'hair'|'wear'|'ribbon'|'legs'|'motif'|'flower'>>;
 export const MITHI:Record<string,Wear>={
   roz:{},
@@ -168,7 +169,8 @@ export const MITHI:Record<string,Wear>={
   rasoi:{wear:'sweater',frock:'#159A9C',trim:'#FFF3DC',motif:'#FFD21F',legs:'#8A1F3D',hair:'pony',ribbon:'#FFD21F'},
   alaav:{wear:'sweater',frock:'#7DB93C',trim:'#FFF3DC',motif:'#B3203A',legs:'#5C2A5E',hair:'plaits',ribbon:'#FF5B3D'},
   naav:{wear:'sweater',frock:'#2F66CF',trim:'#FFF3DC',motif:'#FF8A3C',legs:'#C9862A',hair:'buns',ribbon:'#FF8A3C'},
-  kuan:{wear:'sweater',frock:'#7A3E9E',trim:'#FFF3DC',motif:'#FFC531',legs:'#23457A',hair:'pony',ribbon:'#FF6A3C'}};
+  kuan:{wear:'sweater',frock:'#7A3E9E',trim:'#FFF3DC',motif:'#FFC531',legs:'#23457A',hair:'pony',ribbon:'#FF6A3C'},
+  dori:{wear:'sweater',frock:'#25A06A',trim:'#FFF3DC',motif:'#FFD21F',legs:'#C22F6B',hair:'plaits',ribbon:'#FF5B3D'}};
 /** friends and family who are children: draw with girl(). Chhotu is about three (scale 0.7 of Mithi) */
 export const CHHOTU:Wear={hair:'boy',wear:'kurta',frock:'#F08A3C',trim:'#FFF3DC',motif:'#FFFFFF',legs:'#FFF3DC'};
 /** Chhotu in winter */
@@ -181,3 +183,17 @@ export const CHHOTU_KUAN:Wear={hair:'boy',wear:'sweater',frock:'#2F8FD0',trim:'#
 export function ungli(c:C2,x:number,y:number,s:number,rot:number,skin=SKIN,ink?:string,sleeve?:string,trim='#FFF3DC'){c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);
   for(const ps of ink?[0,1]:[1]){const g=ps?0:9,f=ps?skin:ink!;ln(c,[[-34,-168],[-56,-128],[-50,-96]],25+g,f);ln(c,[[70,-460],[22,-205]],74+g,f);oval(c,12,-172,55+g/2,56+g/2,f,-.2);for(const [X,Y] of [[62,-140],[42,-124],[18,-120]])oval(c,X,Y,20+g/2,27+g/2,f,.2);ln(c,[[-14,-160],[-8,-70],[0,-15]],30+g,f);}
   const d=ink??SKIN2;ln(c,[[52,-150],[53,-118]],4,d);ln(c,[[30,-146],[31,-106]],4,d);ln(c,[[-20,-78],[4,-81]],3.5,d);oval(c,2,-13,8.5,11,mc(skin,'#FFFFFF',.38),-.1);if(sleeve){ln(c,[[84,-520],[50,-335]],112,sleeve);ln(c,[[49,-338],[42,-306]],104,trim);}c.restore();}
+/** Chhotu with the washing, mustard sweater */
+export const CHHOTU_DORI:Wear={hair:'boy',wear:'sweater',frock:'#F2A81E',trim:'#FFF3DC',motif:'#C22F6B',legs:'#3B4A8C'};
+/** one arm on its own, over somebody who is being hugged */
+export const baazu=(c:C2,a:V,h:V,bend:number,w:number,sleeve:string,skin=SKIN,bangle=false)=>arm(c,a,h,bend,w,sleeve,skin,bangle);
+/** Dadi on her feet, slippers on the ground at x,y, about 510 units tall. run: phase of the steps (leave out: standing). Hands above -100 in dadi() units (origin 175 above the ground) */
+export function dadiKhadi(c:C2,x:number,y:number,s:number,o:Old&{run?:number,lean?:number,hem?:number}){const he=o.hem??0;const S:Saree=o.look2??SAREES.roz,r=o.run,hop=r===undefined?0:-Math.abs(Math.sin(r))*16,sw=r===undefined?0:Math.sin(r)*16;
+  c.save();c.translate(x,y);c.scale(s,s);c.rotate(o.lean??0);
+  for(const d of [-1,1]){const f=r===undefined?0:Math.sin(r+(d>0?Math.PI:0)),up=r===undefined?0:Math.max(0,Math.cos(r+(d>0?Math.PI:0)))*26,fx=d*38+f*44;ln(c,[[d*34,-60],[fx,-14-up]],26,SKIN2);oval(c,fx+7,-8-up,34,13,SKIN);oval(c,fx+7,-2-up,38,8,'#8A4B2A');ln(c,[[fx+2,-17-up],[fx+24,-10-up]],8,S.border);}
+  c.translate(0,hop);const top=-275,path=()=>{c.moveTo(-108,top);c.lineTo(112,top);c.quadraticCurveTo(138,-150,132+sw,-34-he);c.quadraticCurveTo(0,-14-he,-132+sw,-34-he);c.quadraticCurveTo(-138,-150,-108,top);};
+  c.fillStyle=S.saree;c.beginPath();path();c.fill();c.save();c.clip();const ik=S.ink??S.border;if(S.motif==='buti')for(let i=0;i<56;i++){const X=-168+(i%8)*46+((i/8|0)%2)*23+sw*(i/56),Y=top+10+(i/8|0)*42;dot(c,X,Y,5,ik);for(const q of [0,1,2,3])dot(c,X+Math.cos(q*1.57+.78)*8,Y+Math.sin(q*1.57+.78)*8,3.4,ik);}
+  for(let q=-1;q<4;q++)ln(c,[[-6+q*12,top],[-10+q*24+sw,-20]],5,S.fold);c.restore();c.strokeStyle=S.border;c.lineWidth=15;c.lineCap='round';c.beginPath();c.moveTo(-126+sw,-44-he);c.quadraticCurveTo(0,-24-he,126+sw,-44-he);c.stroke();
+  c.translate(0,-175);c.save();c.beginPath();c.rect(-600,-900,1200,900-92);c.clip();dadi(c,0,0,1,{...o,chhupa:true});c.restore();
+  if(!o.chhupa){const br=Math.sin(o.t*1.7)*3;arm(c,[-78,-228+br],o.L,o.bendL??34,25,S.shawl??S.blouse,SKIN,true);arm(c,[78,-228+br],o.R,o.bendR??-34,25,S.shawl??S.blouse,SKIN);}
+  c.restore();}

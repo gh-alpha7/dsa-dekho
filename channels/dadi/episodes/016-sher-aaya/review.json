@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Second look: question and answer now match (Chhotu, shown on screen); two false cries then a real one agrees with two sources; caption honest that Aesop has a wolf",
+  "files": "8feb01bb908d179c"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Second look: b1/b2 better, caption question honest; c3 must not feel like the end (lion moving behind Dadi by 'teesri baar'), watch the length",
+  "files": "8feb01bb908d179c"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Captions, spelling and drawing right, no broken frame or limb jump. Minor: Chhotu missing from the background 42.6-46.8 s, Dadi's hands look loose at 2.4-3.15 s and 38.2-38.6 s, cover title about 20 px high, sides swap 38.1/39.2 s",
+  "files": "e4baa5926a0fbd7d"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, new picture on every line, clear without sound, ending lands, voice 18.7-20.7 dB over background. Minor: 1.2 s after the last word, hug framing 42.6-46.8 s is the slowest part, -15.2 LUFS",
+  "files": "e4baa5926a0fbd7d"
+ }
+}
