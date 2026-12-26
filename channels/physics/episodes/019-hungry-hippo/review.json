@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "round 2 on the changed text: own calculation agrees on every throw and landing place, sources support straight from the ground and curved on the ride, one right answer: turtle",
+  "files": "f78452d2e4c529d5"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "round 2: wrong result visible in frame one, honest and sendable, not a repeat; advice: make loop and straight line easy to compare, keep the reversed turning visible while the question is on",
+  "files": "f78452d2e4c529d5"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "text, numbers, spelling, safe area and all cuts checked; small: dark edge inside the lens at 5.6 s, divider clips the frog's body in the split picture, label covers part of the turtle at 7 s",
+  "files": "0652627b7dea869d"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "cover, pace, sound-off, seamless loop, -15.0 LUFS, no gaps; small: 26.0-28.2 s quiet thinking time, divider cuts the frog's body in the upper panel",
+  "files": "0652627b7dea869d"
+ }
+}

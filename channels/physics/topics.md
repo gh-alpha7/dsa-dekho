@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Ball on a spinning merry-go-round: thrown straight at a friend, it seems to curve; who sees it straight?
 - Two holes in a bucket, one high, one low: which water jet lands farther? (in the middle wins)
 - Domino chain that has to stop a rolling ball: how close together must they stand?
 - Swing that is pushed at the wrong moments: which push rhythm goes over the top?
@@ -28,3 +27,4 @@
 - Books over the table edge: a cat pushes the top book right off the table and it stays; equal steps crash, 11+6+4+3+2 = 26 cm with five 25 cm books hold, 40 books reach 2 whole books out, one more push and all of it falls like a tree; how many are fully past the edge? = 5 (016-cat-vs-books)
 - Peg board as a winter tree: 78 lights, 200 berries, 13 birds, one sweater stripe per berry; bird 1 needs 12 lefts, one berry makes 9 and then goes right, 1 way to him against 924 to the middle, in 87 of 100 runs he gets nothing, the very last berry feeds him; which bird got nothing? = 13 (017-one-berry; the next few episodes should not open with 'He needs/wants X')
 - Worm with a spring for a body, dropped by a bird, drinks tea and does not know it yet: 1.2 m = 0.27 s, 20 m = 1.1 s, 1 km = 8.2 s in real time, then 290 km/h; an apple on a string falls at once, the news is a letter that rides down coil by coil; how many sips in the 1 km scene? = 5 (018-late-news; never use the toy's brand name)
+- Spinning park ride: a frog cook throws donuts exactly at a hungry hippo, the fox a quarter turn on gets them all; from the ride it curves, from the owl above it is dead straight, both right; aims 40 degrees left at the turtle = the hippo eats; throws one to himself (loop / straight line, split screen); ride turned the other way, who eats? = the turtle (019-hungry-hippo; built with two cameras, RIDE CAM and OWL CAM)

@@ -1,0 +1,56 @@
+{
+ "title": "He Aims At The Hippo. The Fox Eats.",
+ "topic": "Four animals sit on a spinning ride. A frog cook throws donuts exactly at a hungry hippo, and every time they swerve into a smug fox. The frog says the donut curved, the owl right above the ride says it flew dead straight. Both are right. So the frog aims at the sleepy turtle, and the hippo eats. Then he throws one to himself. Now the ride turns the other way and he aims at the hippo: who eats?",
+ "answer": "The turtle",
+ "caption": "He aims at the hippo. The fox eats. Every. Single. Time. 🐸🍩🦊\n\nOn the ride the donut swerves. Seen from straight above, it flies in a straight line. Same donut! It keeps the sideways speed of the ride, and while it is in the air, the seats turn away under it.\n\nIt is the same effect that makes hurricanes spin: air rushes in, but the Earth turns under it.\n\nEvery bite is a physics simulation: gravity, no air, no tricks.\n\nNow the ride turns the other way and he aims at the hippo. Who eats? 👇 Send this to the friend whose food you always steal.\n\n#physics #simulation #coriolis #satisfying #animals",
+ "beats": [
+  "look: a sunny park in cut-paper style. In the middle a round red and cream playground ride with four big round animals on its rim. Bottom: a lime green frog with a cook's hat, he throws pink donuts. Top: a big violet hippo with a huge empty mouth and wet eyes. Right: an orange fox with a smug face, lazily leaning back. Left: a teal turtle, fast asleep. The camera sits ON the ride, so the ride stands still and the whole park (trees, picnic, ducks) turns around it. Small tag: RIDE CAM, 3X SLOWER",
+  "0-2.7 s: HE AIMS AT THE HIPPO. / THE FOX EATS. In the first frame the donut is already in the air: a dashed arrow points from the frog straight at the hippo's open mouth, but the thick pink trail of the donut already bends away to the right. 0.5 s: GULP, the fox has it without moving. His belly grows. The frog aims again, very carefully, tongue out, the dashed line exactly on the hippo. 1.75 s: throw. Same bend, GULP, the fox grows again",
+  "2.7-4.5 s: SAME THROW. / SAME FOX. The hippo's lip trembles, one big tear. The fox licks his lips. The frog throws his arms up, speech bubble: IT CURVED!",
+  "4.5-5.8 s: an owl with round glasses pops up huge in front of the picture, speech bubble: NO, IT DIDN'T. She sits on a branch right above the ride. The camera flies into the lens of her glasses",
+  "5.8-6.7 s: OWL CAM. The same ride from straight above, now the park stands still and the ride with the animals turns. SAME THROW, / SEEN FROM ABOVE",
+  "6.7-8.5 s: the frog throws, the donut and the ride freeze, the faces stay alive (the hippo's mouth trembles open, the fox already licks his lips). A coral arrow from the donut to the hippo: HIS THROW. A blue arrow sideways: + THE RIDE'S SPEED. Both are pushed together into one white dashed line that points between hippo and fox",
+  "8.5-11.2 s: IT FLIES STRAIGHT. / THE SEATS MOVE. 6X SLOWER. The donut runs along the straight white line, the hippo is carried away from it with his mouth open, the fox is carried right into the end of the line. GULP",
+  "11.2-15.4 s: back on the ride. SO HE AIMS / AT THE TURTLE. The dashed line swings over to the turtle. He wakes up, first time, opens his mouth, eyes shine. The donut starts straight at him, then bends away long before it reaches him, and flies into the hippo. HIPPO EATS! His tears turn to joy, hearts, he wobbles. The turtle closes his mouth on nothing. The fox stares",
+  "15.4-20.1 s: CAN HE THROW ONE / TO HIMSELF? The picture splits: RIDE CAM above, OWL CAM below, same moment, same donut, 2X SLOWER. The frog throws high and to the side, away from everybody. Above, the donut flies a big loop and comes back round to him. Below, it flies one straight line right across the middle, while the ride carries the frog half way round to meet it. All the others turn their heads after it. The frog has waited for it with his mouth open, proud: GULP. He did it on purpose, a trick, not an accident",
+  "20.1-22.1 s: both trails stay: above a LOOP, below a STRAIGHT LINE. SAME DONUT. / BOTH ARE RIGHT. The frog above and the owl below nod at each other",
+  "22.1-24.3 s: ride cam. The park slows down, stops and runs backwards, everybody leans over, a big round arrow: NOW IT TURNS / THE OTHER WAY",
+  "24.3-28.5 s: SAME THROW AT THE HIPPO. / WHO EATS? The dashed line is on the hippo again. HIPPO? FOX? TURTLE? pop up one after another, three open mouths. The frog winds up, three little ticks, throws ...",
+  "28.5-29.3 s: ... the picture stops, and the donut turns into a frame: it grows towards the camera, bigger and bigger, and through its hole we see the first scene, already running: perfect loop"
+ ],
+ "sound": "No voice. A bouncy fairground tune on marimba and soft kick in one scale. Each throw: a soft whoosh and a run of kalimba notes that bends with the donut; each catch: a round GULP and a bell. The freeze is silent except for two arrow notes. In the loop throw the notes climb, hang, and come down again. In the last scene the tune runs backwards down the scale.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: every flight and every bite.",
+   "checked": "vertical/sim.py computes each throw twice with a fixed time step of 0.00001 s: once seen from the ground (only gravity 9.81 m/s2) and once seen by a rider (gravity, centrifugal and Coriolis). Both agree to less than 2 mm. Ring of seats 1.5 m from the centre, 2 radians a second = one turn in 3.1 s. The donut is a point, no air, thrown and caught at the same height. vertical/cues.py stops the build if a claim is not so. Not simulated: animals, trees, faces, the slowing down and turning round of the ride at 22-24 s, and the last picture (28.5-29.3 s), where the donut grows into the camera: that is only the cut back to the start, the real path of that throw is computed and ends at the turtle."
+  },
+  {
+   "claim": "HE AIMS AT THE HIPPO. THE FOX EATS.",
+   "checked": "The frog throws at 9 m/s, exactly at the hippo as the frog sees it. After 0.300 s the donut is back at the ring of seats, 108.8 degrees round from the frog in the direction of turning. The fox sits at 105 degrees, 10 cm from there, the hippo at 180 degrees. Same throw, same result each time, because the ride turns at a steady speed and the throw is the same; where the ride points makes no difference."
+  },
+  {
+   "claim": "IT CURVED! / NO, IT DIDN'T. / BOTH ARE RIGHT.",
+   "checked": "OpenStax College Physics 6.4: 'The ball follows a straight path relative to Earth' and 'a path curved to the right on the merry-go-round's surface', 'Either view allows us to describe nature' (openstax.org/books/college-physics-2e/pages/6-4-fictitious-forces-and-non-inertial-frames-the-coriolis-force; it goes on: 'but a view in an inertial frame is the simplest and truest, in the sense that all forces have real origins and explanations'. Both riders and owl describe the same flight correctly, each from their own place). Purdue ME274: 'The stationary observer sees a straight path. The moving observer sees a curved path.' (purdue.edu/freeform/me274/animations/the-merry-go-round-and-the-coriolis-component-of-acceleration/). Straight means seen from above: gravity still pulls the donut into the usual arc up and down, which cannot be seen from above."
+  },
+  {
+   "claim": "HIS THROW + THE RIDE'S SPEED = the white line.",
+   "checked": "In the moment of the throw the frog himself moves sideways with 2 x 1.5 = 3 m/s, so the donut has 9 m/s across and 3 m/s sideways. The two arrows are drawn 3 to 1. The line ends 37 degrees beside the place where the hippo was at the throw."
+  },
+  {
+   "claim": "SO HE AIMS AT THE TURTLE: and the hippo eats.",
+   "checked": "Same 9 m/s, 40 degrees to the left. This line passes 10 cm beside the middle of the turtle's seat (he sits at 105 degrees on the other side, the turtle is drawn wider than that). It comes down at 178.9 degrees, 3 cm from the middle of the hippo."
+  },
+  {
+   "claim": "CAN HE THROW ONE TO HIMSELF? Yes.",
+   "checked": "The donut must cross the full 3 m in the time of half a turn (1.571 s), so that the frog arrives on the other side together with it. On the ride that is a throw of 3.56 m/s sideways, 58 degrees left of the hippo, and up to 3 m high. In the simulation it comes down less than 1 mm from the frog. On the ride the path is a closed loop, from above a straight line through the centre."
+  },
+  {
+   "claim": "Closing question: the turtle.",
+   "checked": "With the turning direction reversed everything is mirrored: the same throw at the hippo comes down at 108.8 degrees on the other side, 10 cm from the turtle (105 degrees). Computed in cues.py."
+  },
+  {
+   "claim": "Caption: the same effect makes hurricanes spin.",
+   "checked": "The Coriolis effect. NOAA: 'This deflection is what causes tropical cyclones to spin' (nesdis.noaa.gov/about/k-12-education/atmosphere/what-the-coriolis-effect), same at scijinks.gov/coriolis."
+  }
+ ]
+}
