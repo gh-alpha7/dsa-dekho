@@ -1,0 +1,53 @@
+{
+ "title": "Do Naav, Aath Sawaari, Kiska Dinner? | Bipartite Graph",
+ "topic": "Bipartite graph (2-colouring with BFS)",
+ "answer": "5",
+ "caption": "Do naav, aath sawaari. Ek galat seat, aur kisi ka dinner! 🦁🐐\n\nNiyam: jo dushman hain, wo ek naav mein nahi.\n\nTrick: sirf EK ko bithao. Sher laal naav mein, toh uske dushman neeli mein, unke dushman phir laal mein... 256 seating mein se sahi sirf 2 (doosri isi ki ulti), isliye pehli seat ke baad sab apne aap tay.\n\nCode mein: BFS chalao, har naye ghere ko ulta rang do. Do dushman same rang ke nikle? Toh do naav kabhi kaafi nahi. (Graph ke alag alag tukde hon, toh har tukde se BFS dobara shuru karo.)\n\nYahi hai Bipartite Graph. Interview mein: \"Is Graph Bipartite?\" aur \"Possible Bipartition\".\n\nKab namumkin? Jab dushmani ka chakkar odd ho: 3, 5, 7... Kutta, billi, murga: teen ka chakkar!\n\nAb tum: reel ke end mein 6 bandar, 7 jhagde. Sirf EK jhagda mitao ki do naav kaafi ho jaayein. Kaunsa? Number comment karo 👇\n\nUs dost ko bhejo jise trip pe kisi ke saath baithna hi nahi hota 😂\n\nGraph Series #10. Yaad hai? Uncle ko jagane wali party 3 gharon se ek saath shuru hui thi. Us algorithm ka naam?\n\n#dsa #bipartite #graphs #codinginterview #leetcode",
+ "beats": [
+  "New look for the channel: bright daytime river, two fat painted wooden boats (LAAL NAAV, NEELI NAAV), cartoon passengers with faces: sher, bakri, murga, ghaas (a tuft with eyes), gaajar, billi, chuha, machhli in a bowl. Enemies are joined by a red zigzag line.",
+  "a1: first frame = cover: the lion with a napkin and a fork sits in the red boat right next to a sweating goat; KISKA DINNER? Waves and boat rock.",
+  "a2: push in: lion pats the seat, tongue out. a3: the goat jumps across to the blue boat, screaming.",
+  "b1: all eight on the river bank; DUSHMAN = ALAG NAAV. b2: the zigzag lines appear exactly on the words (sher-bakri, bakri-ghaas, billi-chuha), then the rest; counter 8.",
+  "c1: red boat above, blue boat below, the crowd waits in between; the lion jumps into the red boat, his two lines glow. c2: bakri and murga jump down into the blue boat. c3: ghaas, gaajar, billi jump up. c4: billi sits by the lion, he touches her feet: MAUSI! (Hindi folklore: billi sher ki mausi). c5: chuha and machhli jump down.",
+  "c6: the middle is empty; all eight lines now run from one boat to the other, none inside a boat; a tick on each.",
+  "d1: the picture of the first graph reel (dots, rings 0 1 2 3 around the lion); one thing changes: ring 0 turns red, 1 blue, 2 red, 3 blue. d2: the dots slide into two columns, red and blue, every line goes across: BIPARTITE GRAPH.",
+  "e1: a dog comes running with a suitcase. e2: he jumps on the red boat, the cat hisses, he flies back; jumps on the blue boat, the rooster screams, he flies back.",
+  "e3: close-up triangle kutta, billi, murga with three lines; the last one flips red, blue, red, blue and clashes both ways: NAMUMKIN! e4: rings of 3, 5 and 7 dots coloured in turn, each one ends with two equal colours side by side.",
+  "f1: the dog jumps into the water with swimming goggles and paddles between the two boats; everybody cheers; the lion hugs the carrot. 1.3 s of only music.",
+  "g1, g2: six monkeys with different caps, seven numbered fights (A-B 1, C-F 2, B-C 3, E-F 4, B-D 5, A-D 6, D-E 7); KAUNSA MITAOON? stays until the end. The answer is not shown."
+ ],
+ "facts": [
+  {
+   "claim": "Eight passengers, eight enemy pairs; seating the lion in the red boat fixes everybody: bakri, murga blue; ghaas, gaajar, billi red; chuha, machhli blue.",
+   "checked": "vertical/cues.py runs BFS on the drawn pairs and tries all 256 seatings: exactly 2 work, mirror images. The picture is drawn from the same list."
+  },
+  {
+   "claim": "The pairs are who eats or chases whom: lion-goat, lion-rooster, goat-grass, goat-carrot, cat-rooster, rat-carrot, cat-rat, cat-fish. It is a riddle in the style of 'sher, bakri aur ghaas'; the eight drawn pairs are the rule of the game, not a full food web.",
+   "checked": "General knowledge; the drawn lines define the puzzle."
+  },
+  {
+   "claim": "Billi is called sher ki mausi.",
+   "checked": "Common Hindi saying and folk tale."
+  },
+  {
+   "claim": "Colouring every BFS ring the other colour decides whether a graph is bipartite.",
+   "checked": "cues.py; https://en.wikipedia.org/wiki/Bipartite_graph , https://cp-algorithms.com/graph/bipartite-check.html"
+  },
+  {
+   "claim": "With the dog (enemy of the cat and the rooster, who are enemies too) two boats are impossible.",
+   "checked": "cues.py tries all 512 seatings: none works."
+  },
+  {
+   "claim": "A ring with an odd number can never be done with two colours; 3, 5, 7 are examples.",
+   "checked": "cues.py checks rings of 3 to 11 by trying everything; a graph is bipartite exactly when it has no odd cycle (Konig), see the links above."
+  },
+  {
+   "claim": "Interview questions: Is Graph Bipartite? (LeetCode 785) and Possible Bipartition (LeetCode 886).",
+   "checked": "https://leetcode.com/problems/is-graph-bipartite/ , https://leetcode.com/problems/possible-bipartition/"
+  },
+  {
+   "claim": "Quiz: fight number 5 (B-D).",
+   "checked": "cues.py removes each of the seven in turn: only without number 5 two boats are enough. It is the one fight that lies in both odd rings (A-B-D and B-C-F-E-D)."
+  }
+ ]
+}

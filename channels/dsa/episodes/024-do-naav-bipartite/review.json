@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "PASS: own code gives 2 of 256 seatings (mirror images), BFS rings match, 0 of 512 with the dog, odd rings never, quiz only 5; checked with UW and RIT lecture slides, labuladong; not opened: the wikipedia, cp-algorithms and leetcode links",
+  "files": "fa1e79458d87f2f3"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "PASS: strong first line, no repeat of 014-023; advice: leave a question open before the rule (done as on-screen text), e4 is abstract, watch the length",
+  "files": "fa1e79458d87f2f3"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "PASS second round on the final file: text inside the area, captions and all seven quiz fights match, KHATRA landing fixed; small: jumps briefly cover the boat names",
+  "files": "35548c99b2e249bf"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "PASS second round on the final file: weak first 3 s fixed (flinch, lean, red headline), change on every line, clear without sound, -14.3 LUFS, no gaps",
+  "files": "35548c99b2e249bf"
+ }
+}
