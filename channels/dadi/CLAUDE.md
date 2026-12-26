@@ -2,6 +2,13 @@
 A grandmother tells her granddaughter stories, dohas, aartis and tales from the Ramayan and Mahabharat, 35-50 s, never over 55. Warm and gentle, but something new happens every 3 seconds. Simple Hindi, not Hinglish slang.
 - **Characters** (`characters.md`): always the same two, drawn the same way. Voices: `who: "dadi"` and `who: "mithi"` in `lines.json`. Poti asks what a child would really ask; Dadi answers with a picture from daily life.
 - **Why these rules**: the first three episodes ran 70-79 s, all in the same white saree and blue frock, with a board of text standing still for many seconds. They got 135-263 views.
+- **The standard (the owner, 2026-12-26: "the last 3 were very good, make them like this from now on")**: 013 (Ganga), 015 (rope and stone) and 016 (Sher aaya). Before writing, read the `beats` of all three and the `scene.tsx` of the newest. Match their level, never their plot, place or style. Every episode needs all six, each one visible in `beats`; the scene-hook reviewer fails an episode that lacks one:
+  1. **A story with a real question**: something odd or at risk in line 1, the answer held back until late (who is the boy? will anybody come?). A moral with pictures is not a story.
+  2. **A world of its own** for the tale, drawn new in its own file in the episode folder (block print `chhapai.ts`, palm leaf `taal.ts`, painted truck `truck.ts`), full screen, from an Indian craft not used before.
+  3. **Two stories that meet**: something happens to Mithi, Dadi or the family today, and the tale changes how it ends.
+  4. **A silent joke in plain sight** from the first wide shot (the tied boat, the six marks, the bare feet), which pays off at the end and makes people watch again. The caption asks about it.
+  5. **Animation that acts**: bodies run, jump, stumble, hug; faces change while listening; one big moment without words (1-2.5 s) with its sound in the gap. No standing and talking, no slow pan over a still picture.
+  6. **A true feeling at the end**, shown by what somebody does, not a lesson spoken out.
 - **Hook**: Mithi or Dadi says one odd, open question or dare in at most 8 words and 3 seconds, while something surprising is already moving. No greeting, no "ek baar ki baat hai". The story world is on screen by second 8.
 - **Script**: at most 12 lines and about 90 words. One turn or surprise near the middle, one laugh, one feeling. If a sentence can be shown, do not say it.
 - **Place** (`sets.ts`): a new set each time: kitchen, verandah, aangan, bedroom, train, ghat, mela, or a new one of the same richness, added to `sets.ts`. Always set, figures, `front` things, then `grade()`. Move `p` slowly.
