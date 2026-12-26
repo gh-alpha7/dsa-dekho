@@ -1,0 +1,65 @@
+{
+ "title": "The Bird Let Go. He Doesn't Know Yet.",
+ "topic": "A worm whose body is a stretched spring hangs from a bird's beak and holds a cup of tea. The bird lets go. His body crashes down coil by coil, but his head stays exactly where it is until the last coil lands on it. 1.2 metres long: 0.27 seconds. 20 metres: 1.1 seconds. 1 kilometre: 8.2 seconds, in real time. How many sips of tea does he get before he knows?",
+ "answer": "5",
+ "caption": "The bird let go. He doesn't know yet. 🐛☕\n\nHis spring pulls him up exactly as hard as his weight pulls him down. And it keeps pulling until the coil right above him moves. So he can't fall until the news arrives, coil by coil.\n\nReal springs do this too: hold a long toy spring by one end, let it hang still, film the drop in slow motion and watch the bottom.\n\nA physics simulation with a perfect spring and no air. A real worm 1 km long is not recommended 😅\n\nHow many sips did the 1 km worm get before he knew? 👇 Send this to the friend who always hears the news last.\n\n#physics #simulation #slowmotion #spring #satisfying",
+ "beats": [
+  "look: cut-paper sky with big round shapes and paper clouds. A plump purple bird flaps at the top. The worm: a round pink face with huge sleepy eyes, a moustache, a tiny bowler hat, two small hands with a tea cup on a saucer; his whole body is a thick rainbow-coloured spring that goes up from his head to the bird. He hangs high in the air",
+  "0-2.5 s: THE BIRD LET GO. / HE DOESN'T KNOW YET. In the first frame the beak is wide open and the worm's tail is already below it. A small tag: 10× SLOWER. The coils crash down on each other from the top, one falling note per coil. The bird stares after him. The worm stirs his tea, completely calm, his head does not move one pixel",
+  "2.5-3.4 s: the pile of coils lands on his head: bonk, eyes wide open, the tea jumps out of the cup: NOW HE KNOWS. Everything falls out of the picture",
+  "3.4-4.9 s: new colours. Two birds side by side, one holds the worm, one holds an apple on a string of the same length, so the apple hangs right beside his face. Both let go in the same moment. APPLE ON A STRING: / FALLS AT ONCE. The apple drops away below him, the worm looks after it",
+  "4.9-6.9 s: WORM ON A SPRING: / STILL NOTHING. The pile rushes down towards him while the apple has nearly left the picture. Bonk",
+  "6.9-8.9 s: big close-up of his face. The spring goes up out of the picture. HIS SPRING STILL / HOLDS HIM UP. A green arrow up and a red arrow down, exactly the same length: SPRING and WEIGHT. (The bird lets go at 7.7 s, we only hear it, he does not)",
+  "8.9-10.4 s: THE NEWS TRAVELS / COIL BY COIL. From above the pile comes into view, a small white letter rides on its lower edge, coil after coil closes, nearer and nearer to his head",
+  "10.4-11.1 s: the letter lands on his forehead and opens: YOU ARE FALLING! The green arrow is gone, his eyes are huge",
+  "11.1-13.9 s: LONGER WORM = / LATER NEWS. A worm 20 m long beside a house with 6 floors. REAL TIME, a stopwatch runs. The body comes down floor by floor, people look out of the windows, the head is still for 1.1 SECONDS, then he is gone",
+  "13.9-15.8 s: 1 KM LONG. / REAL TIME. We see the whole worm at once, a thin rainbow line from the grass to far above the clouds, then one long zoom, a thousand times closer, down to his calm face. Second line: COUNT HIS SIPS!",
+  "15.8-24.0 s: at the left a strip shows the whole kilometre: at the top a round picture of the bird: OOPS. The letter starts to come down, a live number beside it: 1000 M ... 612 M ... In the big picture the worm knows nothing. He sips his tea: the cup goes up to his mouth, his eyes close, the word SLURP pops up, a long slurp sound. Between the sips: a small plane flies past, a butterfly lands on his hat and he looks up at it, he stirs. From 22.5 s a rumble grows, the text turns to HERE IT COMES, he looks up",
+  "24.0-25.2 s: WHAM. The pile shoots through the picture and takes him with it: 0 TO 290 KM/H (this moment in slow motion). Only his hat and the butterfly are left in the air. The hat hangs there, then it falls too",
+  "25.2-29.8 s: back in the first sky. The bird has caught him by the tail, he drops out of the beak rolled up and bobs up and down on his own spring until he hangs still, the butterfly brings his hat back. 1 KM WORM: HOW MANY SIPS / BEFORE HE KNEW? (He does not drink in any other scene, so there is only one count)",
+  "29.8-30.0 s: the beak opens again, his tail slips out: that is the first frame. Perfect loop"
+ ],
+ "sound": "No voice. A cosy little tea-time groove of plucked notes with a soft kick. While a body collapses the groove stops and each closing coil plays one soft kalimba note, running down the scale (thinned to at most 11 a second), so you hear the news come closer. Bonk: a wooden knock and a bell. Apple: a falling whistle. 1 km: soft clock ticks once a second, five long slurps, a rumble that grows in the last two seconds, then a big soft thud and sudden silence with one falling whistle for the hat.",
+ "facts": [
+  {
+   "claim": "Simulated, not animated by hand: every fall and the bobbing at the end.",
+   "checked": "vertical/sim.py: the body is a row of equal weights with equal springs between them, only up and down, gravity 9.81 m/s2, no air. The pull of a spring grows evenly with its stretch, starting from zero when its coils touch; coils that touch stay together. The head counts as the lowest weight, as heavy as each of the others. Weights: 61 for 1.2 m (16 cm when closed), 121 for 20 m (1 m closed), 401 for 1 km (4 m closed). vertical/cues.py saves every film frame and stops the build if a claim is not so. Not simulated: sideways swinging and twisting, faces, birds, cup, tea, hat, butterfly. In the 20 m and 1 km pictures the body is drawn thicker than true so that it can be seen."
+  },
+  {
+   "claim": "HE DOESN'T KNOW YET: the head does not move until the last coil lands on it.",
+   "checked": "In all three simulations the lowest weight moves less than a billionth of a metre before that. A stretched spring still pulls the lowest weight up with exactly its weight until the coil above it moves. Cross and Wheatland, American Journal of Physics 2012, arxiv.org/abs/1208.4629: 'the bottom of the slinky does not begin to fall until the top section of the slinky' (abstract) and 'a finite time is required for a wave front to propagate down the slinky communicating the release of the top'. Unruh, arxiv.org/abs/1110.4368: 'The bottom stays at rest until a wave hits it from above.' Vanderbei, vanderbei.princeton.edu/tex/slinky/slinky.pdf: 'the effect of gravity exactly counteracts the tension'. Their word for the toy is a brand name, so the film and the caption do not use it. Real toy springs can twist a little earlier; that is not in the model."
+  },
+  {
+   "claim": "The first worm: 1.2 m, shown 10 times slower.",
+   "checked": "The last coil lands after 0.268 s in the simulation. Formula for a spring of this kind: root of (2 x stretch / 3g) = 0.266 s with 1.04 m of stretch; the same as Vanderbei's root of (m/3k), because an evenly heavy hanging spring stretches by mg/2k. Real toy springs of this size: 'typically ~0.3 s' (Cross and Wheatland, abstract). Scenes 1, 2 and 3 all show this same drop, all 10 times slower; the film starts 0.02 s after the release."
+  },
+  {
+   "claim": "APPLE ON A STRING: FALLS AT ONCE.",
+   "checked": "Plain fall from the moment of release, half of g times time squared: 35 cm when the worm's head starts to move. A string hardly stretches, so the loss of pull runs down it at the speed of sound in the string, hundreds of metres a second or more: 1.2 m takes only a few thousandths of a second at most. The string is drawn falling with it. No air."
+  },
+  {
+   "claim": "HIS SPRING STILL HOLDS HIM UP: the two arrows are equal.",
+   "checked": "At rest the lowest spring pulls with exactly the weight of what hangs below it. That spring keeps its length until the falling pile reaches it, so its pull stays the same (in the simulation too)."
+  },
+  {
+   "claim": "LONGER WORM = LATER NEWS: 20 m long, 1.1 seconds, real time.",
+   "checked": "1.141 s in the simulation, formula 1.136 s with 19 m of stretch. The time depends on the stretch, not on the weight: root of (2 x stretch / 3g). House: 6 floors of 3 m plus a roof, drawn to scale with the 20 m."
+  },
+  {
+   "claim": "1 KM LONG, REAL TIME: he is told after 8.2 seconds.",
+   "checked": "8.239 s in the simulation, formula 8.227 s with 996 m of stretch. From the release at 15.8 s of the film to the hit at 24.04 s nothing is sped up or slowed down. The number beside the letter is the simulated height of the lowest coil of the falling pile above his head."
+  },
+  {
+   "claim": "0 TO 290 KM/H.",
+   "checked": "At the moment of the hit the whole body has been falling as one system for 8.239 s: 9.81 x 8.239 = 80.8 m/s = 291 km/h; the simulation gives the same speed right after the last coil. No air; real air would slow it down a lot. After the hit the film runs 3 times slower. The hat is not tied to him, so it only starts to fall by itself."
+  },
+  {
+   "claim": "Closing question: 5 sips.",
+   "checked": "In the 1 km scene the cup touches his mouth five times, always with the word SLURP and a slurp sound: 0.75, 2.05, 3.2, 5.35 and 6.75 s after the release, each 0.85 s long, all before the hit at 8.24 s (asserted in cues.py). He does not drink before the release or in any other scene."
+  },
+  {
+   "claim": "Real springs do this too; film it in slow motion (caption).",
+   "checked": "Cross and Wheatland filmed real ones with a high-speed camera and compared them with the model; project page www.physics.sydney.edu.au/~wheat/slinky: 'the bottom of the slinky does not fall until the collapsing top section collides with the bottom.'"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "own simulation gives 0.268, 1.142 and 8.245 s, 291 km/h, head still until the last coil; quotes match the opened sources; 5 sips is the only answer; optional: keep the 10x SLOWER tag in scenes 2 and 3",
+  "files": "1e8438240014a4d8"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "hook proven in frame 0, news-letter joke and sip count are new, very sendable; optional: make the letting go at 15.8 s unmistakable, keep the arrow scene lively",
+  "files": "1e8438240014a4d8"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "round 2 on the rebuilt video: broken frames at 24.0 s gone, every cut and impact checked frame by frame, text, numbers and safe area right; small: bird picture covers one wing of the letter for 1 s",
+  "files": "94caf8384afe4e1b"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "round 2 on the rebuilt video: cover, pace, sound-off, 5 countable sips, loop, -15.1 LUFS, no gaps; small: 1 km view nearly still for 0.8 s before the zoom",
+  "files": "94caf8384afe4e1b"
+ }
+}
