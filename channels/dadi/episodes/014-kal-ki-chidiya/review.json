@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "Closing question has one answer shown in the last picture, origin of the tale stated honestly, proverb word for word, birds and bajra confirmed",
+  "files": "df8290505f3af317"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Hook odd and open, six must-haves visible, a3 now asks what happened; advice: keep b1 moving, last picture must show the sleeping bird clearly",
+  "files": "df8290505f3af317"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "No blocking fault; captions, spelling and proverb exact, all text in the safe area; small: phone cropped in the closing zoom",
+  "files": "9076f337a9b79d89"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "All five 'better than the standard' points met, no dead stretch, ending lands; weak: little stillness before the leap, 50 s long, -15.4 LUFS",
+  "files": "9076f337a9b79d89"
+ }
+}

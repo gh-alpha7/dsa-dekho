@@ -1,0 +1,52 @@
+{
+ "title": "Muh Se Chidiya Nikli? | Dadi Ki Kahani",
+ "topic": "The proverb 'Ab pachhtaye hot kya, jab chidiya chug gayi khet' as a small made-up tale: every 'kal' (tomorrow) becomes a bird that leaves the mouth and eats the farmer's field; Mithi's own 'kal' was a phone call to her Nani",
+ "answer": "Woh Malai ke sir par so gayi",
+ "caption": "Muh se chidiya nikli? 🐦\n\nHar \"kal\" ek chidiya hai. Chup-chaap kuch na kuch chug jaati hai.\n\nSawaal: Malai 🐱 shuru se jis chidiya ke peeche thi, aakhri scene mein woh kahan so gayi? 👇 Dobara dekho!\n\nAur jise phone karna aap \"kal\" par taal rahe ho, pehle unhe phone, phir ye video unhe bhej do. ❤️\n\n(Kahawat purani hai: Ab pachhtaye hot kya, jab chidiya chug gayi khet. Aalsi kisan ki kahani kai tarah se sunayi jaati hai; \"kal\" se nikalti chidiyan humari kalpana hain.)\n\n#dadi #nani #hindikahani #kahawat #bachpan",
+ "facts": [
+  {
+   "claim": "The words 'Ab pachhtaye hot kya, jab chidiya chug gayi khet' (अब पछताए होत क्या जब चिड़िया चुग गई खेत)",
+   "check": "Word for word at https://en.wikiquote.org/wiki/Hindi_proverbs; https://www.successcds.net/Class10/hindi/proverbs.html prints the same line with the plural 'चिड़ियाँ'. We use the first form whole. Also word for word at https://muhavare.com/ab-pachtaye-hot-kya-jab-chidiya-chug-gayi-khet/"
+  },
+  {
+   "claim": "It is a kahawat (proverb); we name no poet",
+   "check": "https://www.successcds.net/Class10/hindi/proverbs.html lists it under 'lokoktiyan', https://en.wikiquote.org/wiki/Hindi_proverbs under Hindi proverbs, neither names an author. Some books print it as the second half of a doha given to Kabir; not checked, so neither Kabir nor the full doha is used"
+  },
+  {
+   "claim": "Meaning: regret is useless once the time has passed",
+   "check": "https://www.successcds.net/Class10/hindi/proverbs.html: 'समय निकल जाने के पश्चात् पछताना व्यर्थ होता है'; https://www.rekhtadictionary.com/meaning-of-ab-pachhtaae-kya-hot-jab-chidiyaan-chug-gaiin-khet: 'अवसर के निकल जाने पर बाद में पछताना व्यर्थ है'"
+  },
+  {
+   "claim": "Small birds eat ripe bajra and people guard fields and use scarecrows",
+   "check": "https://www.slideshare.net/satyasrin6/birds-management : at ripening, pearl millet is attacked by sparrows, parakeets and weaverbirds, loss 10-100 %. https://oar.icrisat.org/943/1/62571.pdf : flocks attack pearl millet as the grain ripens (house sparrows and parakeets in India), people scare birds from first light to dusk. Abstract of https://epubs.icar.org.in/index.php/AAZ/article/view/138097/53505 names scarecrows and drumming. Also https://threatenedtaxa.org/index.php/JoTT/article/download/6329/8216?inline=1 : in one village flocks took 99.6 % of the spikes; farmers beat utensils and use scarecrows"
+  },
+  {
+   "claim": "A lazy farmer who says 'tomorrow' until the birds have eaten the crop is told in many ways; the birds born from the word 'kal', the wife and the run after the sun are our own",
+   "check": "Similar tale with this proverb: https://muhavare.com/ab-pachtaye-hot-kya-jab-chidiya-chug-gayi-khet/ (opened by the facts reviewer). The caption says both openly; the video never calls the tale true"
+  },
+  {
+   "claim": "'Khet to phir ug jaata hai, beeta din nahin'",
+   "check": "Plain sense: a field can be sown again next season, a day that has passed does not come back"
+  },
+  {
+   "claim": "Answer to the closing question: the bird sleeps on Malai's head",
+   "check": "Shown in the last picture (beats, e2; scene.tsx, ant)"
+  }
+ ],
+ "beats": [
+  "Two worlds. (1) A sunny winter rooftop (new set): clothes line, kites far off, papads drying; Dadi in a pink saree with a green shawl, Mithi in a purple sweater. Silent joke in plain sight: Malai the cat stalks the 'kal' bird from the first wide shot (her ears stand huge in the foreground), leaps and misses, sits below it, waits; in the last picture she sleeps and the bird sleeps on her head. (2) The tale, full screen: a painting on a red mud wall in white rice paste and gold, inspired by Warli wall painting; people of two triangles, a field of bajra where every grain is one gold dot. Faces: Mithi goes scared, astonished, innocent, scared, tearful, laughing, tender; Dadi astonished, doubtful, sly, tender",
+  "a1: Frame 0, cover: Mithi's huge frightened face, a small bright bird squeezing out of her open mouth; Dadi astonished behind her. Words: MUH SE CHIDIYA?! The bird pops out with a 'phurr' and lands on her head; Dadi looks at her with doubt",
+  "a2: Seen over Malai's ears: Mithi shrugs, all innocence. From above: the phone with Nani's picture, nobody rang it. On 'kal' a second bird pops out, her eyes go wide; Malai leaps across the whole picture and misses",
+  "a3: Dadi close, whispering; the word 'कल' can be read on the bird's wing; the camera follows the bird up, the sky turns into the red mud wall and the bird into a painted white one (wall full by second 8.6); there sits a farmer, seen only from behind, his shoulders shake, two 'kal' birds on his turban look at us: what happened to him?",
+  "b1: The gold field, every ear full of dots, sways. Then the view of the lazy farmer himself: between his two huge wagging feet, far down in the field, stands his furious wife, waving both arms. He yawns, and on 'kal' the bird made of the written word flies out of his mouth and pecks, dots begin to vanish",
+  "b2: Close-up of Mithi, astonished, then scared: both hands go over her own mouth",
+  "b3: Sun and moon wheel round; kal, kal, kal: each time more birds come out; then 1.6 s without words: the flock keeps growing and changing: a few, a swirl, a cloud that fills the whole wall, gold dots streaming upward",
+  "c1: The farmer strides along with stick and drum, chest out, and stops, eyes wide. 1.3 s almost silent: the camera pulls back, he is tiny between bare stalks to the horizon, one feather sinks",
+  "c2: Close-up of Mithi, first shocked, then tears in her eyes, both birds on her head look guilty",
+  "d1: The farmer sits with both hands on his head, weeping; an old man with a stick puts a hand on his shoulder; the words of the proverb appear as they are spoken",
+  "d2, first half: rain falls on the painted wall, one gold ear comes up beside the farmer, he smiles",
+  "d2, second half, the big moment (3.2 s, at 73-79 %, four shots): on 'beeta din' the sun itself rolls away; he runs uphill after it, leaps off the edge with both arms out and misses it by a finger. Cut, dull thud, no words: he lies flat on the ground, the last rim of the day sinks in front of his fingers, his hand closes on nothing, the wall goes dark. Cut: Dadi's face, very close, tender, she looks at Mithi",
+  "e1: Over Mithi's shoulder, her head and the bird large in front: Dadi holds the phone out right at us, a sly smile. Then 2 s without words, the laugh: Mithi's mouth opens for 'k...', a bird already sits in it, she claps both hands over it, her cheeks blow up, a beak pushes out between her fingers, she gulps it down",
+  "e2: 'Abhi!' She jumps for joy, the birds fly off her head, phone at her ear. Cut, seen through a dark door: Nani, for the first time, sits alone, and on her head, her chair, the picture, the floor: dozens of 'kal' birds. The phone rings, all of them fly up and away at once, sunlight fills the room; close-up: she laughs, one tear. On the roof Malai has given up and sleeps, the bird asleep on her head. Stop within a second"
+ ]
+}
