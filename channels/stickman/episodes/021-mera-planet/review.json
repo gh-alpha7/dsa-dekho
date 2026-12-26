@@ -1,0 +1,22 @@
+{
+ "scene-facts": {
+  "verdict": "pass",
+  "note": "6 pops checked in cues.py and beats, 118 new planets counted, bubbles and straw checked against sources, characters original",
+  "files": "a17f2a1df7d8c7d5"
+ },
+ "scene-hook": {
+  "verdict": "pass",
+  "note": "Starts mid-fight, new gag at each pop, honest twist, sendable to siblings; advice: bridge 8.1-9.0, leave 'tiny people in a drink' and this pull-back alone for a while",
+  "files": "a17f2a1df7d8c7d5"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "MERA! slabs whole and inside limits, 6 bursts counted, no broken frame; only small cosmetic notes",
+  "files": "5cee80f9a8e8aa66"
+ },
+ "video-watch": {
+  "verdict": "pass",
+  "note": "Cover works, no dead stretch, clear without sound, ends mid-pull, -14.1 LUFS, no gaps; optional: blue planet hidden in one frame at 3.53",
+  "files": "5cee80f9a8e8aa66"
+ }
+}

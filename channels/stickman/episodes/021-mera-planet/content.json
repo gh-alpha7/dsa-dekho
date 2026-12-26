@@ -1,0 +1,45 @@
+{
+ "title": "MERA Planet! 🪐 Par Ye Space Hai Kahan? 😂",
+ "topic": "Two tiny kings fight over every planet they see and burst all six of them, until the universe is empty. Then a giant striped tube sucks everything up. The camera pulls back: their universe is a glass of cold drink, the planets are its bubbles, the sun is a slice of lemon. The blocked straw makes the drinker blow, and that creates a hundred new planets, enough for everybody. And both want the same one again",
+ "answer": "6",
+ "caption": "Poora universe khaali kar diya... kyunki dono ko EK HI planet chahiye tha. 🪐😂\n\nPhir ek phoonk mein sau naye planet mil gaye. Ab toh jhagda khatam... na?\n\nDhyaan se gino: universe khaali hone tak kul kitne planet phoote? 👇\n\nUs bhai ya behen ko bhejo jise hamesha wahi cheez chahiye jo tumhare haath mein hai.\n\n#stickman #animation #comedy #siblings #hindicomedy",
+ "beats": [
+  "Silent, 19.5 s, music at 120 beats a minute, every hit on the beat. The set looks like space: a dark plum-brown sky full of small golden stars, and one huge glowing yellow sun. A blue planet floats quietly in the lower right corner from the first frame. Clues that nobody notices at first: all the stars drift slowly UPWARD, and the sun has segments like a slice of lemon. Two tiny kings with big heads, big eyes, glass bubble helmets, a crown on top of the helmet and a cape: the ORANGE king (orange body, gold crown, crimson cape) and the MINT king (mint green body, white crown, violet cape). The planets are glossy balls in different colours with bands and rings; they float upward, they stretch like jelly and they burst with a POP. Only one word in the whole film: MERA! (mine!), shouted by both at the start and again at the end",
+  "0.0 Cover: in front of the giant sun the two kings pull at the same coral planet, one from the left, one from the right, feet against each other, teeth clenched. The planet is stretched like chewing gum. Two slabs: MERA! MERA! It gets longer and longer, squeaking",
+  "1.0 POP! (planet 1) Both fly backwards and look at their empty hands. 1.25 Each points at the other: it was you!",
+  "1.5-3.4 A big violet planet with a ring rises from below. Orange jumps on top of it and sits down like on a throne. 2.0 Mint lands on the same planet from below, standing upside down on its south pole, and stamps: 2.25 the planet is a trampoline, Orange is thrown up high. 2.9 He comes back, bottom first, the planet is squashed flat like a pancake between the two, 3.25 POP! (planet 2) Both tumble apart, dizzy, stars. All this time the blue planet floats beside Mint, bigger now and easy to see",
+  "3.5-5.25 Mint quickly pulls the blue planet under his shirt. When Orange looks again, Mint looks away and whistles, with an enormous round belly and a strip of blue planet peeping out below. Orange looks at the belly, looks at us. The belly begins to lift Mint gently off his feet; he whistles faster. 5.0 Orange pokes the belly with one finger. POP! (planet 3) Mint is thin again and drops",
+  "5.25-6.75 Now it is serious: each king sticks his fist into a planet and wears it like a giant boxing glove, Orange a green one, Mint a pink one. They wind up and rush at each other. 6.25 Glove meets glove, frozen frames, then one after the other: POP (planet 4, green), POP (planet 5, pink). What is left is two little bare fists that touch: by accident a friendly fist bump",
+  "6.75-8.1 The music stops. One last planet floats in, as small as a pea. Very close: two huge faces, the tiny planet between them. Very carefully one finger comes from the left and one from the right. 8.0 pip. (planet 6) The smallest pop of all",
+  "8.1-9.0 Wide: nothing left. Two very small kings in a huge empty universe. They look left, they look right, they look at each other. Oops",
+  "9.0-11.0 From above comes a gigantic tube with red and white stripes. SLUUURP: the stars stream into it, then the kings are pulled up, feet first. Orange holds on to the edge of the sun, Mint holds on to Orange's foot. Enemies until now, they do not let go of each other. 10.5 Even the sun comes loose, tilts, 11.0 THUP! It is stuck on the mouth of the tube like a lid. Silence, the two dangle",
+  "11.25-13.25 The camera pulls back, and back, for one second, and then stands still for more than a second: the sun is a slice of lemon, the tube is a drinking straw, the universe is a glass of dark cold drink on a table in bright daylight, and a girl with two plaits sucks at it with all her might: hollow cheeks, eyes crossed at the straw. Nothing comes. The two kings hang from the lemon, tiny",
+  "13.25-14.5 She has an idea: her cheeks grow round, rounder, like two balloons",
+  "14.5 BLOOOOP! She blows. The camera dives back into the glass: the lemon flies off and shines again as the sun, and out of the tube shoot planets, planets, planets, big, small, striped, with rings, in all colours, more than a hundred: a new universe, born from one breath",
+  "15.5-16.75 Everybody has more planets than he can count. Each king lies on his own big planet like in a hammock. Bliss, they even wave to each other: peace",
+  "16.75 PLING. Exactly in the middle between them a small coral planet drifts up, no better than the other hundred. 17.25 Both stop waving. Both look at the planet, 17.75 then at each other. Eyes become slits",
+  "18.25 Both leap at the same moment, 18.5 both grab it: the picture of the first second again, the planet stretched like chewing gum in front of the sun, and all around it a hundred planets that nobody wants. MERA! MERA! End 19.5, before it bursts, so that the replay starts right in it"
+ ],
+ "facts": [
+  {
+   "claim": "Before the straw comes exactly 6 planets burst (answer to the caption question)",
+   "check": "One list POPS in vertical/cues.py: 1.0, 3.25, 5.0, 6.25, 6.375 (two boxing gloves, one after the other) and 8.0. Picture and sound both read it; then the universe is empty and the tube comes at 9.0; no other planet bursts on screen before or after"
+  },
+  {
+   "claim": "The clues are honest: small bubbles rise in a cold drink, and blowing into a straw makes bubbles",
+   "check": "Everyday knowledge. The stars rise from the first frame, the sun has lemon segments from the first frame. Sizes (bubbles as big as a king, a very wide straw) are cartoon and no claim is made about them"
+  },
+  {
+   "claim": "Original characters: two unnamed tiny kings and an unnamed girl; no logo, no label on the glass, no brand",
+   "check": "Drawn and synthesised in code. No known character, costume, film scene or signature move, no lightsabers or known space ships"
+  },
+  {
+   "claim": "Nobody is hurt",
+   "check": "Only planets burst; a helmet bump gives stars. Nobody is swallowed: the lemon blocks the straw before the kings reach it"
+  },
+  {
+   "claim": "Different from 006, 007, 015, 016 and 018",
+   "check": "006 is a fight over who may pay. 007 is recoil, the shooters drift out of the picture. 015 is a chain of giants who flick each other. 016 is twelve men who drink the tea they fell into. 018 is a chase with changing roles. Here the engine is: what two people both want breaks because both want it, first six times, then the whole universe, and even a hundred new ones do not help. Look: 007 had space suits, blasters and dark blue space; here crowns, capes, big heads, a plum-brown sky and a huge sun"
+  }
+ ]
+}

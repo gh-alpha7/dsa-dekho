@@ -886,3 +886,44 @@ export function hole20(c:C2,x:number,g:number,u:number,w=100,part:'all'|'front'=
   c.restore();}
 /** paving stones thrown up at x,g */
 export function chips20(c:C2,x:number,g:number,u:number,n=11){if(u<0||u>.95)return;for(let i=0;i<n;i++){const vx=(rnd20(i+x)-.5)*1100,vy=-700-rnd20(i*7+x)*650,y=g-10+vy*u+2100*u*u;if(y>g+8)continue;c.save();c.translate(x+vx*u,y);c.rotate(u*(rnd20(i*5)*22-11));const r=13+rnd20(i*9)*17;c.beginPath();c.moveTo(-r,r*.6);c.lineTo(-r*.6,-r);c.lineTo(r*.8,-r*.8);c.lineTo(r,r*.7);c.closePath();ol(c,i%2?'#B9698F':'#D48AA6',7);c.restore();}}
+
+// ---- added with 021: tiny kings with helmet, crown and cape, placed by any joint; planets that are bubbles, a sun that is a lemon slice
+export type King21={x:number,y:number,s:number,dir:number,rot:number,p:Pose,f:Face18,t:number,cape?:number,at?:'hip'|'fF'|'tF',F?:number[]|null,B?:number[]|null,bendF?:number,bendB?:number};
+export const GOLD21='#FF8420',MINT21='#48E5C2';
+const DRESS21:Dress18[]=[0,1].map(w=>({body:w?MINT21:GOLD21,edge:COL.ink,W:36,vest:(c:C2)=>{c.fillStyle=w?'#6B3FD6':'#C4163C';c.fillRect(-60,-30,120,50);c.fillStyle='#FFFFFF';c.fillRect(-60,-38,120,9);c.beginPath();c.arc(0,-66,13,0,7);c.fill();},
+  hat:(c:C2)=>{c.beginPath();c.arc(0,0,90,0,7);c.fillStyle='rgba(200,230,255,.16)';c.fill();c.lineWidth=13;c.strokeStyle=COL.ink;c.stroke();c.lineWidth=7;c.strokeStyle='#EAF4FF';c.stroke();c.strokeStyle='#FFFFFF';c.lineWidth=9;c.lineCap='round';c.beginPath();c.arc(0,0,74,-2.75,-2.1);c.stroke();
+    c.beginPath();c.moveTo(-50,-78);c.lineTo(-62,-144);c.lineTo(-29,-116);c.lineTo(0,-158);c.lineTo(29,-116);c.lineTo(62,-144);c.lineTo(50,-78);c.quadraticCurveTo(0,-98,-50,-78);c.closePath();oL(c,w?'#FFFFFF':'#FFD21F',16);
+    for(const [x,y] of [[-62,-146],[0,-160],[62,-146]]){c.beginPath();c.arc(x,y,9,0,7);oL(c,w?'#FF7BC0':COL.coral,9);}}}));
+/** draws a king and returns a function rig point -> picture. F, B: picture points for front and back hand. cape = direction it flies, 0 = down */
+export function king21(c:C2,w:number,k:King21,mid?:(c:C2,j:ReturnType<typeof rig18>)=>void){
+  const p=[...k.p],j0=rig18(p),a=j0[k.at??'hip'],C=Math.cos(k.rot),S=Math.sin(k.rot);
+  const inv=(x:number,y:number)=>{const X=x*C+y*S,Y=-x*S+y*C;return [X*k.dir/k.s,Y/k.s];};
+  const ik=(q:number[],b:number)=>{const l=inv(q[0]-k.x,q[1]-k.y),x=l[0]+a[0]-j0.sh[0],y=l[1]+a[1]-j0.sh[1],d=Math.min(188,Math.max(20,Math.hypot(x,y))),e=Math.atan2(x,y),h=Math.acos(d/190)*b;return [(e-h)/D,(e+h)/D];};
+  if(k.F){[p[2],p[3]]=ik(k.F,k.bendF??1);}if(k.B){[p[4],p[5]]=ik(k.B,k.bendB??1);}
+  c.save();c.translate(k.x,k.y);c.rotate(k.rot);c.scale(k.dir*k.s,k.s);c.translate(-a[0],-a[1]);
+  const v=inv(Math.sin(k.cape??0)*k.s,Math.cos(k.cape??0)*k.s),n=[j0.nk[0]-6,j0.nk[1]+16],u=[-v[1],v[0]],P2=(l:number,s:number)=>{const wv=Math.sin(k.t*9-l*.018)*l*.09;return [n[0]+v[0]*l+u[0]*(s+wv),n[1]+v[1]*l+u[1]*(s+wv)];};
+  c.beginPath();const A=P2(0,-24),B=P2(95,-62),E=P2(205,-86),M=P2(182,0),F2=P2(205,86),G2=P2(95,62),H=P2(0,24);c.moveTo(A[0],A[1]);c.quadraticCurveTo(B[0],B[1],E[0],E[1]);c.quadraticCurveTo(M[0],M[1],F2[0],F2[1]);c.quadraticCurveTo(G2[0],G2[1],H[0],H[1]);c.closePath();oL(c,w?'#8A5BF0':'#D91E48',18);
+  const j=toon18(c,p,DRESS21[w],k.f);if(mid)mid(c,j);c.restore();
+  return {j,to:(q:number[])=>{const X=(q[0]-a[0])*k.dir*k.s,Y=(q[1]-a[1])*k.s;return [k.x+X*C-Y*S,k.y+X*S+Y*C];}};
+}
+export const PC21:[string,string][]=[['#FF6B4A','#FFA27A'],['#8A5BF0','#B594FF'],['#3D8BFF','#8CC2FF'],['#FF9A2E','#FFCB74'],['#FF6FB5','#FFB0D8'],['#7BE04A','#C6F79B'],['#2FC7C0','#94EFE6'],['#F2E3C2','#FFFFFF']];
+/** glossy planet = bubble. ring = with a ring, sx/sy = squash */
+export function planet21(c:C2,x:number,y:number,r:number,k:number,o:{ring?:boolean,sx?:number,sy?:number,rot?:number,a?:number}={}){if(r<=0)return;const [d,l]=PC21[k%8],E=Math.max(3,r*.055);
+  c.save();c.translate(x,y);c.scale(o.sx??1,o.sy??1);c.rotate(o.rot??-.3);
+  const ring=(a:number,b:number)=>{c.beginPath();c.ellipse(0,0,r*1.6,r*.4,0,a,b);c.lineCap='butt';c.lineWidth=r*.2+E*2;c.strokeStyle=COL.ink;c.stroke();c.lineWidth=r*.2;c.strokeStyle=l;c.stroke();};
+  if(o.ring)ring(Math.PI,Math.PI*2);
+  c.beginPath();c.arc(0,0,r,0,7);c.globalAlpha=o.a??1;c.fillStyle=d;c.fill();c.save();c.clip();c.fillStyle=l;c.globalAlpha=.6;for(const [a,h] of k%3===1?[[-.75,.2],[-.3,.12],[.12,.3],[.7,.16]]:k%3===2?[[-.5,.34],[.25,.18],[.62,.2]]:[[-.62,.16],[-.2,.26],[.42,.2]])c.fillRect(-r,a*r,r*2,h*r);
+  c.globalAlpha=.28;c.fillStyle='#1B0720';c.beginPath();c.arc(0,0,r*1.02,0,7);c.arc(-r*.28,-r*.3,r*1.12,0,7,true);c.fill('evenodd');c.restore();c.globalAlpha=1;
+  c.beginPath();c.arc(0,0,r,0,7);c.lineWidth=E*2;c.strokeStyle=COL.ink;c.stroke();
+  c.rotate(-(o.rot??-.3));c.fillStyle='rgba(255,255,255,.92)';c.beginPath();c.ellipse(-r*.42,-r*.46,r*.24,r*.13,-.75,0,7);c.fill();c.beginPath();c.arc(-r*.62,-r*.14,r*.06,0,7);c.fill();c.rotate(o.rot??-.3);
+  if(o.ring)ring(0,Math.PI);c.restore();}
+/** lemon slice, seen as a sun while glow = 1 */
+export function lemon21(c:C2,x:number,y:number,r:number,rot:number,sy:number,glow:number,t:number){c.save();c.translate(x,y);
+  if(glow>0){c.save();c.globalAlpha=glow;const g=c.createRadialGradient(0,0,r*.9,0,0,r*2.1);g.addColorStop(0,'rgba(255,190,40,.75)');g.addColorStop(.4,'rgba(255,130,40,.28)');g.addColorStop(1,'rgba(255,120,40,0)');c.fillStyle=g;c.beginPath();c.arc(0,0,r*2.1,0,7);c.fill();
+    c.rotate(t*.12);c.fillStyle='rgba(255,214,70,.5)';for(let i=0;i<20;i++){c.rotate(Math.PI/10);const l=r*(1.2+.06*Math.sin(t*5+i*2.4));c.beginPath();c.moveTo(-r*.07,-r*1.04);c.lineTo(0,-l);c.lineTo(r*.07,-r*1.04);c.fill();}c.restore();}
+  c.scale(1,sy);c.rotate(rot);c.beginPath();c.arc(0,0,r,0,7);c.lineWidth=16;c.strokeStyle=lerp(0,1,glow)>.5?'#FFB51F':COL.ink;c.stroke();c.fillStyle='#FFC81F';c.fill();c.beginPath();c.arc(0,0,r*.9,0,7);c.fillStyle=glow>.5?'#FFE98A':'#FFF8D8';c.fill();
+  for(let i=0;i<9;i++){c.save();c.rotate(i*Math.PI*2/9);c.beginPath();c.moveTo(0,-r*.1);c.lineTo(-r*.255,-r*.7);c.quadraticCurveTo(0,-r*.95,r*.255,-r*.7);c.closePath();c.lineJoin='round';c.lineWidth=r*.05;c.strokeStyle=c.fillStyle='#FFD736';c.stroke();c.fill();c.strokeStyle='rgba(255,255,255,.6)';c.lineWidth=r*.022;c.lineCap='round';c.beginPath();c.moveTo(-r*.05,-r*.38);c.lineTo(-r*.1,-r*.62);c.moveTo(r*.06,-r*.5);c.lineTo(r*.09,-r*.7);c.stroke();c.restore();}
+  c.restore();}
+/** burst of a bubble: ring, drops in its colour */
+export function pop21(c:C2,x:number,y:number,u:number,r:number,k:number){if(u<0||u>.5)return;const q=eo(u/.5);c.save();c.translate(x,y);c.globalAlpha=cl((.5-u)*5);c.strokeStyle='#FFFFFF';c.lineWidth=r*.16*(1-q)+1;c.beginPath();c.arc(0,0,r*(1+q*.7),0,7);c.stroke();
+  for(let i=0;i<14;i++){const a=i*Math.PI/7+.2,d=r*(.9+q*(1.1+.5*(i%3)));c.beginPath();c.arc(Math.cos(a)*d,Math.sin(a)*d+u*u*500,r*(.17-.05*(i%3))*(1-q*.6),0,7);c.lineWidth=Math.max(2,r*.05);c.strokeStyle=COL.ink;c.stroke();c.fillStyle=PC21[k%8][i%2];c.fill();}c.restore();}
