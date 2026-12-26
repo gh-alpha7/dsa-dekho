@@ -1,5 +1,4 @@
 # Topic queue (top first). Move a line to Done when its episode is pushed.
-- Two holes in a bucket, one high, one low: which water jet lands farther? (in the middle wins)
 - Domino chain that has to stop a rolling ball: how close together must they stand?
 - Swing that is pushed at the wrong moments: which push rhythm goes over the top?
 - Rope round a pole: how many turns until a mouse holds an elephant?
@@ -8,6 +7,7 @@
 - Balls of five sizes shaken in a jar: why does the biggest one end on top?
 - Rolling race down a hill: full can, empty can, ring, ball; who wins and does weight matter?
 - Monkey lets go of the branch at the moment of the shot: does the banana thrown straight at him still reach him?
+- Two holes in a bucket, one high, one low: which water jet lands farther? (in the middle wins) [Dropped 26 Dec at the second scene-facts review, before any video: the caption's bottle test and 'same spot' did not say that both holes must be equally far from the middle of the water. Numbers and sources were right and the hook passed twice: sleeping dragon, HIS TAIL IS ON FIRE! / DRILL HIGH OR LOW?, high and low jet both hit the same mole, middle saves the tail, tank on a tower = the low hole wins. Next time: say 'equally far from the middle, cap off, flat on the ground', and call it SLOW MOTION, not '3X SLOWER']
 ## Done
 - Ball inside spinning rings with one gap each: does it get out before time ends? (001-ring-escape)
 - Marble race down a long board: five colours, last at half time wins by 0.05 s (002-marble-race)
