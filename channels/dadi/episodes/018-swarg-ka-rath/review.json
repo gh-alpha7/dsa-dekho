@@ -8,5 +8,15 @@
   "verdict": "pass",
   "note": "Line 1 is an unfair condition in 6 words, line 2 turns it on Dadi, all six required points visible, no repeat of the last 10. Advice: make clear that Dharmaraj is another person than Yudhishthir; keep the puppy's boot visible and consistent on a ledge under the window",
   "files": "86d414af69761638"
+ },
+ "video-look": {
+  "verdict": "pass",
+  "note": "Second review: no blocking problem; captions, spelling, slabs, limits and frames good. Small: caption over the puppy's face 42.5-42.8 s, Mithi's arms odd at 35.1-35.9 s",
+  "files": "47419da4e73f31cd"
+ },
+ "video-watch": {
+  "verdict": "fail",
+  "note": "Second review: 23.6-25.2 s Mithi's arms bend inwards in the frightened close-up, sleeves end as stumps on her chin and the hands look like swollen cheeks; same fault smaller at 35.1-35.9 s. All other points good",
+  "files": "47419da4e73f31cd"
  }
 }

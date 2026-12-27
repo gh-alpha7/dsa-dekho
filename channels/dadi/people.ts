@@ -180,7 +180,8 @@ export const SAREES:Record<string,Saree>={
   naav:{saree:'#F6EEDD',border:'#17806F',blouse:'#17806F',fold:'#DCCFB2',motif:'buti',ink:'#6FB8A6',shawl:'#8E2F4E'},
   kuan:{saree:'#CFE6D6',border:'#C2362B',blouse:'#C2362B',fold:'#A9CDB6',motif:'buti',ink:'#E07A5F',shawl:'#23584C'},
   dori:{saree:'#1B7F92',border:'#FFC857',blouse:'#0F5563',fold:'#146576',motif:'buti',ink:'#8FD6DD',shawl:'#F6DFA6'},
-  chhat:{saree:'#D23C72',border:'#FFE1A0',blouse:'#7A1840',fold:'#AE2C5C',motif:'buti',ink:'#F28BB0',shawl:'#4C8048'}};
+  chhat:{saree:'#D23C72',border:'#FFE1A0',blouse:'#7A1840',fold:'#AE2C5C',motif:'buti',ink:'#F28BB0',shawl:'#4C8048'},
+  barf:{saree:'#3F4FA8',border:'#FFD9A0',blouse:'#7A2A3E',fold:'#313E88',motif:'buti',ink:'#A9B6F0',shawl:'#C8502E'}};
 export type Wear=Partial<Pick<Girl,'frock'|'trim'|'hair'|'wear'|'ribbon'|'legs'|'motif'|'flower'>>;
 export const MITHI:Record<string,Wear>={
   roz:{},
@@ -198,7 +199,8 @@ export const MITHI:Record<string,Wear>={
   naav:{wear:'sweater',frock:'#2F66CF',trim:'#FFF3DC',motif:'#FF8A3C',legs:'#C9862A',hair:'buns',ribbon:'#FF8A3C'},
   kuan:{wear:'sweater',frock:'#7A3E9E',trim:'#FFF3DC',motif:'#FFC531',legs:'#23457A',hair:'pony',ribbon:'#FF6A3C'},
   dori:{wear:'sweater',frock:'#25A06A',trim:'#FFF3DC',motif:'#FFD21F',legs:'#C22F6B',hair:'plaits',ribbon:'#FF5B3D'},
-  chhat:{wear:'sweater',frock:'#7347BE',trim:'#FFF3DC',motif:'#FF9EC0',legs:'#23457A',hair:'pony',ribbon:'#FF5B8A'}};
+  chhat:{wear:'sweater',frock:'#7347BE',trim:'#FFF3DC',motif:'#FF9EC0',legs:'#23457A',hair:'pony',ribbon:'#FF5B8A'},
+  barf:{wear:'sweater',frock:'#F5BE2E',trim:'#FFF3DC',motif:'#C9202B',legs:'#1F6F78',hair:'buns',ribbon:'#E23A4E'}};
 /** friends and family who are children: draw with girl(). Chhotu is about three (scale 0.7 of Mithi) */
 export const CHHOTU:Wear={hair:'boy',wear:'kurta',frock:'#F08A3C',trim:'#FFF3DC',motif:'#FFFFFF',legs:'#FFF3DC'};
 /** Chhotu in winter */
