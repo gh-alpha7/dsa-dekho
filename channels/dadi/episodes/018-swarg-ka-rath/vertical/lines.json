@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a1",
+  "who": "dadi",
+  "say": "कुत्ते को छोड़ो, तभी स्वर्ग मिलेगा!",
+  "gap": 0.35,
+  "style": "old grandmother voice, acting out a mighty king of the gods, grand and stern, quick"
+ },
+ {
+  "id": "a2",
+  "who": "mithi",
+  "say": "दादी! और आपने इसे बाहर छोड़ दिया?",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, indignant, accusing, quick"
+ },
+ {
+  "id": "a3",
+  "who": "dadi",
+  "say": "पंजे देख इसके! अच्छा, आगे सुन।",
+  "gap": 0.25,
+  "style": "old grandmother voice, caught out, a little embarrassed, then coaxing, quick"
+ },
+ {
+  "id": "b1",
+  "who": "dadi",
+  "say": "युधिष्ठिर हिमालय की ओर चले। भाई, द्रौपदी, सब रास्ते में छूट गए।",
+  "gap": 0.6,
+  "style": "old grandmother voice, lively storyteller, then slower and sad"
+ },
+ {
+  "id": "b2",
+  "who": "mithi",
+  "say": "कोई साथ नहीं बचा?",
+  "gap": 0.2,
+  "style": "tiny high sweet childlike voice, small and worried"
+ },
+ {
+  "id": "b3",
+  "who": "dadi",
+  "say": "बस, एक कुत्ता।",
+  "gap": 0.8,
+  "style": "old grandmother voice, soft, tender, a small smile"
+ },
+ {
+  "id": "c1",
+  "who": "dadi",
+  "say": "तभी इंद्र का रथ उतरा। आइए! पर, कुत्ता नहीं।",
+  "gap": 0.5,
+  "style": "old grandmother voice, full of wonder, then grand and inviting, then flat and firm"
+ },
+ {
+  "id": "c2",
+  "who": "mithi",
+  "say": "तो वो अकेले चले गए?",
+  "gap": 0.3,
+  "style": "tiny high sweet childlike voice, frightened of the answer, almost whispering"
+ },
+ {
+  "id": "c3",
+  "who": "dadi",
+  "say": "बोले, जो साथ चला, उसे कैसे छोड़ दूँ?",
+  "gap": 3.4,
+  "style": "old grandmother voice, quiet, firm and deeply moved"
+ },
+ {
+  "id": "d1",
+  "who": "dadi",
+  "say": "वो कुत्ता, स्वयं धर्मराज थे!",
+  "gap": 1.0,
+  "style": "old grandmother voice, hushed amazement, revealing a secret"
+ },
+ {
+  "id": "e1",
+  "who": "mithi",
+  "say": "दादी! कहीं ये भी धर्मराज हुआ तो?",
+  "gap": 1.3,
+  "style": "tiny high sweet childlike voice, sudden alarm, whispering loudly, funny and serious"
+ },
+ {
+  "id": "e2",
+  "who": "dadi",
+  "say": "कोई भी हो। ठंड तो इसे भी लगती है।",
+  "gap": 2.4,
+  "style": "old grandmother voice, very soft and warm, giving in, close to tears and smiling"
+ }
+]
